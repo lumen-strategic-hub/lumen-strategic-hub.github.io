@@ -88,16 +88,13 @@ nav ul a:hover{color:#fff}
 /* alugar x ter */
 .own{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
 .own .lead{margin-top:22px}
-.calc{background:var(--paper);border-radius:28px;padding:38px;box-shadow:0 30px 70px rgba(20,37,74,.13)}
-.calc label{font-weight:700;display:flex;justify-content:space-between;align-items:baseline;gap:16px}
-.calc output{font:700 30px/1 var(--disp);white-space:nowrap}
-input[type=range]{width:100%;height:44px;margin:8px 0 18px;accent-color:var(--ink);cursor:pointer}
-.bar{margin-top:20px}.bar div{display:flex;justify-content:space-between;gap:12px;font-size:16px;margin-bottom:8px}
-.bar b{font-variant-numeric:tabular-nums;white-space:nowrap}
-.bar i{display:block;height:34px;border-radius:9px;background:#a9b8d3;transition:width .35s;min-width:8px}
-.bar.us i{background:var(--lamp)}
-.say{margin-top:26px;font:700 22px/1.25 var(--disp)}
-.note{font-size:14px;line-height:1.5;color:var(--mute-d);margin-top:14px}
+.vs{width:100%;border-collapse:separate;border-spacing:0;font-size:18px;line-height:1.35}
+.vs th,.vs td{width:50%;text-align:left;vertical-align:top;padding:24px 26px}
+.vs th{font:700 20px/1.2 var(--disp)}
+.vs td{border-top:1px solid var(--line-d)}
+.vs th:first-child,.vs td:first-child{color:var(--mute-d)}
+.vs th:last-child,.vs td:last-child{background:var(--lamp);color:var(--night);font-weight:700;border-top-color:rgba(10,20,40,.16)}
+.vs th:last-child{border-radius:24px 24px 0 0}.vs tr:last-child td:last-child{border-radius:0 0 24px 24px}
 
 /* o que faz */
 .feat{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
@@ -162,7 +159,7 @@ details p{color:var(--mute-n);padding:0 44px 26px 0;max-width:44em}
 footer{background:#f3b58f;color:#3a1f1b;padding:0 0 44px;font-size:14px;text-align:center}
 
 @media(max-width:960px){section{padding:80px 0}.hg,.own,.faq,.safe{grid-template-columns:1fr;gap:44px}.hg{padding-top:24px;padding-bottom:120px}.demo{justify-self:center}.facts ul{grid-template-columns:1fr 1fr}.hours{grid-template-columns:1fr 1fr;row-gap:44px}.f,.f.h{grid-column:span 3}.f.w{grid-column:span 6}.plans{grid-template-columns:1fr}.steps li{grid-template-columns:70px 1fr}.steps p{grid-column:2}}
-@media(max-width:600px){nav ul li:not(:last-child){display:none}.facts ul{font-size:17px;gap:14px 20px}.hours{grid-template-columns:1fr;row-gap:30px}.hours li{padding-top:24px}.f,.f.h,.f.w{grid-column:span 6;min-height:0;padding:28px 24px}.two{grid-template-columns:1fr}.calc{padding:26px 22px}.calc label{flex-direction:column;gap:8px}.board{grid-template-columns:1fr 1fr}.steps li{grid-template-columns:46px 1fr;gap:12px}.steps li::before{font-size:38px}.steps h3{font-size:24px}.btn{width:100%;justify-content:center}.end{padding:110px 0 120px}.pl,.box{padding:28px 24px}}
+@media(max-width:600px){nav ul li:not(:last-child){display:none}.facts ul{font-size:17px;gap:14px 20px}.hours{grid-template-columns:1fr;row-gap:30px}.hours li{padding-top:24px}.f,.f.h,.f.w{grid-column:span 6;min-height:0;padding:28px 24px}.two{grid-template-columns:1fr}.vs th,.vs td{padding:18px 14px}.vs{font-size:16px}.board{grid-template-columns:1fr 1fr}.steps li{grid-template-columns:46px 1fr;gap:12px}.steps li::before{font-size:38px}.steps h3{font-size:24px}.btn{width:100%;justify-content:center}.end{padding:110px 0 120px}.pl,.box{padding:28px 24px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -223,17 +220,14 @@ footer{background:#f3b58f;color:#3a1f1b;padding:0 0 44px;font-size:14px;text-ali
     <h2>Pare de alugar uma ferramenta engessada todo mês</h2>
     <p class="lead">A maioria das ferramentas cobra todo mês, e o atendimento para no dia em que você cancela. Aqui você paga uma vez, recebe uma solução sob medida, e a tecnologia e as conversas ficam com a sua empresa.</p>
   </div>
-  <div class="calc">
-    <label for="fee"><span>Mensalidade de uma ferramenta alugada</span><output id="feeo" for="fee">R$ 1.200</output></label>
-    <input type="range" id="fee" min="200" max="2600" step="50" value="1200">
-    <p><b>O que você gasta em 3 anos</b></p>
-    <div class="bar"><div><span>Alugando</span><b id="rentv">R$ 43.200</b></div><i id="rentb" style="width:46%"></i></div>
-    <div class="bar us"><div><span>Lumen, plano Básico</span><b>R$ 17,1 mil</b></div><i style="width:18.3%"></i></div>
-    <div class="bar us"><div><span>Lumen, plano Intermediário</span><b>R$ 22 mil</b></div><i style="width:23.5%"></i></div>
-    <div class="bar us"><div><span>Lumen, plano Avançado</span><b>R$ 27,9 mil</b></div><i style="width:29.8%"></i></div>
-    <p class="say" id="say" aria-live="polite">Com a Lumen, você economiza R$ 15.300, mesmo no plano Avançado.</p>
-    <p class="note">Lumen: pagamento à vista mais cerca de R$ 200 por mês de uso de IA, hospedagem e WhatsApp, pagos direto aos fornecedores. Alugando: só as mensalidades, sem implantação nem taxas de uso.</p>
-  </div>
+  <table class="vs">
+    <thead><tr><th scope="col">Ferramenta alugada</th><th scope="col">Com a Lumen</th></tr></thead>
+    <tbody>
+      <tr><td>Cobra todo mês</td><td>Você paga uma vez</td></tr>
+      <tr><td>Parou de pagar, parou de funcionar</td><td>É seu para sempre</td></tr>
+      <tr><td>Você se adapta ao que vem pronto</td><td>É feito para o seu jeito de atender</td></tr>
+    </tbody>
+  </table>
 </div></section>
 
 <section id="faz"><div class="wrap">
@@ -283,7 +277,7 @@ footer{background:#f3b58f;color:#3a1f1b;padding:0 0 44px;font-size:14px;text-ali
   <div class="head"><h2>Para quem já vende e quer parar de perder venda</h2></div>
   <div class="two">
     <div class="box"><h3>Faz sentido se</h3><ul><li>Novos contatos chegam toda semana</li><li>O WhatsApp é um canal importante para você</li><li>A equipe não dá conta de responder e retornar</li><li>Você não quer mensalidade para sempre</li></ul></div>
-    <div class="box no"><h3>Não é o momento se</h3><ul><li>Você ainda está validando o que vende</li><li>Chegam poucos contatos e todos são bem atendidos</li><li>A ideia é substituir a equipe inteira</li><li>Você procura garantia de faturamento</li></ul></div>
+    <div class="box no"><h3>Não é o momento se</h3><ul><li>Você ainda está validando o que vende</li><li>Chegam poucos contatos e todos são bem atendidos</li><li>Você procura garantia de faturamento</li></ul></div>
   </div>
   <div class="safe">
     <h2>Nada fala com seu cliente sem você aprovar</h2>
@@ -326,15 +320,6 @@ footer{background:#f3b58f;color:#3a1f1b;padding:0 0 44px;font-size:14px;text-ali
     if(f)tabs[n].focus();
   }
   tabs.forEach(function(t,i){t.tabIndex=i?-1:0;t.onclick=function(){show(i)};t.onkeydown=function(e){var d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){e.preventDefault();show((i+d+3)%3,true)}}});
-
-  var fee=document.getElementById("fee"),max=93600,br=function(v){return "R$ "+v.toLocaleString("pt-BR")};
-  function calc(){
-    var v=+fee.value,t=v*36,s=document.getElementById("say");
-    document.getElementById("feeo").textContent=br(v);document.getElementById("rentv").textContent=br(t);
-    document.getElementById("rentb").style.width=(t/max*100)+"%";
-    s.textContent=t>27900?"Com a Lumen, você economiza "+br(t-27900)+", mesmo no plano Avançado.":t>17100?"Com a Lumen, você economiza "+br(t-17100)+" no plano Básico.":"Nessa faixa, alugar custa menos em 3 anos. Aqui, a vantagem é ter uma solução sob medida e sua para sempre.";
-  }
-  fee.oninput=calc;calc();
 
   var c=document.getElementById("city"),x=c.getContext("2d"),win=[],still=matchMedia("(prefers-reduced-motion:reduce)").matches;
   function rnd(s){return function(){s=(s*16807)%2147483647;return s/2147483647}}
