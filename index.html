@@ -4,103 +4,195 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
-<title>Nina, a agente de IA da Lumen para o seu WhatsApp</title>
-<meta name="description" content="A Nina atende, qualifica e retoma as conversas do WhatsApp da sua empresa, e passa para a sua equipe na hora certa.">
+<title>Lumen | Modernização comercial com inteligência artificial</title>
+<meta name="description" content="A Lumen moderniza o comercial de empresas estabelecidas com inteligência artificial: atendimento, qualificação, retorno e acompanhamento em um só sistema.">
 <link rel="canonical" href="https://lumen-strategic-hub.github.io/">
-<meta property="og:title" content="Nina, a agente de IA da Lumen para o seu WhatsApp">
-<meta property="og:description" content="Atende, qualifica, retoma a conversa e passa para a sua equipe na hora certa.">
+<meta property="og:title" content="Modernização comercial com inteligência artificial">
+<meta property="og:description" content="Aproveite melhor os clientes que já procuram a sua empresa.">
 <meta property="og:url" content="https://lumen-strategic-hub.github.io/">
 <meta property="og:type" content="website">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;1,500&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
 <style>
-  :root { --navy:#0e1a2b; --navy2:#14243a; --gold:#c9a45c; --text:#eef0f3; --muted:#a9b3c1; --line:rgba(255,255,255,.1); }
+  :root { --navy:#0e1a2b; --navy2:#14243a; --gold:#c9a45c; --text:#eef0f3; --muted:#b1bac7; --line:rgba(255,255,255,.12); }
   * { box-sizing:border-box; margin:0; padding:0; }
+  html { scroll-behavior:smooth; }
   body { background:var(--navy); color:var(--text); font-family:Manrope,system-ui,sans-serif; font-size:17px; line-height:1.6; -webkit-font-smoothing:antialiased; }
   .wrap { max-width:1080px; margin:0 auto; padding:0 24px; }
+  a { color:var(--text); text-decoration-color:var(--gold); text-underline-offset:4px; }
+  a:focus-visible, summary:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
   nav { padding:24px 0; }
   nav .wrap { display:flex; justify-content:space-between; align-items:center; gap:16px; }
-  a { color:var(--text); text-decoration-color:var(--gold); text-underline-offset:4px; }
-  a:focus-visible { outline:2px solid var(--gold); outline-offset:4px; }
-  .brand { font-family:"Cormorant Garamond",Georgia,serif; font-size:26px; text-decoration:none; }
-  h1,h2 { font-family:"Cormorant Garamond",Georgia,serif; font-weight:500; line-height:1.08; text-wrap:balance; }
-  h1 { font-size:clamp(42px,6vw,68px); margin-bottom:24px; }
-  h2 { font-size:clamp(32px,4vw,44px); margin-bottom:32px; }
+  .brand { font-family:"Cormorant Garamond",Georgia,serif; font-size:28px; text-decoration:none; }
+  h1,h2 { font-family:"Cormorant Garamond",Georgia,serif; font-weight:500; line-height:1.1; text-wrap:balance; }
+  h1 { font-size:clamp(38px,5vw,58px); margin-bottom:24px; }
+  h2 { font-size:clamp(32px,4vw,46px); margin-bottom:28px; max-width:22ch; }
   h3 { font-size:18px; margin-bottom:6px; }
-  p { color:var(--muted); max-width:60ch; }
-  .hero { display:grid; grid-template-columns:1.15fr .85fr; gap:56px; align-items:center; padding-top:56px; padding-bottom:88px; }
-  .btn { display:inline-block; margin-top:32px; background:var(--gold); color:var(--navy); font-weight:700; padding:15px 28px; border-radius:4px; text-decoration:none; }
+  p, li { color:var(--muted); }
+  p { max-width:62ch; }
+  p + p { margin-top:16px; }
+  section { padding:84px 0; border-top:1px solid var(--line); }
+  section.alt { background:var(--navy2); border-top:0; }
+  section.alt + section { border-top:0; }
+  .hero { display:grid; grid-template-columns:1.2fr .8fr; gap:56px; align-items:center; padding-top:48px; padding-bottom:88px; }
+  .split { display:grid; grid-template-columns:.85fr 1.15fr; gap:56px; }
+  .two { display:grid; grid-template-columns:1fr 1fr; gap:36px 56px; }
+  .btn { display:inline-block; margin-top:40px; background:var(--gold); color:var(--navy); font-weight:700; padding:15px 28px; border-radius:4px; text-decoration:none; }
   .btn:hover { background:#d9b874; }
   .chat { background:var(--navy2); border-radius:14px; padding:24px; display:grid; gap:10px; }
-  .chat p { font-size:15px; line-height:1.45; padding:10px 14px; border-radius:12px; max-width:86%; color:var(--text); }
+  .chat p { font-size:15px; line-height:1.45; padding:10px 14px; border-radius:12px; max-width:88%; margin:0; color:var(--text); }
   .in { background:#22354f; justify-self:start; }
   .out { background:#2f4a3f; justify-self:end; }
   .chat small { color:var(--muted); font-size:13px; }
-  section { padding:80px 0; border-top:1px solid var(--line); }
-  .list { display:grid; grid-template-columns:1fr 1fr; gap:32px 56px; }
-  ol { list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:40px; counter-reset:s; }
-  ol li { counter-increment:s; }
-  ol li::before { content:counter(s); font-family:"Cormorant Garamond",Georgia,serif; font-size:44px; line-height:1; color:var(--gold); display:block; margin-bottom:12px; }
+  ul { list-style:none; }
+  .scenes li { padding:18px 0; border-bottom:1px solid var(--line); color:var(--text); }
+  .scenes li:first-child { padding-top:0; }
+  .plain li { padding:9px 0; }
+  ol { list-style:none; counter-reset:s; }
+  ol li { counter-increment:s; display:grid; grid-template-columns:56px 1fr; padding:20px 0; border-bottom:1px solid var(--line); }
+  ol li::before { content:counter(s); font-family:"Cormorant Garamond",Georgia,serif; font-size:38px; line-height:1; color:var(--gold); }
+  table { width:100%; border-collapse:collapse; }
+  th,td { text-align:left; vertical-align:top; padding:18px 24px 18px 0; border-bottom:1px solid var(--line); width:50%; }
+  td { color:var(--muted); } td + td { color:var(--text); }
+  th + th { color:var(--gold); }
   details { border-bottom:1px solid var(--line); padding:20px 0; }
   summary { cursor:pointer; font-weight:700; }
   details p { margin-top:10px; }
+  .doubt { margin-top:32px; }
   footer { padding:36px 0 48px; border-top:1px solid var(--line); font-size:13px; color:var(--muted); }
-  @media (max-width:800px) { .hero,.list,ol { grid-template-columns:1fr; } .hero { padding-top:32px; padding-bottom:64px; gap:40px; } section { padding:60px 0; } }
+  @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } }
+  @media (max-width:800px) { .hero,.split,.two { grid-template-columns:1fr; gap:32px; } .hero { padding-top:24px; padding-bottom:64px; } section { padding:60px 0; } th,td { padding-right:14px; font-size:15px; } ol li { grid-template-columns:44px 1fr; } }
 </style>
 </head>
 <body>
-<nav><div class="wrap"><a class="brand" href="/">Lumen</a><a href="#conversa">Falar com a Lumen</a></div></nav>
+<nav><div class="wrap"><a class="brand" href="/">Lumen</a><a href="#como-funciona">Como funciona</a></div></nav>
 <main>
   <div class="wrap hero">
     <div>
-      <h1>Seu cliente chama no WhatsApp. A Nina responde.</h1>
-      <p>A Nina é a agente de inteligência artificial da Lumen. Ela atende, entende o que a pessoa procura, retoma quem parou de responder e passa a conversa para a sua equipe na hora certa.</p>
-      <a class="btn" href="https://wa.me/5511984660885?text=Oi!%20Quero%20conhecer%20a%20Nina%20para%20a%20minha%20empresa.">Quero conhecer a Nina</a>
+      <h1>Modernize seu comercial com inteligência artificial e aproveite melhor os clientes que já procuram sua empresa</h1>
+      <p>Para empresas que já têm equipe e clientes chegando, e ainda perdem vendas por demora na resposta e falta de retorno. Mesmo que você já use WhatsApp, planilha ou sistema.</p>
     </div>
     <div class="chat">
+      <small>Sábado, 20h14</small>
       <p class="in">Oi, vocês ainda têm aquele modelo do anúncio?</p>
-      <p class="out">Oi! Aqui é a Nina. Me conta: você procura para uso próprio ou para a empresa?</p>
+      <p class="out">Oi! Temos, sim. Você procura para uso próprio ou para a empresa?</p>
       <p class="in">Para a empresa. Preciso decidir ainda este mês.</p>
-      <p class="out">Perfeito. Já passo você para o nosso time com tudo anotado, assim você não precisa repetir nada.</p>
-      <small>Exemplo ilustrativo de conversa</small>
+      <p class="out">Entendi. Já deixei tudo anotado para o nosso time continuar com você sem precisar repetir nada.</p>
+      <small>Exemplo ilustrativo de atendimento com IA</small>
     </div>
   </div>
 
+  <section><div class="wrap split">
+    <h2>A venda que você não vê escapar</h2>
+    <ul class="scenes">
+      <li>O cliente chama à noite. Quando alguém responde, ele já fechou com outra empresa.</li>
+      <li>A pessoa pede o orçamento, some, e ninguém volta a falar com ela.</li>
+      <li>Você pergunta como está uma negociação e o vendedor precisa procurar no celular.</li>
+      <li>Você investe para atrair clientes e não sabe dizer quantos ficaram sem resposta.</li>
+    </ul>
+  </div></section>
+
+  <section class="alt"><div class="wrap split">
+    <h2>Sua equipe não é o problema. O modelo é que ficou para trás.</h2>
+    <div>
+      <p>Seus clientes mudaram: eles chamam a qualquer hora e esperam resposta rápida. O comercial de muitas empresas continua dependendo da memória e do tempo livre de alguém.</p>
+      <p>Contratar mais gente ou instalar uma ferramenta solta não resolve, porque o jeito de atender e vender continua o mesmo.</p>
+    </div>
+  </div></section>
+
+  <section id="como-funciona"><div class="wrap split">
+    <div>
+      <h2>Primeiro a sua operação, depois a tecnologia</h2>
+      <p>Esse é o Método LUMEN. Começamos por onde a sua empresa perde oportunidades, e só então decidimos o que a inteligência artificial deve fazer.</p>
+    </div>
+    <ol>
+      <li><div><h3>Raio-X</h3><p>Mapeamos como os contatos chegam, quem atende e onde as vendas param.</p></div></li>
+      <li><div><h3>Oportunidades</h3><p>Escolhemos com você o que traz mais ganho e deve vir primeiro.</p></div></li>
+      <li><div><h3>Arquitetura</h3><p>Desenhamos como atendimento, IA e equipe trabalham juntos.</p></div></li>
+      <li><div><h3>Ativação</h3><p>Montamos, testamos e colocamos no ar depois da sua aprovação.</p></div></li>
+      <li><div><h3>Evolução</h3><p>Acompanhamos o uso real e ajustamos nos primeiros 30 dias.</p></div></li>
+    </ol>
+  </div></section>
+
+  <section class="alt"><div class="wrap">
+    <h2>O que muda no seu comercial</h2>
+    <div class="two">
+      <div><h3>Atendimento que responde na hora</h3><p>A inteligência artificial atende no WhatsApp com as informações e o tom da sua empresa, também fora do horário comercial.</p></div>
+      <div><h3>Equipe falando com quem está pronto</h3><p>Cada contato é qualificado antes, e o vendedor já sabe o que a pessoa procura.</p></div>
+      <div><h3>Retorno que não depende de memória</h3><p>Quem parou de responder recebe um lembrete, e quem pediu para falar depois é chamado no dia combinado.</p></div>
+      <div><h3>Passagem sem recomeçar a conversa</h3><p>Quando é hora de uma pessoa entrar, ela recebe o histórico completo.</p></div>
+      <div><h3>Todas as negociações em um só lugar</h3><p>Conversas, contatos e etapas da venda em um painel que a equipe inteira acompanha.</p></div>
+      <div><h3>Decisão com número na mão</h3><p>Um dashboard mostra como está o atendimento, sem você precisar perguntar a ninguém.</p></div>
+    </div>
+    <a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20modernizar%20o%20comercial%20da%20minha%20empresa.">Modernizar meu comercial</a>
+  </div></section>
+
   <section><div class="wrap">
-    <h2>O que a Nina faz na sua empresa</h2>
-    <div class="list">
-      <div><h3>Atende no WhatsApp</h3><p>Responde com as informações e o jeito de falar da sua empresa.</p></div>
-      <div><h3>Qualifica o contato</h3><p>Entende a necessidade e o momento de cada pessoa antes de passar para a equipe.</p></div>
-      <div><h3>Retoma a conversa</h3><p>Lembra quem parou de responder e volta a falar no dia combinado.</p></div>
-      <div><h3>Passa para uma pessoa</h3><p>Quando a conversa pede alguém da equipe, ela transfere com o histórico completo.</p></div>
-      <div><h3>Organiza tudo em um painel</h3><p>Conversas, contatos, funil e equipe ficam em um só lugar.</p></div>
-      <div><h3>Mostra os números</h3><p>Um dashboard para você acompanhar como está o seu atendimento.</p></div>
+    <h2>O mesmo dia de trabalho, antes e depois</h2>
+    <table>
+      <thead><tr><th scope="col">Hoje</th><th scope="col">Com o comercial modernizado</th></tr></thead>
+      <tbody>
+        <tr><td>O contato da noite espera até o dia seguinte</td><td>O contato da noite é atendido na mesma hora</td></tr>
+        <tr><td>O orçamento é enviado e esquecido</td><td>O retorno acontece sem ninguém precisar lembrar</td></tr>
+        <tr><td>O histórico fica no celular de cada vendedor</td><td>O histórico fica no painel da empresa</td></tr>
+        <tr><td>Você descobre a venda perdida tarde demais</td><td>Você acompanha cada etapa da negociação</td></tr>
+      </tbody>
+    </table>
+  </div></section>
+
+  <section class="alt"><div class="wrap">
+    <h2>Modernizar vale a pena para a sua empresa?</h2>
+    <div class="two">
+      <div><h3>Faz sentido se</h3><ul class="plain">
+        <li>Você já vende e tem uma equipe atendendo</li>
+        <li>Novos contatos chegam com frequência</li>
+        <li>O WhatsApp é um canal importante de venda</li>
+        <li>Você sente que perde oportunidades no caminho</li>
+      </ul></div>
+      <div><h3>Não é o momento se</h3><ul class="plain">
+        <li>O produto ou serviço ainda não foi validado</li>
+        <li>Chegam poucos contatos e todos são bem atendidos</li>
+        <li>A ideia é substituir a equipe inteira por IA</li>
+        <li>Você procura garantia de faturamento</li>
+      </ul></div>
+    </div>
+    <a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20saber%20se%20a%20moderniza%C3%A7%C3%A3o%20comercial%20faz%20sentido%20para%20a%20minha%20empresa.">Avaliar minha empresa</a>
+  </div></section>
+
+  <section><div class="wrap split">
+    <h2>Nada entra no ar sem a sua aprovação</h2>
+    <div>
+      <p>Você testa o atendimento com situações reais da sua empresa e aprova antes de qualquer cliente falar com ele.</p>
+      <p>A sua equipe recebe treinamento, pode assumir uma conversa quando quiser e conta com 30 dias de ajustes depois da ativação.</p>
+    </div>
+  </div></section>
+
+  <section class="alt"><div class="wrap split">
+    <h2>Quem entende de venda antes de falar de tecnologia</h2>
+    <div>
+      <p>A Lumen nasceu na estratégia: posicionamento, funis e lançamentos. É essa experiência que usamos para decidir onde a inteligência artificial ajuda e onde quem deve falar é uma pessoa.</p>
+      <p>Também usamos automação e IA na nossa própria operação, todos os dias.</p>
     </div>
   </div></section>
 
   <section><div class="wrap">
-    <h2>Como ela começa a trabalhar com você</h2>
-    <ol>
-      <li><h3>Entendemos a sua operação</h3><p>Como a sua empresa atende hoje, o que vende e onde as conversas se perdem.</p></li>
-      <li><h3>Montamos a sua Nina</h3><p>O que ela fala, até onde leva a conversa e quando chama a equipe.</p></li>
-      <li><h3>Testamos e ativamos</h3><p>Você aprova, sua equipe recebe treinamento e seguimos ajustando nos primeiros 30 dias.</p></li>
-    </ol>
+    <h2>O que os donos de empresa perguntam antes de começar</h2>
+    <details><summary>A inteligência artificial vai substituir a minha equipe?</summary><p>Não é esse o objetivo. Ela faz o primeiro atendimento e os retornos, e a equipe se dedica às conversas que precisam de uma pessoa.</p></details>
+    <details><summary>O cliente vai perceber um atendimento frio?</summary><p>O jeito de falar é construído a partir da sua empresa, e você testa e aprova antes de ativar.</p></details>
+    <details><summary>E se ela não souber responder?</summary><p>Ela chama alguém da sua equipe. Os limites do que pode ser dito são definidos com você.</p></details>
+    <details><summary>Preciso entender de tecnologia?</summary><p>Não. Nós montamos, testamos e treinamos a sua equipe para usar o painel.</p></details>
+    <details><summary>Vou ficar preso a uma mensalidade da Lumen?</summary><p>Não existe mensalidade obrigatória com a Lumen. O sistema fica nas contas da sua empresa, e os custos de uso das ferramentas são pagos diretamente aos fornecedores.</p></details>
+    <details><summary>Quanto custa?</summary><p>O investimento depende do que a sua empresa precisa modernizar. Conte como funciona o seu comercial hoje e receba o valor para o seu caso.</p></details>
+    <p class="doubt">Ficou com alguma dúvida? <a href="https://wa.me/5511986328969?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20a%20moderniza%C3%A7%C3%A3o%20comercial.">Chama a gente no WhatsApp.</a></p>
   </div></section>
 
-  <section><div class="wrap">
-    <h2>Perguntas frequentes</h2>
-    <details><summary>A Nina substitui a minha equipe?</summary><p>Ela cuida do primeiro atendimento e dos retornos. Sua equipe entra nas conversas que precisam de uma pessoa.</p></details>
-    <details><summary>Ela é igual para todas as empresas?</summary><p>Cada Nina é montada sob medida, com as informações, o tom e as regras da sua empresa.</p></details>
-    <details><summary>Consigo acompanhar o que ela conversa?</summary><p>Sim. As conversas ficam no painel, e a sua equipe pode assumir o atendimento.</p></details>
-  </div></section>
-
-  <section id="conversa"><div class="wrap">
-    <h2>Seus clientes mudaram. A forma como sua empresa atende acompanhou?</h2>
-    <p>Conte como funciona o seu atendimento hoje e veja como a Nina pode entrar nele.</p>
-    <a class="btn" href="https://wa.me/5511984660885?text=Oi!%20Quero%20conhecer%20a%20Nina%20para%20a%20minha%20empresa.">Conversar no WhatsApp</a>
+  <section class="alt"><div class="wrap">
+    <h2>Seus clientes mudaram. A forma como sua empresa atende e vende acompanhou?</h2>
+    <p>Você pode seguir contando com a memória da equipe ou modernizar o comercial que já construiu. Comece por uma conversa no WhatsApp: quem responde primeiro é a nossa inteligência artificial, e você já vê na prática como funciona.</p>
+    <a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20ver%20na%20pr%C3%A1tica%20como%20funciona%20a%20moderniza%C3%A7%C3%A3o%20comercial.">Ver na prática</a>
   </div></section>
 </main>
-<footer><div class="wrap">© 2026 Lumen Strategic Hub Ltda. CNPJ 45.363.509/0001-37.</div></footer>
+<footer><div class="wrap">© 2026 Lumen Strategic Hub Ltda. CNPJ 45.363.509/0001-37. <a href="mailto:contato@paulamunhoz.com">contato@paulamunhoz.com</a></div></footer>
 </body>
 </html>
