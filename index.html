@@ -88,13 +88,10 @@ nav ul a:hover{color:#fff}
 /* alugar x ter */
 .own{display:grid;grid-template-columns:.9fr 1.1fr;gap:72px;align-items:center}
 .own .lead{margin-top:22px}
-.vs{width:100%;border-collapse:separate;border-spacing:0;font-size:18px;line-height:1.35}
-.vs th,.vs td{width:50%;text-align:left;vertical-align:top;padding:24px 26px}
-.vs th{font:700 20px/1.2 var(--disp)}
-.vs td{border-top:1px solid var(--line-d)}
-.vs th:first-child,.vs td:first-child{color:var(--mute-d)}
-.vs th:last-child,.vs td:last-child{background:var(--lamp);color:var(--night);font-weight:700;border-top-color:rgba(10,20,40,.16)}
-.vs th:last-child{border-radius:24px 24px 0 0}.vs tr:last-child td:last-child{border-radius:0 0 24px 24px}
+.own-l{list-style:none;display:grid;gap:14px}
+.own-l li{background:var(--paper);border-radius:24px;padding:28px 30px 28px 66px;position:relative}
+.own-l li::before{content:"";position:absolute;left:30px;top:34px;width:15px;height:15px;border-radius:4px;background:var(--lamp);box-shadow:0 0 18px 4px rgba(245,189,79,.55)}
+.own-l h3{font-size:25px}.own-l p{margin-top:6px;color:var(--mute-d)}
 
 /* o que faz */
 .feat{display:grid;grid-template-columns:repeat(6,1fr);gap:18px}
@@ -160,7 +157,7 @@ details p{color:var(--mute-n);padding:0 44px 26px 0;max-width:44em}
 footer{background:#f3b58f;color:#3a1f1b;padding:0 0 44px;font-size:14px;text-align:center}
 
 @media(max-width:960px){section{padding:80px 0}.hg,.own,.faq,.safe{grid-template-columns:1fr;gap:44px}.hg{padding-top:24px;padding-bottom:120px}.demo{justify-self:center}.facts ul{grid-template-columns:1fr 1fr}.hours{grid-template-columns:1fr 1fr;row-gap:44px}.f,.f.h{grid-column:span 3}.f.w{grid-column:span 6}.plans{grid-template-columns:1fr}.steps li{grid-template-columns:70px 1fr}.steps p{grid-column:2}}
-@media(max-width:600px){nav ul li:not(:last-child){display:none}.facts ul{font-size:17px;gap:14px 20px}.hours{grid-template-columns:1fr;row-gap:30px}.hours li{padding-top:24px}.f,.f.h,.f.w{grid-column:span 6;min-height:0;padding:28px 24px}.two{grid-template-columns:1fr}.vs th,.vs td{padding:18px 14px}.vs{font-size:16px}.board{grid-template-columns:1fr 1fr}.steps li{grid-template-columns:46px 1fr;gap:12px}.steps li::before{font-size:38px}.steps h3{font-size:24px}.btn{width:100%;justify-content:center}.end{padding:110px 0 120px}.pl,.box{padding:28px 24px}}
+@media(max-width:600px){nav ul li:not(:last-child){display:none}.facts ul{font-size:17px;gap:14px 20px}.hours{grid-template-columns:1fr;row-gap:30px}.hours li{padding-top:24px}.f,.f.h,.f.w{grid-column:span 6;min-height:0;padding:28px 24px}.two{grid-template-columns:1fr}.own-l li{padding:24px 22px 24px 54px}.own-l li::before{left:22px;top:31px}.board{grid-template-columns:1fr 1fr}.steps li{grid-template-columns:46px 1fr;gap:12px}.steps li::before{font-size:38px}.steps h3{font-size:24px}.btn{width:100%;justify-content:center}.end{padding:110px 0 120px}.pl,.box{padding:28px 24px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -218,17 +215,14 @@ footer{background:#f3b58f;color:#3a1f1b;padding:0 0 44px;font-size:14px;text-ali
 
 <section class="light"><div class="wrap own">
   <div>
-    <h2>Pare de alugar uma ferramenta engessada todo mês</h2>
-    <p class="lead">A maioria das ferramentas cobra todo mês, e o atendimento para no dia em que você cancela. Aqui você paga uma vez, recebe uma solução sob medida, e a tecnologia e as conversas ficam com a sua empresa.</p>
+    <h2>Um comercial feito para você, e seu para sempre</h2>
+    <p class="lead">Imagine abrir o celular de manhã e ver que todo mundo que chamou à noite já foi atendido, do jeito que a sua empresa fala. É isso que construímos com você.</p>
   </div>
-  <table class="vs">
-    <thead><tr><th scope="col">Ferramenta alugada</th><th scope="col">Com a Lumen</th></tr></thead>
-    <tbody>
-      <tr><td>Cobra todo mês</td><td>Você paga uma vez</td></tr>
-      <tr><td>Parou de pagar, parou de funcionar</td><td>É seu para sempre</td></tr>
-      <tr><td>Você se adapta ao que vem pronto</td><td>É feito para o seu jeito de atender</td></tr>
-    </tbody>
-  </table>
+  <ul class="own-l">
+    <li><h3>Fala como a sua empresa</h3><p>O tom, as regras e os limites são definidos com você.</p></li>
+    <li><h3>Você paga uma vez</h3><p>A tecnologia, as conversas e os contatos são da sua empresa.</p></li>
+    <li><h3>Você não fica sozinho</h3><p>Treinamento para a equipe, 30 dias de ajustes e 2 anos de garantia do sistema.</p></li>
+  </ul>
 </div></section>
 
 <section id="faz"><div class="wrap">
@@ -250,7 +244,7 @@ footer{background:#f3b58f;color:#3a1f1b;padding:0 0 44px;font-size:14px;text-ali
 </div></section>
 
 <section class="light" id="metodo"><div class="wrap">
-  <div class="head"><h2>Começamos pela sua operação, não pela ferramenta</h2><p class="lead">O Método LUMEN existe para você não comprar tecnologia que ninguém usa.</p></div>
+  <div class="head"><h2>Tudo começa pelo jeito que a sua empresa vende</h2><p class="lead">No Método LUMEN, entendemos como você atende hoje antes de montar qualquer coisa.</p></div>
   <ol class="steps">
     <li><h3>Raio-X</h3><p>Descobrimos como os contatos chegam, quem atende e onde as vendas param.</p></li>
     <li><h3>Oportunidades</h3><p>Você vê o que traz mais ganho e escolhe por onde começar.</p></li>
@@ -271,14 +265,14 @@ footer{background:#f3b58f;color:#3a1f1b;padding:0 0 44px;font-size:14px;text-ali
       <ul><li>Tudo do Intermediário</li><li>Confirma o horário antes do dia</li><li>Lembra do retorno e chama quem sumiu</li><li>Volta a falar com quem perguntou e não marcou</li></ul></div>
   </div>
   <p class="war">2 anos de garantia do sistema em todos os planos</p>
-  <p class="cond">Pagamento único, sem mensalidade, fidelidade ou multa. O uso de IA, hospedagem e WhatsApp é pago direto aos fornecedores, porque o sistema é seu: cerca de R$ 200 por mês, conforme o volume. A maioria das outras soluções também cobra uso à parte, além da mensalidade.</p>
+  <p class="cond">Pagamento único, sem mensalidade, fidelidade ou multa. O uso de IA, hospedagem e WhatsApp é pago direto aos fornecedores, porque o sistema é seu: cerca de R$ 200 por mês, conforme o volume.</p>
   <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20descobrir%20qual%20plano%20serve%20para%20a%20minha%20empresa.">Descobrir meu plano</a></p>
 </div></section>
 
 <section class="light"><div class="wrap">
   <div class="head"><h2>Para quem já vende e quer parar de perder venda</h2></div>
   <div class="two">
-    <div class="box"><h3>Faz sentido se</h3><ul><li>Novos contatos chegam toda semana</li><li>O WhatsApp é um canal importante para você</li><li>A equipe não dá conta de responder e retornar</li><li>Você não quer mensalidade para sempre</li></ul></div>
+    <div class="box"><h3>Faz sentido se</h3><ul><li>Novos contatos chegam toda semana</li><li>O WhatsApp é um canal importante para você</li><li>A equipe não dá conta de responder e retornar</li><li>Você quer um sistema que seja da sua empresa</li></ul></div>
     <div class="box no"><h3>Não é o momento se</h3><ul><li>Você ainda está validando o que vende</li><li>Chegam poucos contatos e todos são bem atendidos</li><li>Você procura garantia de faturamento</li></ul></div>
   </div>
   <div class="safe">
