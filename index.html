@@ -96,9 +96,11 @@ nav ul a:hover{color:#fff}
 .turn{margin-top:56px;font-size:clamp(20px,2vw,25px);line-height:1.45;max-width:34em;color:var(--mu)}
 
 /* simulação */
-#simulacao .head{margin-bottom:28px}
-.ctx{list-style:none;display:flex;flex-wrap:wrap;gap:8px 36px;margin-bottom:44px;font-size:19px;color:var(--mud)}
-.ctx b{font-weight:500;color:var(--ink)}
+#simulacao .head{margin-bottom:44px}
+.lead b{font-weight:500;color:var(--ink)}
+.eq strong{grid-column:1/-1;font-size:19px;line-height:1.35;font-weight:500;letter-spacing:-.012em;color:var(--ink);margin-bottom:18px}
+.eq .e2 strong{color:#fff;margin-bottom:8px}
+.why{margin-top:36px;font-size:20px;line-height:1.5;max-width:37em;color:var(--mud)}
 .eq p{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1.15fr) 44px minmax(0,2.5fr);align-items:end;gap:0 14px;padding:26px 36px;max-width:none}
 .eq span{font-size:17px;line-height:1.35;color:var(--mud)}
 .eq b{display:block;font-weight:500;letter-spacing:-.035em;line-height:1.05;color:var(--ink);font-size:34px;margin-bottom:6px;white-space:nowrap;font-variant-numeric:tabular-nums}
@@ -106,10 +108,10 @@ nav ul a:hover{color:#fff}
 .eq .e1{border-top:1px solid var(--lnd)}
 .eq .e2{background:var(--ink);border-radius:10px;padding:44px 36px}
 .eq .e2 span{color:#b3c0d2}.eq .e2 b{color:#fff;font-size:44px}.eq .e2 i{color:#8593a6}
-.eq .e2 .res{font-size:21px}.eq .e2 .res b{font-size:clamp(64px,8.6vw,118px);line-height:.95;letter-spacing:-.06em;margin-bottom:12px}
+.eq .e2 .res{font-size:21px}.eq .e2 .res b{font-size:clamp(56px,7.5vw,102px);line-height:.95;letter-spacing:-.06em;margin-bottom:12px}
 .eq .e3{border-bottom:1px solid var(--lnd)}
 .eq .e3 .res b{font-size:50px;color:#8a6620}
-.sim-f{margin-top:64px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px}
+.sim-f{margin-top:48px;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:24px 40px}
 .sim-f p{font-size:24px;line-height:1.35;font-weight:500;letter-spacing:-.02em;max-width:26em}
 .btn.dk{background:var(--ink);color:#fff}.btn.dk:hover{background:#24324a}
 .src{margin-top:32px;font-size:14px;line-height:1.55;color:var(--mu);max-width:62em}.light .src{color:var(--mud)}
@@ -188,7 +190,7 @@ details p{color:var(--mu);padding:0 44px 26px 0;max-width:44em}
 footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:var(--mu)}
 
 @media(max-width:1020px){.eq p,.eq .e2{padding-left:22px;padding-right:22px;gap:0 6px;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.15fr) 28px minmax(0,2.2fr)}.eq b{font-size:26px}.eq .e2 b{font-size:30px}.cols{grid-template-columns:1fr 270px}.list{display:none}.info{border-left:1px solid var(--ln)}.own,.faq,.safe{grid-template-columns:1fr;gap:44px}.facts ul{grid-template-columns:1fr 1fr}.facts li{border-right:1px solid var(--ln);border-bottom:1px solid var(--ln);border-left:0}.facts li:nth-child(odd){border-left:1px solid var(--ln)}.plans{grid-template-columns:1fr}.f,.f.h{grid-column:span 3}.f.w{grid-column:span 6}.steps li{grid-template-columns:44px 1fr}.steps p{grid-column:2}section{padding:88px 0}}
-@media(max-width:640px){.ctx{flex-direction:column;gap:4px;margin-bottom:28px;font-size:18px}.eq p,.eq .e2{grid-template-columns:auto 34px 1fr;padding:22px 0;row-gap:16px}.eq .e2{padding:30px 20px}.eq i{padding-bottom:26px}.eq i:nth-of-type(2){display:none}.eq .res{grid-column:1/-1}.eq .e1 .res b{font-size:34px}.eq .e2 .res b{font-size:clamp(42px,14.4vw,84px)}.eq .e3 .res b{font-size:44px}.eq .e3 .res b::before,.eq .e1 .res b::before,.eq .e2 .res b::before{content:"= ";font-weight:400;color:#8593a6;font-size:.5em}.mk{grid-template-columns:1fr}.mk div,.mk div+div{border-left:0;padding:28px 0}.mk div+div{border-top:1px solid var(--ln)}.sim-f{margin-top:48px}.sim-f p{font-size:21px}.wrap{padding:0 20px}nav ul li:not(:last-child){display:none}.brand span{display:none}.intro{padding-top:48px;padding-bottom:52px}.btn{width:100%}.bar{padding:0}.bar>span{display:none}.tabs{width:100%}.tabs button{flex:1;padding:0 6px}.cols{grid-template-columns:1fr}.msgs{padding:20px 16px}.msgs p{max-width:88%}.info{border-left:0;border-top:1px solid var(--ln);padding:20px 18px}.info dd{margin-bottom:12px}.cap{padding-bottom:56px}.facts li{padding:24px 16px;font-size:16px}.hours li{grid-template-columns:1fr;gap:10px;padding:22px 0}.hours p{font-size:18px}.f,.f.h,.f.w{grid-column:span 6;min-height:0;padding:28px 22px}.board{gap:8px}.board div{font-size:13px}.two{grid-template-columns:1fr;gap:44px}.pl{padding:28px 22px}.safe{margin-top:80px}section{padding:72px 0}.end{padding:96px 0}}
+@media(max-width:640px){.eq strong{margin-bottom:0}.eq .e2 strong{margin-bottom:0}.why{font-size:18px}.eq p,.eq .e2{grid-template-columns:auto 34px 1fr;padding:22px 0;row-gap:16px}.eq .e2{padding:30px 20px}.eq i{padding-bottom:26px}.eq i:nth-of-type(2){display:none}.eq .res{grid-column:1/-1}.eq .e1 .res b{font-size:34px}.eq .e2 .res b{font-size:clamp(42px,14.4vw,84px)}.eq .e3 .res b{font-size:44px}.eq .e3 .res b::before,.eq .e1 .res b::before,.eq .e2 .res b::before{content:"= ";font-weight:400;color:#8593a6;font-size:.5em}.mk{grid-template-columns:1fr}.mk div,.mk div+div{border-left:0;padding:28px 0}.mk div+div{border-top:1px solid var(--ln)}.sim-f{margin-top:48px}.sim-f p{font-size:21px}.wrap{padding:0 20px}nav ul li:not(:last-child){display:none}.brand span{display:none}.intro{padding-top:48px;padding-bottom:52px}.btn{width:100%}.bar{padding:0}.bar>span{display:none}.tabs{width:100%}.tabs button{flex:1;padding:0 6px}.cols{grid-template-columns:1fr}.msgs{padding:20px 16px}.msgs p{max-width:88%}.info{border-left:0;border-top:1px solid var(--ln);padding:20px 18px}.info dd{margin-bottom:12px}.cap{padding-bottom:56px}.facts li{padding:24px 16px;font-size:16px}.hours li{grid-template-columns:1fr;gap:10px;padding:22px 0}.hours p{font-size:18px}.f,.f.h,.f.w{grid-column:span 6;min-height:0;padding:28px 22px}.board{gap:8px}.board div{font-size:13px}.two{grid-template-columns:1fr;gap:44px}.pl{padding:28px 22px}.safe{margin-top:80px}section{padding:72px 0}.end{padding:96px 0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -256,16 +258,14 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 </div></section>
 
 <section class="light" id="simulacao"><div class="wrap">
-  <div class="head"><h2>Quanto dinheiro fica na mesa todo mês?</h2></div>
-  <ul class="ctx" aria-label="Exemplo usado na conta">
-    <li><b>10</b> conversas por dia, <b>300</b> no mês</li><li><b>1 em cada 10</b> compra</li><li><b>R$ 2.000</b> por venda</li>
-  </ul>
+  <div class="head"><h2>Quanto dinheiro fica na mesa todo mês?</h2><p class="lead">Imagine uma empresa que recebe <b>10 conversas por dia</b> no WhatsApp, vende para <b>1 em cada 10</b> e ganha <b>R$ 2.000 por venda</b>. No mês, são 300 pessoas chamando.</p></div>
   <div class="eq">
-    <p class="e1"><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
-    <p class="e2"><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 540 mil</b>ficam na mesa</span></p>
-    <p class="e3"><span><b>Só 7</b>a mais comprando</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
+    <p class="e1"><strong>O que ela vende hoje</strong><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
+    <p class="e2"><strong>O que ela deixa de vender</strong><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 540 mil</b>ficam na mesa</span></p>
+    <p class="e3"><strong>E se só 7 dessas 270 pessoas comprassem?</strong><span><b>7</b>a mais</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
   </div>
-  <div class="sim-f"><p>E na sua empresa?</p><a class="btn dk" href="https://wa.me/5511986328969?text=Oi!%20Quero%20simular%20quanto%20dinheiro%20a%20minha%20empresa%20deixa%20na%20mesa.">Simular minha empresa</a></div>
+  <p class="why">Nem todo mundo compraria. Mas muita gente desiste porque a resposta demora ou porque ninguém volta a falar com ela. É aí que a IA trabalha.</p>
+  <div class="sim-f"><p>E na sua empresa, quanto fica na mesa?</p><a class="btn dk" href="https://wa.me/5511986328969?text=Oi!%20Quero%20simular%20quanto%20dinheiro%20a%20minha%20empresa%20deixa%20na%20mesa.">Simular minha empresa</a></div>
   <p class="src">Simulação com números de exemplo, não uma promessa de resultado.</p>
 </div></section>
 
