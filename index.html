@@ -100,6 +100,7 @@ nav ul a:hover{color:#fff}
 .lead b{font-weight:500;color:var(--ink)}
 .eq strong{grid-column:1/-1;font-size:19px;line-height:1.35;font-weight:500;letter-spacing:-.012em;color:var(--ink);margin-bottom:18px}
 .eq .e2 strong{color:#fff;margin-bottom:8px}
+.case{display:grid;grid-template-columns:1fr 1.7fr;gap:20px 48px;margin-bottom:36px}.case h3{font-size:22px}.case ul{list-style:none}.case li{font-size:19px;line-height:1.5;color:var(--mud);padding:5px 0}.case b,.why b{font-weight:500;color:var(--ink)}
 .why{margin-top:36px;font-size:20px;line-height:1.5;max-width:37em;color:var(--mud)}
 .eq p{display:grid;grid-template-columns:minmax(0,1fr) 44px minmax(0,1.15fr) 44px minmax(0,2.5fr);align-items:end;gap:0 14px;padding:26px 36px;max-width:none}
 .eq span{font-size:17px;line-height:1.35;color:var(--mud)}
@@ -118,7 +119,7 @@ nav ul a:hover{color:#fff}
 /* mercado */
 .mk{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--ln);border-bottom:1px solid var(--ln)}
 .mk div{padding:40px 32px 44px 0}.mk div+div{border-left:1px solid var(--ln);padding-left:32px}
-.mk dt{font-size:clamp(48px,6vw,80px);line-height:1;font-weight:500;letter-spacing:-.05em;margin-bottom:18px;white-space:nowrap}
+.mk dt{font-size:clamp(46px,4.9vw,66px);line-height:1;font-weight:500;letter-spacing:-.05em;margin-bottom:18px;white-space:nowrap}
 .mk dd{font-size:18px;line-height:1.5;color:var(--mu);max-width:19em}
 
 .own{display:grid;grid-template-columns:.95fr 1.05fr;gap:88px;align-items:start}
@@ -190,7 +191,7 @@ details p{color:var(--mu);padding:0 44px 26px 0;max-width:44em}
 footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:var(--mu)}
 
 @media(max-width:1020px){.eq p,.eq .e2{padding-left:22px;padding-right:22px;gap:0 6px;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.15fr) 28px minmax(0,2.2fr)}.eq b{font-size:26px}.eq .e2 b{font-size:30px}.cols{grid-template-columns:1fr 270px}.list{display:none}.info{border-left:1px solid var(--ln)}.own,.faq,.safe{grid-template-columns:1fr;gap:44px}.facts ul{grid-template-columns:1fr 1fr}.facts li{border-right:1px solid var(--ln);border-bottom:1px solid var(--ln);border-left:0}.facts li:nth-child(odd){border-left:1px solid var(--ln)}.plans{grid-template-columns:1fr}.f,.f.h{grid-column:span 3}.f.w{grid-column:span 6}.steps li{grid-template-columns:44px 1fr}.steps p{grid-column:2}section{padding:88px 0}}
-@media(max-width:640px){.eq strong{margin-bottom:0}.eq .e2 strong{margin-bottom:0}.why{font-size:18px}.eq p,.eq .e2{grid-template-columns:auto 34px 1fr;padding:22px 0;row-gap:16px}.eq .e2{padding:30px 20px}.eq i{padding-bottom:26px}.eq i:nth-of-type(2){display:none}.eq .res{grid-column:1/-1}.eq .e1 .res b{font-size:34px}.eq .e2 .res b{font-size:clamp(42px,14.4vw,84px)}.eq .e3 .res b{font-size:44px}.eq .e3 .res b::before,.eq .e1 .res b::before,.eq .e2 .res b::before{content:"= ";font-weight:400;color:#8593a6;font-size:.5em}.mk{grid-template-columns:1fr}.mk div,.mk div+div{border-left:0;padding:28px 0}.mk div+div{border-top:1px solid var(--ln)}.sim-f{margin-top:48px}.sim-f p{font-size:21px}.wrap{padding:0 20px}nav ul li:not(:last-child){display:none}.brand span{display:none}.intro{padding-top:48px;padding-bottom:52px}.btn{width:100%}.bar{padding:0}.bar>span{display:none}.tabs{width:100%}.tabs button{flex:1;padding:0 6px}.cols{grid-template-columns:1fr}.msgs{padding:20px 16px}.msgs p{max-width:88%}.info{border-left:0;border-top:1px solid var(--ln);padding:20px 18px}.info dd{margin-bottom:12px}.cap{padding-bottom:56px}.facts li{padding:24px 16px;font-size:16px}.hours li{grid-template-columns:1fr;gap:10px;padding:22px 0}.hours p{font-size:18px}.f,.f.h,.f.w{grid-column:span 6;min-height:0;padding:28px 22px}.board{gap:8px}.board div{font-size:13px}.two{grid-template-columns:1fr;gap:44px}.pl{padding:28px 22px}.safe{margin-top:80px}section{padding:72px 0}.end{padding:96px 0}}
+@media(max-width:640px){.case{grid-template-columns:1fr;gap:10px}.case li{font-size:18px}.eq strong{margin-bottom:0}.eq .e2 strong{margin-bottom:0}.why{font-size:18px}.eq p,.eq .e2{grid-template-columns:auto 34px 1fr;padding:22px 0;row-gap:16px}.eq .e2{padding:30px 20px}.eq i{padding-bottom:26px}.eq i:nth-of-type(2){display:none}.eq .res{grid-column:1/-1}.eq .e1 .res b{font-size:34px}.eq .e2 .res b{font-size:clamp(42px,14.4vw,84px)}.eq .e3 .res b{font-size:44px}.eq .e3 .res b::before,.eq .e1 .res b::before,.eq .e2 .res b::before{content:"= ";font-weight:400;color:#8593a6;font-size:.5em}.mk{grid-template-columns:1fr}.mk div,.mk div+div{border-left:0;padding:28px 0}.mk div+div{border-top:1px solid var(--ln)}.sim-f{margin-top:48px}.sim-f p{font-size:21px}.wrap{padding:0 20px}nav ul li:not(:last-child){display:none}.brand span{display:none}.intro{padding-top:48px;padding-bottom:52px}.btn{width:100%}.bar{padding:0}.bar>span{display:none}.tabs{width:100%}.tabs button{flex:1;padding:0 6px}.cols{grid-template-columns:1fr}.msgs{padding:20px 16px}.msgs p{max-width:88%}.info{border-left:0;border-top:1px solid var(--ln);padding:20px 18px}.info dd{margin-bottom:12px}.cap{padding-bottom:56px}.facts li{padding:24px 16px;font-size:16px}.hours li{grid-template-columns:1fr;gap:10px;padding:22px 0}.hours p{font-size:18px}.f,.f.h,.f.w{grid-column:span 6;min-height:0;padding:28px 22px}.board{gap:8px}.board div{font-size:13px}.two{grid-template-columns:1fr;gap:44px}.pl{padding:28px 22px}.safe{margin-top:80px}section{padding:72px 0}.end{padding:96px 0}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -258,25 +259,27 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 </div></section>
 
 <section class="light" id="simulacao"><div class="wrap">
-  <div class="head"><h2>Quanto dinheiro fica na mesa todo mês?</h2><p class="lead">Imagine uma empresa que recebe <b>10 conversas por dia</b> no WhatsApp, vende para <b>1 em cada 10</b> e ganha <b>R$ 2.000 por venda</b>. No mês, são 300 pessoas chamando.</p></div>
+  <div class="head"><h2>Quanto você deixa de vender para quem já chamou no WhatsApp?</h2><p class="lead">Você investe tempo e dinheiro para o cliente chegar até você. Quando ele chama e vai embora sem comprar, essa venda fica na mesa: ela era possível e não aconteceu.</p></div>
+  <div class="case"><h3>Veja o exemplo de um consultório</h3><ul><li>Recebe <b>10 conversas por dia</b> no WhatsApp, <b>300 por mês</b></li><li>De cada 10 pessoas que chamam, <b>1 fecha</b></li><li>Cada venda vale, em média, <b>R$ 2.000</b></li></ul></div>
   <div class="eq">
-    <p class="e1"><strong>O que ela vende hoje</strong><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
-    <p class="e2"><strong>O que ela deixa de vender</strong><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 540 mil</b>ficam na mesa</span></p>
-    <p class="e3"><strong>E se só 7 dessas 270 pessoas comprassem?</strong><span><b>7</b>a mais</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
+    <p class="e1"><strong>30 pessoas fecham. É o que o consultório vende hoje.</strong><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
+    <p class="e2"><strong>As outras 270 chamaram e foram embora. É a venda que ficou na mesa.</strong><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 540 mil</b>ficam na mesa</span></p>
+    <p class="e3"><strong>Nem todas comprariam. Mas e se só 7 delas voltassem e fechassem?</strong><span><b>7</b>a mais</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
   </div>
-  <p class="why">Nem todo mundo compraria. Mas muita gente desiste porque a resposta demora ou porque ninguém volta a falar com ela. É aí que a IA trabalha.</p>
+  <p class="why"><b>Por que elas vão embora?</b> Muitas vezes, porque a resposta demorou ou porque ninguém voltou a falar com elas. A nossa IA responde na hora e retoma a conversa, para você aproveitar melhor quem já chegou.</p>
   <div class="sim-f"><p>E na sua empresa, quanto fica na mesa?</p><a class="btn dk" href="https://wa.me/5511986328969?text=Oi!%20Quero%20simular%20quanto%20dinheiro%20a%20minha%20empresa%20deixa%20na%20mesa.">Simular minha empresa</a></div>
   <p class="src">Simulação com números de exemplo, não uma promessa de resultado.</p>
 </div></section>
 
 <section id="mercado"><div class="wrap">
-  <div class="head"><h2>Seu concorrente pode já estar respondendo <em>antes de você</em></h2></div>
+  <div class="head"><h2>A IA já está vendendo. <em>Se não for por você, pode ser pelo seu concorrente.</em></h2></div>
   <dl class="mk">
-    <div><dt>63%</dt><dd>das médias e grandes empresas já usam IA no negócio</dd></div>
-    <div><dt>46%</dt><dd>das micro e pequenas empresas também já usam</dd></div>
-    <div><dt>Quase 7x</dt><dd>mais chance de falar com quem decide, respondendo em até 1 hora e não uma hora depois</dd></div>
+    <div><dt>400 lojas</dt><dd>físicas, somadas, já vendem menos do que a assistente de IA do mesmo grupo de viagens</dd></div>
+    <div><dt>3x</dt><dd>mais conversão no WhatsApp com IA do que no aplicativo, em uma grande rede de varejo brasileira</dd></div>
+    <div><dt>R$ 100 mi</dt><dd>em vendas pelo WhatsApp com IA, em menos de um ano, nessa mesma rede</dd></div>
   </dl>
-  <p class="src">Fontes: <a href="https://blogdoibre.fgv.br/posts/uso-de-ia-nos-negocios-no-brasil-0" rel="noopener">Sebrae e FGV IBRE, Uso de IA nos negócios</a>, dezembro de 2025, cerca de 5 mil empresas. <a href="https://hbr.org/2011/03/the-short-life-of-online-sales-leads" rel="noopener">Harvard Business Review</a>, 2011, 1,25 milhão de contatos comerciais nos Estados Unidos.</p>
+  <p class="turn">Em uma pesquisa feita em 97 países, marketing e vendas foi a área em que mais empresas relataram aumento de receita com IA.</p>
+  <p class="src">Fontes: <a href="https://neofeed.com.br/zdr-by-neofeed/ia-da-decolar-ja-vende-mais-do-que-400-lojas-fisicas-do-grupo-juntas/" rel="noopener">NeoFeed</a>, 2026. <a href="https://mercadoeconsumo.com.br/29/09/2026/noticias-varejo/whatsapp-do-magalu-atrai-novos-consumidores-e-conversao-e-tres-vezes-maior-do-que-no-aplicativo/" rel="noopener">Mercado&amp;Consumo</a>, setembro de 2026. <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" rel="noopener">McKinsey, The State of AI</a>, 2026. Resultados dessas empresas, não uma promessa para a sua.</p>
 </div></section>
 
 <section class="light"><div class="wrap own">
