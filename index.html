@@ -5,10 +5,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex">
 <title>Lumen | Eficiência comercial com inteligência artificial</title>
-<meta name="description" content="Transforme mais conversas em vendas e libere sua equipe do trabalho repetitivo. Diagnóstico, estratégia, IA e automações conectando atendimento e vendas.">
+<meta name="description" content="Sua empresa atendendo cada cliente do jeito certo, do primeiro contato até ele se tornar fiel. Atendimento, vendas e pós-venda conectados com estratégia e inteligência artificial.">
 <link rel="canonical" href="https://lumen-strategic-hub.github.io/">
-<meta property="og:title" content="Transforme mais conversas em vendas e libere sua equipe do trabalho repetitivo.">
-<meta property="og:description" content="Descobrimos onde sua empresa perde oportunidades e conectamos atendimento, CRM e acompanhamento.">
+<meta property="og:title" content="Sua empresa atendendo cada cliente do jeito certo, do primeiro contato até ele se tornar fiel.">
+<meta property="og:description" content="Resposta na hora, retorno no dia combinado e cuidado depois da compra. Comece pelo diagnóstico.">
 <meta property="og:url" content="https://lumen-strategic-hub.github.io/">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#070b12">
@@ -207,10 +207,76 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 
 @media(max-width:1020px){.dg{grid-template-columns:1fr;gap:48px}.sol{grid-template-columns:1fr 1fr}.eq p,.eq .e2{padding-left:22px;padding-right:22px;gap:0 6px;grid-template-columns:minmax(0,1fr) 28px minmax(0,1.15fr) 28px minmax(0,2.2fr)}.eq b{font-size:26px}.eq .e2 b{font-size:30px}.cols{grid-template-columns:1fr 270px}.list{display:none}.info{border-left:1px solid var(--ln)}.own,.faq,.safe{grid-template-columns:1fr;gap:44px}.facts ul{grid-template-columns:1fr 1fr}.facts li{border-right:1px solid var(--ln);border-bottom:1px solid var(--ln);border-left:0}.facts li:nth-child(odd){border-left:1px solid var(--ln)}.plans{grid-template-columns:1fr}.f,.f.h{grid-column:span 3}.f.w{grid-column:span 6}.steps li{grid-template-columns:44px 1fr}.steps p{grid-column:2}section{padding:88px 0}}
 @media(max-width:640px){.sol{grid-template-columns:1fr}.sol li{padding:24px 20px}.case{grid-template-columns:1fr;gap:10px}.case li{font-size:18px}.eq strong{margin-bottom:0}.eq .e2 strong{margin-bottom:0}.why{font-size:18px}.eq p,.eq .e2{grid-template-columns:auto 34px 1fr;padding:22px 0;row-gap:16px}.eq .e2{padding:30px 20px}.eq i{padding-bottom:26px}.eq i:nth-of-type(2){display:none}.eq .res{grid-column:1/-1}.eq .e1 .res b{font-size:34px}.eq .e2 .res b{font-size:clamp(42px,14.4vw,84px)}.eq .e3 .res b{font-size:44px}.eq .e3 .res b::before,.eq .e1 .res b::before,.eq .e2 .res b::before{content:"= ";font-weight:400;color:#8593a6;font-size:.5em}.mk{grid-template-columns:1fr}.mk div,.mk div+div{border-left:0;padding:28px 0}.mk div+div{border-top:1px solid var(--ln)}.sim-f{margin-top:48px}.sim-f p{font-size:21px}.wrap{padding:0 20px}nav ul li:not(:last-child){display:none}.brand span{display:none}.intro{padding-top:48px;padding-bottom:52px}.btn{width:100%}.bar{padding:0}.bar>span{display:none}.tabs{width:100%}.tabs button{flex:1;padding:0 6px}.cols{grid-template-columns:1fr}.msgs{padding:20px 16px}.msgs p{max-width:88%}.info{border-left:0;border-top:1px solid var(--ln);padding:20px 18px}.info dd{margin-bottom:12px}.cap{padding-bottom:56px}.facts li{padding:24px 16px;font-size:16px}.hours li{grid-template-columns:1fr;gap:10px;padding:22px 0}.hours p{font-size:18px}.f,.f.h,.f.w{grid-column:span 6;min-height:0;padding:28px 22px}.board{gap:8px}.board div{font-size:13px}.two{grid-template-columns:1fr;gap:44px}.pl{padding:28px 22px}.safe{margin-top:80px}section{padding:72px 0}.end{padding:96px 0}}
+
+/* ícones e visuais */
+.ic{width:24px;height:24px;flex:none;color:var(--gold)}
+.facts li{display:flex;align-items:center;gap:14px}
+.lanes{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.lane{border:1px solid var(--ln);border-radius:10px;padding:28px 28px 12px;background:var(--bg2)}
+.lane.on{border-color:rgba(205,174,109,.45);background:linear-gradient(180deg,#15202f,var(--bg2))}
+.lt{display:flex;align-items:center;gap:10px;font-weight:500;font-size:18px;margin-bottom:18px}
+.lane.off .ic{color:#c46a6a}
+.lane ol{list-style:none;position:relative}
+.lane li{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:baseline;padding:14px 0 14px 22px;position:relative;border-top:1px solid var(--ln)}
+.lane li::before{content:"";position:absolute;left:0;top:22px;width:9px;height:9px;border-radius:50%;background:#2a3a52}
+.lane.on li::before{background:var(--gold)}
+.lane.off li:nth-child(n+3)::before{background:#c46a6a}
+.lane time{font-size:15px;color:var(--mu);font-variant-numeric:tabular-nums}
+.lane span{font-size:17px;line-height:1.4}
+.lane.off li:nth-child(n+3) span{color:var(--mu)}
+.jr{border:1px solid var(--ln);border-radius:10px;overflow:hidden;background:var(--bg2)}
+.jr-nav{display:grid;grid-template-columns:repeat(7,1fr);border-bottom:1px solid var(--ln)}
+.jr-nav button{position:relative;display:flex;flex-direction:column;align-items:center;gap:10px;padding:24px 8px 20px;border:0;border-right:1px solid var(--ln);background:none;color:var(--mu);font:500 15px/1.25 var(--f);cursor:pointer;text-align:center}
+.jr-nav button:last-child{border-right:0}
+.jr-nav button .ic{width:30px;height:30px;color:var(--mu)}
+.jr-nav button:hover{color:#fff}
+.jr-nav button[aria-selected=true]{background:var(--bg3);color:#fff;box-shadow:inset 0 -2px 0 var(--gold)}
+.jr-nav button[aria-selected=true] .ic{color:var(--gold)}
+.jr-p{padding:36px 40px 40px}
+.jr-n{font-size:14px;color:var(--gold);margin-bottom:20px;font-variant-numeric:tabular-nums}
+.jr-g{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.jr-g>div{border-radius:8px;padding:26px 28px}
+.jr-dor{border:1px solid var(--ln)}
+.jr-sol{background:#e6ebf2;color:var(--ink)}
+.jr-g .k{display:flex;align-items:center;gap:8px;font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin-bottom:12px}
+.jr-g .k .ic{width:18px;height:18px}
+.jr-dor .k .ic{color:#c46a6a}.jr-sol .k{color:var(--mud)}.jr-sol .k .ic{color:#8a6620}
+.jr-g p:last-child{font-size:21px;line-height:1.4;letter-spacing:-.012em}
+.jr-dor p:last-child{color:var(--mu)}
+.jr-p.anim .jr-g{animation:in .35s both}
+.mt{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+.mt li{background:#fff;border:1px solid var(--lnd);border-radius:10px;padding:26px 22px 28px;display:flex;flex-direction:column;gap:8px;position:relative}
+.mt li:not(:last-child)::after{content:"";position:absolute;top:44px;right:-15px;width:16px;height:1px;background:#b9c4d2}
+.mt .ic{width:34px;height:34px;color:#8a6620;margin-bottom:10px}
+.mt .q{font-size:14px;color:var(--mud);font-variant-numeric:tabular-nums}
+.mt h3{font-size:21px}.mt li>p:last-child{color:var(--mud);font-size:16px;line-height:1.5}
+.tiles{list-style:none;display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tiles li{border:1px solid var(--ln);border-radius:10px;padding:24px 22px;background:var(--bg2);display:flex;flex-direction:column;gap:8px}
+.tiles .ic{width:30px;height:30px;margin-bottom:8px}
+.tiles b{font-size:18px;font-weight:500;line-height:1.3;letter-spacing:-.01em}.tiles span{color:var(--mu);font-size:15px;line-height:1.5}
+#diagnostico{background:radial-gradient(70% 90% at 100% 0%,#132238 0%,var(--bg) 70%)}
+.seg{margin-bottom:72px}
+.seg>.k,.seg-p .k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mud);margin-bottom:16px}
+.seg-c{display:flex;flex-wrap:wrap;gap:10px}
+.seg-c button{min-height:46px;padding:0 18px;border-radius:999px;border:1px solid #c3ccd8;background:#fff;color:var(--ink);font:500 16px var(--f);cursor:pointer;transition:background .2s,border-color .2s}
+.seg-c button:hover{border-color:var(--ink)}
+.seg-c button[aria-selected=true]{background:var(--ink);border-color:var(--ink);color:#fff}
+.seg-c .more{border-style:dashed;color:var(--mud)}
+.seg-p{margin-top:22px;background:var(--ink);color:#fff;border-radius:10px;padding:30px 32px}
+.seg-p .k{color:#b3c0d2}
+.flow{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:12px;counter-reset:f}
+.flow li{counter-increment:f;position:relative;padding:16px 16px 18px;border:1px solid rgba(165,185,215,.25);border-radius:8px;font-size:16px;line-height:1.4}
+.flow li::before{content:counter(f,decimal-leading-zero);display:block;font-size:13px;color:var(--gold);margin-bottom:8px;font-variant-numeric:tabular-nums}
+.flow li:last-child{border-color:var(--gold)}
+.seg-p.anim .flow li{animation:in .4s both;animation-delay:calc(var(--i)*.08s)}
+.seg-p .note{margin-top:16px;font-size:14px;color:#b3c0d2}
+@media(max-width:1020px){.jr-nav{grid-template-columns:repeat(4,1fr)}.jr-nav button:nth-child(4){border-right:0}.jr-nav button:nth-child(-n+4){border-bottom:1px solid var(--ln)}.mt{grid-template-columns:1fr 1fr}.mt li::after{display:none}.flow{grid-template-columns:1fr 1fr}.lanes{grid-template-columns:1fr}}
+@media(max-width:640px){.facts li{gap:10px}.facts .ic{width:20px;height:20px}.jr-nav{display:flex;overflow-x:auto;scroll-snap-type:x mandatory}.jr-nav button{flex:0 0 31%;scroll-snap-align:start;border-bottom:0!important;padding:18px 6px 16px;font-size:14px}.jr-p{padding:24px 18px 26px}.jr-g{grid-template-columns:1fr;gap:12px}.jr-g>div{padding:20px}.jr-g p:last-child{font-size:18px}.mt{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.lane{padding:22px 18px 8px}.lane li{grid-template-columns:66px 1fr;gap:10px}.lane span{font-size:16px}.seg-c button{min-height:42px;padding:0 14px;font-size:15px}.seg-p{padding:24px 20px}.flow{grid-template-columns:1fr}.seg{margin-bottom:56px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
 <body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-x" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 6l12 12M18 6L6 18"/></symbol><symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol><symbol id="i-cap" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 5h18l-7 8v6l-4-2v-4z"/></symbol><symbol id="i-chat" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 5h16v11H9l-5 4z"/><path d="M8 9.5h8M8 12.5h5"/></symbol><symbol id="i-qual" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r=".6"/></symbol><symbol id="i-crm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="1.5"/><path d="M9 4v16M15 4v16"/></symbol><symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="1.5"/><path d="M3.5 10h17M8 3v4M16 3v4M9 15l2 2 4-4"/></symbol><symbol id="i-loop" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 11a8 8 0 0 0-14.5-4.5L4 8M4 13a8 8 0 0 0 14.5 4.5L20 16"/><path d="M4 4v4h4M20 20v-4h-4"/></symbol><symbol id="i-chart" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20h16M7 16v-5M12 16V7M17 16v-8"/></symbol><symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 8V4h4M20 8V4h-4M4 16v4h4M20 16v4h-4M4 12h16"/></symbol><symbol id="i-bulb" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6M10 21h4M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3z"/></symbol><symbol id="i-net" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="5" cy="12" r="2"/><circle cx="19" cy="5" r="2"/><circle cx="19" cy="19" r="2"/><path d="M7 11l10-5M7 13l10 5"/></symbol><symbol id="i-power" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v8M7 6.5a7 7 0 1 0 10 0"/></symbol><symbol id="i-trend" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></symbol><symbol id="i-bell" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4z"/><path d="M10 21h4"/></symbol><symbol id="i-doc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h8l4 4v14H6z"/><path d="M14 3v4h4M9 12h6M9 16h6"/></symbol><symbol id="i-map" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></symbol><symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l10 18H2z"/><path d="M12 10v5M12 18v.5"/></symbol><symbol id="i-list" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M4 6h1M4 12h1M4 18h1"/></symbol><symbol id="i-key" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="8" cy="15" r="4"/><path d="M11 12l9-9M16 7l3 3"/></symbol></svg>
 <header class="hero">
   <div class="top">
     <canvas id="flow" aria-hidden="true"></canvas>
@@ -258,32 +324,40 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 </header>
 
 <div class="facts"><div class="wrap"><ul>
-  <li>Começa pelo diagnóstico</li><li>Atendimento, CRM e equipe conectados</li><li>Feito sob medida</li><li>Pago uma vez, é seu para sempre</li>
+  <li><svg class="ic" aria-hidden="true"><use href="#i-scan"/></svg>Começa pelo diagnóstico</li><li><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg>Do primeiro contato ao pós-venda</li><li><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg>Feito sob medida</li><li><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg>Pago uma vez, é seu para sempre</li>
 </ul></div></div>
 
 <main>
-<section><div class="wrap">
-  <div class="head"><h2>Responder rápido é só o começo. <em>Quem acompanha o cliente até a venda?</em></h2></div>
-  <ol class="hours">
-    <li><time>10:12</time><p>O cliente pede um orçamento pelo WhatsApp. O atendimento é ótimo.</p></li>
-    <li><time>15:40</time><p>Ele recebe a proposta e diz que vai decidir na semana que vem.</p></li>
-    <li><time>+7 dias</time><p>Ninguém retoma. O vendedor estava em outras conversas e o retorno não ficou anotado em lugar nenhum.</p></li>
-    <li><time>+10 dias</time><p>Ele fecha com outra empresa. No CRM, a proposta continua “em negociação”.</p></li>
-  </ol>
-  <p class="turn">E o cliente que comprou? Se ninguém fala com ele depois, a próxima compra também pode ir para outra empresa.</p>
-  <p class="turn">Mensagens espalhadas, retorno que depende da memória, dados copiados à mão, sistemas que não conversam. O jeito que trouxe sua empresa até aqui não é, necessariamente, o que vai levá-la ao próximo nível.</p>
-  <p class="turn">Nesse caso, conectamos o WhatsApp ao CRM, registramos o retorno combinado e avisamos o vendedor na data certa, com o histórico da conversa em mãos. A equipe ganha tempo para negociar, e você vê quais propostas ainda precisam de atenção.</p>
+<section id="dor"><div class="wrap">
+  <div class="head"><h2>Responder rápido é só o começo. <em>Quem acompanha o cliente até ele voltar?</em></h2></div>
+  <div class="lanes">
+    <div class="lane off"><p class="lt"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Sem acompanhamento</p><ol>
+      <li><time>10:12</time><span>Pede orçamento pelo WhatsApp</span></li>
+      <li><time>15:40</time><span>Recebe a proposta: “vou pensar”</span></li>
+      <li><time>+7 dias</time><span>Ninguém volta a falar com ele</span></li>
+      <li><time>+10 dias</time><span>Fecha com outra empresa</span></li>
+      <li><time>+30 dias</time><span>Não volta e não indica</span></li>
+    </ol></div>
+    <div class="lane on"><p class="lt"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Com a Lumen</p><ol>
+      <li><time>10:12</time><span>Resposta na hora, com o orçamento</span></li>
+      <li><time>15:40</time><span>O retorno combinado fica registrado</span></li>
+      <li><time>+7 dias</time><span>Lembrete e retomada no dia certo</span></li>
+      <li><time>+10 dias</time><span>Fecha com a sua empresa</span></li>
+      <li><time>+30 dias</time><span>Recebe cuidado, volta e indica</span></li>
+    </ol></div>
+  </div>
+  <p class="turn">O jeito que trouxe sua empresa até aqui não é, necessariamente, o que vai levá-la ao próximo nível.</p>
 </div></section>
 
 <section class="light" id="simulacao"><div class="wrap">
-  <div class="head"><h2>Quanto você deixa de vender para quem já chamou no WhatsApp?</h2><p class="lead">Você investe tempo e dinheiro para o cliente chegar até você. Quando ele chama e vai embora sem comprar, essa venda fica na mesa: ela era possível e não aconteceu.</p></div>
+  <div class="head"><h2>Quanto você deixa de vender para quem já chamou no WhatsApp?</h2><p class="lead">Você investe para o cliente chegar até você. Quando ele chama e vai embora sem comprar, essa venda fica na mesa.</p></div>
   <div class="case"><h3>Veja o exemplo de um consultório</h3><ul><li>Recebe <b>10 conversas por dia</b> no WhatsApp, <b>300 por mês</b></li><li>De cada 10 pessoas que chamam, <b>1 fecha</b></li><li>Cada venda vale, em média, <b>R$ 2.000</b></li></ul></div>
   <div class="eq">
     <p class="e1"><strong>30 pessoas fecham. É o que o consultório vende hoje.</strong><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
     <p class="e2"><strong>As outras 270 chamaram e foram embora. É a venda que ficou na mesa.</strong><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 540 mil</b>ficam na mesa</span></p>
     <p class="e3"><strong>Nem todas comprariam. Mas e se só 7 delas voltassem e fechassem?</strong><span><b>7</b>a mais</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
   </div>
-  <p class="why"><b>Por que elas vão embora?</b> Muitas vezes, porque a resposta demorou ou porque ninguém voltou a falar com elas. Com resposta na hora e retorno no dia combinado, você aproveita melhor quem já chegou.</p>
+  <p class="why"><b>Por que elas vão embora?</b> Muitas vezes, porque a resposta demorou ou porque ninguém voltou a falar com elas.</p>
   <div class="sim-f"><p>E na sua empresa, quanto fica na mesa?</p><a class="btn dk" href="https://wa.me/5511986328969?text=Oi!%20Quero%20simular%20quanto%20dinheiro%20a%20minha%20empresa%20deixa%20na%20mesa.">Simular minha empresa</a></div>
   <p class="src">Simulação com números de exemplo, não uma promessa de resultado.</p>
 </div></section>
@@ -295,110 +369,99 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
     <div><dt>3x</dt><dd>mais conversão no WhatsApp com IA do que no aplicativo, em uma grande rede de varejo brasileira</dd></div>
     <div><dt>R$ 100 mi</dt><dd>em vendas pelo WhatsApp com IA, em menos de um ano, nessa mesma rede</dd></div>
   </dl>
-  <p class="turn">Em uma pesquisa feita em 97 países, marketing e vendas foi a área em que mais empresas relataram aumento de receita com IA.</p>
-  <p class="src">Fontes: <a href="https://neofeed.com.br/zdr-by-neofeed/ia-da-decolar-ja-vende-mais-do-que-400-lojas-fisicas-do-grupo-juntas/" rel="noopener">NeoFeed</a>, 2026. <a href="https://mercadoeconsumo.com.br/29/09/2026/noticias-varejo/whatsapp-do-magalu-atrai-novos-consumidores-e-conversao-e-tres-vezes-maior-do-que-no-aplicativo/" rel="noopener">Mercado&amp;Consumo</a>, setembro de 2026. <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" rel="noopener">McKinsey, The State of AI</a>, 2026. Resultados dessas empresas, não uma promessa para a sua.</p>
+  <p class="src">Fontes: <a href="https://neofeed.com.br/zdr-by-neofeed/ia-da-decolar-ja-vende-mais-do-que-400-lojas-fisicas-do-grupo-juntas/" rel="noopener">NeoFeed</a>, 2026. <a href="https://mercadoeconsumo.com.br/29/09/2026/noticias-varejo/whatsapp-do-magalu-atrai-novos-consumidores-e-conversao-e-tres-vezes-maior-do-que-no-aplicativo/" rel="noopener">Mercado&amp;Consumo</a>, setembro de 2026. Resultados dessas empresas, não uma promessa para a sua.</p>
 </div></section>
 
 <section id="jornada"><div class="wrap">
-  <div class="head"><h2>Uma solução para cada etapa <em>da jornada do seu cliente</em></h2><p class="lead">Não vendemos uma ferramenta solta. Olhamos a jornada inteira do seu cliente e conectamos cada etapa. Você começa pelas que trazem mais resultado.</p></div>
-  <ol class="sol">
-    <li><p class="q">01</p><h3>Captação</h3><p class="dor">O contato chega e ninguém sabe de onde ele veio.</p><p class="k">O que a Lumen instala</p><p>Páginas de captação, funis e campanhas ligados ao atendimento, com a origem de cada contato registrada.</p></li>
-    <li><p class="q">02</p><h3>Atendimento</h3><p class="dor">A resposta demora e o cliente procura outra empresa.</p><p class="k">O que a Lumen instala</p><p>Atendente com IA no WhatsApp (SDR com IA), que responde na hora, 24 horas, com as informações da sua empresa.</p></li>
-    <li><p class="q">03</p><h3>Qualificação</h3><p class="dor">O vendedor perde tempo com quem não vai comprar.</p><p class="k">O que a Lumen instala</p><p>O mesmo atendente faz as perguntas certas e passa para a equipe só quem está pronto.</p></li>
-    <li><p class="q">04</p><h3>Gestão comercial</h3><p class="dor">Cada vendedor anota de um jeito, ou não anota.</p><p class="k">O que a Lumen instala</p><p>CRM automatizado, preenchido sozinho, com o histórico de cada cliente.</p></li>
-    <li><p class="q">05</p><h3>Fechamento</h3><p class="dor">O cliente diz “vou pensar” e ninguém volta a falar com ele.</p><p class="k">O que a Lumen instala</p><p>Follow-up automático, agendamento e lembretes no dia combinado.</p></li>
-    <li><p class="q">06</p><h3>Pós-venda</h3><p class="dor">O cliente compra e some.</p><p class="k">O que a Lumen instala</p><p>Boas-vindas, acompanhamento depois da compra e reativação de quem parou de comprar.</p></li>
-    <li><p class="q">07</p><h3>Números</h3><p class="dor">Você não sabe onde está perdendo.</p><p class="k">O que a Lumen instala</p><p>Painel com tempo de resposta, contatos qualificados, retomadas e conversão.</p></li>
-    <li class="ex"><p class="q">Exemplo em uma revenda de veículos</p><p>O interessado chega com a origem registrada. A IA entende o modelo e o perfil, o CRM indica o vendedor, o test drive é marcado e o retorno acontece no dia certo.</p></li>
-  </ol>
-  <div class="sim-f"><p>Em que etapa sua empresa perde mais oportunidades?</p><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20descobrir%20em%20que%20etapa%20minha%20empresa%20perde%20oportunidades.">Encontrar meus gargalos</a></div>
-  <p class="src">Exemplo ilustrativo. Captação pode ser criada ou integrada; gestão contínua de anúncios e produção de conteúdo dependem do que for contratado.</p>
-</div></section>
-
-<section class="light"><div class="wrap own">
-  <div>
-    <h2>Negócios mais inteligentes. Pessoas mais livres.</h2>
-    <p class="lead">Não faz sentido tocar o negócio de hoje com o jeito de trabalhar de dez anos atrás. Mas também não basta instalar uma ferramenta de IA e esperar resultado.</p>
+  <div class="head"><h2>Uma solução para cada etapa <em>da jornada do seu cliente</em></h2><p class="lead">Não vendemos uma ferramenta solta. Conectamos cada etapa, e você começa pelas que trazem mais resultado. Toque em uma etapa.</p></div>
+  <div class="jr">
+    <div class="jr-nav" role="tablist" aria-label="Etapas da jornada" id="jrnav">
+      <button role="tab" aria-selected="true" aria-controls="jp" data-i="0"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg><span>Captação</span></button>
+      <button role="tab" aria-selected="false" aria-controls="jp" data-i="1"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><span>Atendimento</span></button>
+      <button role="tab" aria-selected="false" aria-controls="jp" data-i="2"><svg class="ic" aria-hidden="true"><use href="#i-qual"/></svg><span>Qualificação</span></button>
+      <button role="tab" aria-selected="false" aria-controls="jp" data-i="3"><svg class="ic" aria-hidden="true"><use href="#i-crm"/></svg><span>Gestão comercial</span></button>
+      <button role="tab" aria-selected="false" aria-controls="jp" data-i="4"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg><span>Fechamento</span></button>
+      <button role="tab" aria-selected="false" aria-controls="jp" data-i="5"><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg><span>Pós-venda</span></button>
+      <button role="tab" aria-selected="false" aria-controls="jp" data-i="6"><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg><span>Números</span></button>
+    </div>
+    <div class="jr-p" id="jp" role="tabpanel" aria-live="polite">
+      <p class="jr-n" id="jn">01 de 07</p>
+      <div class="jr-g">
+        <div class="jr-dor"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p id="jd">O contato chega e ninguém sabe de onde ele veio.</p></div>
+        <div class="jr-sol"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p id="js">Páginas de captação, funis e campanhas ligados ao atendimento, com a origem de cada contato registrada.</p></div>
+      </div>
+    </div>
   </div>
-  <ul class="own-l">
-    <li><h3>Primeiro a operação, depois a ferramenta</h3><p>Entendemos como sua empresa vende antes de sugerir qualquer tecnologia.</p></li>
-    <li><h3>Melhorar o certo, não automatizar tudo</h3><p>A IA entra onde faz diferença. Em algumas etapas, a melhor mudança é de processo.</p></li>
-    <li><h3>Sistemas, pessoas e dados conectados</h3><p>Atendimento, CRM e equipe trabalham juntos, com o histórico de cada cliente.</p></li>
-    <li><h3>Tecnologia que libera as pessoas</h3><p>Sua equipe sai do repetitivo e fica com o que exige gente: negociar, decidir e cuidar do cliente.</p></li>
-  </ul>
+  <div class="sim-f"><p>Em que etapa sua empresa perde mais clientes?</p><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20descobrir%20em%20que%20etapa%20minha%20empresa%20perde%20clientes.">Encontrar meus gargalos</a></div>
+  <p class="src">Captação pode ser criada ou integrada; gestão contínua de anúncios e produção de conteúdo dependem do que for contratado.</p>
 </div></section>
 
 <section id="faz"><div class="wrap">
   <div class="head"><h2>O que muda <em>no seu atendimento</em></h2></div>
   <div class="feat">
-    <div class="f w"><h3>Conversa por texto e atende ligação</h3><p>Entende áudio, foto e mensagem escrita, e atende chamada de voz no WhatsApp. O cliente fala do jeito que preferir.</p>
+    <div class="f w"><h3>Conversa por texto e atende ligação</h3><p>Entende áudio, foto e texto, e atende ligação no WhatsApp.</p>
       <div class="v wave" aria-hidden="true"><i style="--h:30"></i><i style="--h:62"></i><i style="--h:88"></i><i style="--h:45"></i><i style="--h:70"></i><i style="--h:100"></i><i style="--h:56"></i><i style="--h:34"></i><i style="--h:78"></i><i style="--h:94"></i><i style="--h:60"></i><i style="--h:40"></i><i style="--h:84"></i><i style="--h:66"></i><i style="--h:98"></i><i style="--h:50"></i><i style="--h:28"></i><i style="--h:72"></i><i style="--h:90"></i><i style="--h:48"></i><i style="--h:64"></i><i style="--h:36"></i><i style="--h:80"></i><i style="--h:54"></i></div></div>
     <div class="f"><h3>Marca o horário</h3><p>Oferece as opções e deixa agendado. A partir do plano Intermediário.</p>
       <div class="v slots" aria-hidden="true"><span><s>8h</s></span><span class="on">9h20</span><span>10h40</span><span>11h</span></div></div>
-    <div class="f h"><h3>Retoma no dia combinado</h3><p>Confirma o que foi marcado, lembra o retorno e volta a falar com quem parou no meio ou pediu orçamento e sumiu. No plano Avançado.</p>
+    <div class="f h"><h3>Retoma no dia combinado</h3><p>Lembra o retorno e volta a falar com quem sumiu. No plano Avançado.</p>
       <div class="v slots" aria-hidden="true"><span>Parou de responder</span><span class="on">Retomada</span></div></div>
-    <div class="f h"><h3>Sabe a hora de chamar você</h3><p>Quando a conversa pede uma pessoa, sua equipe assume com o histórico completo. O cliente não repete nada.</p>
+    <div class="f h"><h3>Chama a sua equipe na hora certa</h3><p>Sua equipe assume com o histórico completo. O cliente não repete nada.</p>
       <div class="v hand" aria-hidden="true"><span>IA</span><i></i><span>Sua equipe</span></div></div>
-    <div class="f w"><h3>Mantém o funil atualizado sozinho</h3><p>Cada conversa entra no painel com etapa e próximo passo, sem ninguém copiar dado à mão. Você vê quais propostas ainda precisam de atenção.</p>
+    <div class="f w"><h3>Mantém o funil atualizado sozinho</h3><p>Cada conversa entra no painel com etapa e próximo passo.</p>
       <div class="v board" aria-hidden="true"><div>Chegou<u></u><u></u><u></u></div><div>Conversando<u></u><u class="y"></u></div><div>Proposta<u class="y"></u><u></u></div><div>Fechou<u class="y"></u></div></div></div>
-    <div class="f"><h3>Cresce com a empresa</h3><p>Dá para criar funções novas e integrar ao sistema que você já usa, depois de uma análise. Você escolhe a IA, como Claude ou ChatGPT, e troca quando quiser.</p>
-      <div class="v slots" aria-hidden="true"><span>Hoje</span><span class="on">+ nova função</span></div></div>
+    <div class="f"><h3>Cuida depois da compra</h3><p>Boas-vindas, acompanhamento e lembrete de voltar.</p>
+      <div class="v slots" aria-hidden="true"><span>Comprou</span><span>Boas-vindas</span><span class="on">Voltou</span></div></div>
   </div>
 </div></section>
 
 <section class="light" id="metodo"><div class="wrap">
-  <div class="head"><h2>Método LUMEN: começamos pela operação, não pela ferramenta</h2><p class="lead">Cinco etapas para sair do improviso e chegar a um comercial conectado, sem precisar mudar tudo de uma vez.</p></div>
-  <ol class="steps">
-    <li><h3>Raio-X</h3><p>Mapeamos como sua empresa atrai, atende, qualifica, vende e acompanha clientes: canais, volumes, pessoas, ferramentas e onde as oportunidades se perdem.</p></li>
-    <li><h3>Oportunidades</h3><p>Mostramos onde IA, automação, integração ou mudança de processo trazem mais ganho, com custo, risco e retorno. Você escolhe por onde começar.</p></li>
-    <li><h3>Arquitetura</h3><p>Desenhamos como canais, IA, CRM e equipe se conectam, com histórico, regras e o momento em que uma pessoa assume.</p></li>
-    <li><h3>Ativação</h3><p>Configuramos, conectamos e testamos com situações reais. Você aprova antes de qualquer coisa falar com clientes.</p></li>
-    <li><h3>Evolução</h3><p>Comparamos o antes e o depois: tempo de resposta, propostas acompanhadas, oportunidades retomadas e horas de trabalho manual economizadas.</p></li>
+  <div class="head"><h2>Método LUMEN: começamos pela operação, <em>não pela ferramenta</em></h2><p class="lead">Cinco etapas, sem precisar mudar tudo de uma vez.</p></div>
+  <ol class="mt">
+    <li><svg class="ic" aria-hidden="true"><use href="#i-scan"/></svg><p class="q">01</p><h3>Raio-X</h3><p>Mapeamos como sua empresa atrai, atende, vende e mantém clientes.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg><p class="q">02</p><h3>Oportunidades</h3><p>Mostramos onde IA, automação ou processo trazem mais ganho.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg><p class="q">03</p><h3>Arquitetura</h3><p>Desenhamos como canais, IA, CRM e equipe se conectam.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-power"/></svg><p class="q">04</p><h3>Ativação</h3><p>Testamos com situações reais. Você aprova antes de ir ao ar.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><p class="q">05</p><h3>Evolução</h3><p>Comparamos o antes e o depois, com números.</p></li>
   </ol>
 </div></section>
 
 <section id="resultados"><div class="wrap dg">
   <div>
     <h2>Antes de levar para a sua empresa, <em>usamos na nossa</em></h2>
-    <p class="lead">A Lumen roda com inteligência artificial e automações na própria operação. Tudo o que recomendamos, testamos primeiro aqui.</p>
-    <p class="lead">Quem chama a Lumen no WhatsApp é atendido pela nossa própria IA. Você pode testar agora.</p>
+    <p class="lead">Tudo o que recomendamos, testamos primeiro na Lumen. Quem chama a gente no WhatsApp é atendido pela nossa própria IA.</p>
     <a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20testar%20o%20atendimento%20com%20IA%20da%20Lumen.">Testar o atendimento</a>
   </div>
-  <div>
-    <h3>O que já funciona na Lumen</h3>
-    <ul class="dg-l">
-      <li><b>Atendimento com IA no WhatsApp</b><span>Responde na hora, entende o que a pessoa precisa e passa para a equipe com o histórico.</span></li>
-      <li><b>Operação com prazos e alertas</b><span>Cada demanda tem prazo, responsável e etapa. O sistema avisa sozinho quando algo atrasa.</span></li>
-      <li><b>Checagem automática antes da revisão</b><span>O que produzimos passa por uma verificação com IA antes de chegar à revisão da equipe.</span></li>
-      <li><b>Documentos montados automaticamente</b><span>Propostas, contratos e briefings saem montados a partir das informações de cada cliente.</span></li>
-    </ul>
-  </div>
+  <ul class="tiles">
+    <li><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg><b>Atendimento com IA no WhatsApp</b><span>Responde na hora e passa para a equipe com o histórico.</span></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg><b>Prazos e alertas automáticos</b><span>O sistema avisa sozinho quando algo atrasa.</span></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Checagem com IA</b><span>Tudo passa por uma verificação antes da revisão.</span></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><b>Documentos montados sozinhos</b><span>Propostas, contratos e briefings.</span></li>
+  </ul>
 </div>
 <div class="wrap"><div class="med">
-  <p>Nos projetos com clientes, registramos os números antes de começar e comparamos depois:</p>
-  <div class="slots"><span>Contatos atendidos</span><span>Tempo de primeira resposta</span><span>Contatos qualificados</span><span>Oportunidades retomadas</span><span>Conversão</span><span>Horas de trabalho manual economizadas</span></div>
+  <p>Nos projetos com clientes, medimos antes e depois:</p>
+  <div class="slots"><span>Contatos atendidos</span><span>Tempo de primeira resposta</span><span>Contatos qualificados</span><span>Oportunidades retomadas</span><span>Conversão</span><span>Clientes que voltam</span></div>
 </div></div></section>
 
 <section id="diagnostico"><div class="wrap dg">
   <div>
     <h2>Diagnóstico de Eficiência Comercial: <em>o primeiro passo</em></h2>
-    <p class="lead">Antes de qualquer tecnologia, você descobre onde sua empresa perde clientes, antes e depois da compra, e o que vale a pena corrigir primeiro.</p>
-    <p class="lead">Depois, você decide. A implantação começa pelo gargalo de maior valor, sem exigir tudo de uma vez.</p>
+    <p class="lead">Você descobre onde sua empresa perde clientes, antes e depois da compra, e o que corrigir primeiro. Depois, você decide.</p>
     <a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20diagn%C3%B3stico%20de%20efici%C3%AAncia%20comercial.">Agendar meu diagnóstico</a>
   </div>
   <div>
     <h3>O que você recebe</h3>
-    <ul class="dg-l">
-      <li><b>Mapa da sua jornada comercial</b><span>Como os clientes chegam, são atendidos, compram e voltam.</span></li>
-      <li><b>Gargalos e oportunidades perdidas</b><span>Onde os contatos esfriam e onde os clientes deixam de voltar.</span></li>
-      <li><b>Prioridades em ordem</b><span>O que traz mais ganho com menos risco, considerando custo e retorno.</span></li>
-      <li><b>Arquitetura recomendada</b><span>Como atendimento, IA, CRM e equipe devem se conectar na sua empresa.</span></li>
+    <ul class="tiles">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg><b>Mapa da sua jornada</b><span>Como os clientes chegam, compram e voltam.</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg><b>Onde você perde clientes</b><span>Onde os contatos esfriam e onde deixam de voltar.</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><b>Prioridades em ordem</b><span>O que traz mais ganho com menos risco.</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg><b>Arquitetura recomendada</b><span>Como atendimento, IA, CRM e equipe se conectam.</span></li>
     </ul>
   </div>
 </div></section>
 
 <section id="planos"><div class="wrap">
-  <div class="head"><h2>Já sabe que o gargalo é o atendimento? <em>Comece por aqui.</em></h2><p class="lead">Para quem quer começar pela entrada dos contatos: responder, qualificar, agendar e retomar. Pagamento único. As outras etapas da jornada são orçadas a partir do diagnóstico.</p></div>
+  <div class="head"><h2>Já sabe que o gargalo é o atendimento? <em>Comece por aqui.</em></h2><p class="lead">Para começar pela entrada dos contatos: responder, qualificar, agendar e retomar. As outras etapas são orçadas a partir do diagnóstico.</p></div>
   <div class="plans">
     <div class="pl"><div><h3>Básico</h3><p class="tag">Atende</p></div><p class="pr"><small>12x de</small>R$ 989,97</p><p class="av">ou <b>R$ 9.900 à vista</b>, com 17% de desconto</p>
       <ul><li>Responde no WhatsApp 24 horas, em segundos</li><li>Entende áudio e foto e atende ligação por voz</li><li>Passa a conversa para a equipe na hora certa</li><li>Funil, painel e assistente para a equipe</li></ul></div>
@@ -412,30 +475,50 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
   <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20descobrir%20qual%20plano%20serve%20para%20a%20minha%20empresa.">Descobrir meu plano</a></p>
 </div></section>
 
-<section class="light"><div class="wrap">
-  <div class="head"><h2>Para empresas estabelecidas que querem vender com mais eficiência</h2></div>
+<section class="light" id="para-quem"><div class="wrap">
+  <div class="head"><h2>Para empresas estabelecidas que querem conquistar e manter clientes</h2></div>
+  <div class="seg">
+    <p class="k">Feito para empresas como</p>
+    <div class="seg-c" role="tablist" aria-label="Segmentos" id="segnav">
+      <button role="tab" aria-selected="true" aria-controls="segp">Revendas de veículos</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Imobiliárias</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Energia solar</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Móveis planejados</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">E-commerce</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Clínicas e consultórios</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Distribuidoras</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Corretoras de seguros</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Empresas de serviços</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Educação</button>
+      <button role="tab" aria-selected="false" aria-controls="segp" class="more">Entre outros</button>
+    </div>
+    <div class="seg-p" id="segp" role="tabpanel" aria-live="polite">
+      <p class="k" id="segt">Exemplo de jornada · Revendas de veículos</p>
+      <ol class="flow" id="segf"><li>Interessado chega pelo anúncio</li><li>A IA entende o modelo e a troca</li><li>Vendedor recebe os dados</li><li>Test drive marcado</li><li>Retorno no dia certo</li></ol>
+      <p class="note">Exemplos ilustrativos de como a jornada pode funcionar em cada segmento.</p>
+    </div>
+  </div>
   <div class="two">
-    <div class="box"><h3>Faz sentido se</h3><ul><li>Sua empresa já tem equipe, clientes e contatos chegando toda semana</li><li>Você usa WhatsApp, CRM ou outros sistemas que não conversam entre si</li><li>Propostas e retornos dependem da memória de alguém</li><li>A equipe perde tempo copiando dados e repetindo respostas</li><li>Você sabe que a IA pode ajudar, mas não sabe onde aplicar</li></ul></div>
+    <div class="box"><h3>Faz sentido se</h3><ul><li>Sua empresa já tem equipe e contatos chegando toda semana</li><li>WhatsApp, CRM e outros sistemas não conversam entre si</li><li>Propostas e retornos dependem da memória de alguém</li><li>Clientes compram uma vez e não voltam</li><li>Você sabe que a IA pode ajudar, mas não sabe onde aplicar</li></ul></div>
     <div class="box no"><h3>Não é o momento se</h3><ul><li>Você ainda está validando o que vende</li><li>Chegam poucos contatos e todos são bem atendidos</li><li>Você procura garantia de faturamento</li><li>Você quer aprender a montar robôs ou prompts</li></ul></div>
   </div>
   <div class="safe">
     <h2>Nada fala com seu cliente sem você aprovar</h2>
-    <div class="lead"><p>Você define o que pode ser dito, testa antes e pode assumir qualquer conversa. Sua equipe recebe treinamento.</p><p>A ativação é gradual e a automação pode ser pausada a qualquer momento.</p></div>
+    <div class="lead"><p>Você define o que pode ser dito, testa antes e pode assumir qualquer conversa. A ativação é gradual e a automação pode ser pausada a qualquer momento.</p></div>
   </div>
 </div></section>
 
 <section id="sobre"><div class="wrap dg">
   <div>
     <h2>Sobre a Lumen</h2>
-    <p class="lead">A Lumen Strategic Hub nasceu no marketing e na estratégia: conteúdo, funis, lançamentos, processos e atendimento a negócios de conhecimento.</p>
-    <p class="lead">Hoje somos especialistas em eficiência comercial. Unimos estratégia, inteligência artificial e automações para que empresas estabelecidas atendam melhor, vendam mais e mantenham seus clientes por mais tempo.</p>
+    <p class="lead">Nascemos no marketing e na estratégia. Hoje somos especialistas em eficiência comercial: unimos estratégia, inteligência artificial e automações para que empresas estabelecidas atendam melhor, vendam mais e mantenham seus clientes por mais tempo.</p>
   </div>
   <div>
     <h3>O que não somos</h3>
     <ul class="dg-l">
-      <li><b>Não somos escola de prompts</b><span>Não ensinamos a usar IA. Construímos a solução dentro da sua operação.</span></li>
+      <li><b>Não somos escola de prompts</b><span>Construímos a solução dentro da sua operação.</span></li>
       <li><b>Não revendemos ferramenta pronta</b><span>Cada sistema é desenhado a partir do jeito que a sua empresa vende.</span></li>
-      <li><b>Não entregamos só recomendações</b><span>Fazemos o diagnóstico e também implantamos, testamos e acompanhamos.</span></li>
+      <li><b>Não entregamos só recomendações</b><span>Fazemos o diagnóstico, implantamos e acompanhamos.</span></li>
     </ul>
   </div>
 </div>
@@ -456,8 +539,8 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
     <details><summary>E se daqui a um ano a minha IA ficar tão desatualizada que não dê mais para usar?</summary><p>Você tem 2 anos de garantia do sistema, como a de uma geladeira. Se ele parar de funcionar ou ficar desatualizado por uma mudança na IA ou no WhatsApp, você chama a Lumen e nós atualizamos sem cobrar nada por isso. A garantia conta a partir da ativação e mantém funcionando o que você contratou. Funções novas são contratadas à parte.</p></details>
     <details><summary>E quando eu mudar um preço, um horário ou um serviço?</summary><p>Sua equipe mesma atualiza. Nós damos o treinamento, e a tecnologia é sua, então você não depende da Lumen para isso. Se preferir que a gente faça, é só contratar um ajuste pontual, sem mensalidade.</p></details>
     <details><summary>Vai parecer um robô falando?</summary><p>O jeito de falar é construído a partir da sua empresa, e você ajusta até aprovar. O cliente é avisado de que fala com uma IA e pode pedir uma pessoa.</p></details>
-    <details><summary>A IA vai substituir a minha equipe?</summary><p>Não. Ela cuida do repetitivo: responder primeiro, registrar e lembrar o retorno. Sua equipe fica com o que pede uma pessoa, como negociar e fechar.</p></details>
-    <details><summary>Como funciona o diagnóstico?</summary><p>Analisamos sua operação comercial: canais, volume de contatos, equipe, ferramentas e onde as oportunidades se perdem. Você recebe o mapa da jornada, os gargalos, as prioridades e a arquitetura recomendada, e decide se quer implantar.</p></details>
+    <details><summary>A IA vai substituir a minha equipe?</summary><p>Não. Ela garante que nenhum cliente fique sem resposta ou sem retorno. Quando a conversa pede uma pessoa, sua equipe assume com o histórico completo.</p></details>
+    <details><summary>Como funciona o diagnóstico?</summary><p>Analisamos como sua empresa atende e vende: canais, volume de contatos, equipe, ferramentas e onde os clientes se perdem, antes e depois da compra. Você recebe o mapa da jornada, os gargalos, as prioridades e a arquitetura recomendada, e decide se quer implantar.</p></details>
     <details><summary>Vocês só cuidam do WhatsApp?</summary><p>Não. Olhamos a jornada inteira, da chegada do cliente ao pós-venda. O atendimento costuma ser o primeiro passo porque é por onde o cliente entra.</p></details>
     <details><summary>Preciso mudar tudo de uma vez?</summary><p>Não. Olhamos o comercial inteiro, mas começamos pelo ponto que traz mais ganho. O resto pode vir depois, no seu ritmo.</p></details>
     <details><summary>E se ela não souber responder?</summary><p>Ela chama alguém da sua equipe. Os limites são definidos com você antes de ativar.</p></details>
@@ -481,7 +564,7 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
   {m:null,n:"Marina Alves",d:["Marina Alves","Primeira consulta","Consulta marcada","Confirmar na sexta-feira"],e:3,l:[["Marina Alves","22:47","Consulta marcada"],["Rafael Torres","22:31","Pediu o endereço"],["Juliana Prado","21:58","Quer remarcar"],["Pedro Lima","21:40","Passado para a equipe"],["Sônia Reis","20:12","Retorno em março"]]},
   {m:["Oi, o apartamento de 2 quartos ainda está disponível?","Oi! Sou a assistente de IA da imobiliária. Está sim. Você procura para morar ou investir?","Morar. Preciso mudar até março","Entendi. Você já tem o financiamento aprovado ou quer ajuda com isso?","Já tenho aprovado","Ótimo. Já passei tudo para a corretora, e ela continua com você sabendo o que precisa."],d:["Rafael Torres","Apartamento, 2 quartos","Pronto para a corretora","Corretora assume a conversa"],e:3,l:[["Rafael Torres","22:47","Pronto para a corretora"],["Carla Nunes","22:20","Quer visitar no sábado"],["Bruno Dias","21:49","Perguntou o condomínio"],["Elisa Moraes","21:15","Financiamento em análise"],["Tiago Rocha","20:38","Procura casa térrea"]]},
   {m:["Esse carro do anúncio aceita troca?","Aceita! Sou a assistente de IA da loja. Qual é o seu carro hoje, modelo e ano?","Um hatch 2019, te mando foto","Recebi a foto, obrigada. Quer vir ver o carro no sábado de manhã?","Pode ser às 10h","Combinado, sábado às 10h. O vendedor já vai ter os dados do seu carro."],d:["Juliana Prado","Compra com troca","Visita marcada","Vendedor recebe os dados do carro"],e:3,l:[["Juliana Prado","22:47","Visita marcada"],["Marcos Leal","22:09","Pediu simulação"],["Aline Costa","21:36","Enviou fotos do usado"],["Fábio Pires","20:54","Passado para a equipe"],["Renata Luz","20:21","Quer test drive"]]}];
-  var $=function(i){return document.getElementById(i)},box=$("msgs"),tabs=[].slice.call(document.querySelectorAll("[role=tab]"));
+  var $=function(i){return document.getElementById(i)},box=$("msgs"),tabs=[].slice.call(document.querySelectorAll(".tabs [role=tab]"));
   D[0].m=[].map.call(box.children,function(p){return p.textContent});
   function el(t,x,c){var e=document.createElement(t);e.textContent=x;if(c)e.className=c;return e}
   function side(n){
@@ -498,6 +581,33 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
   }
   tabs.forEach(function(t,i){t.tabIndex=i?-1:0;t.onclick=function(){show(i)};t.onkeydown=function(e){var d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){e.preventDefault();show((i+d+3)%3,true)}}});
   side(0);
+
+  // Jornada: uma etapa por vez.
+  var J=[["O contato chega e ninguém sabe de onde ele veio.","Páginas de captação, funis e campanhas ligados ao atendimento, com a origem de cada contato registrada."],
+  ["A resposta demora e o cliente procura outra empresa.","Atendente com IA no WhatsApp (SDR com IA), que responde na hora, 24 horas, com as informações da sua empresa."],
+  ["O vendedor gasta a conversa com quem não vai comprar.","O mesmo atendente faz as perguntas certas e passa para a equipe só quem está pronto."],
+  ["Cada vendedor anota de um jeito, ou não anota.","CRM automatizado, preenchido sozinho, com o histórico de cada cliente."],
+  ["O cliente diz “vou pensar” e ninguém volta a falar com ele.","Follow-up automático, agendamento e lembretes no dia combinado."],
+  ["O cliente compra e some.","Boas-vindas, acompanhamento depois da compra e reativação de quem parou de comprar."],
+  ["Você não sabe onde está perdendo clientes.","Painel com tempo de resposta, contatos qualificados, retomadas, conversão e clientes que voltam."]];
+  function tabset(nav,fn){var b=[].slice.call(nav.querySelectorAll("button"));
+    function go(n,f){b.forEach(function(t,i){t.setAttribute("aria-selected",i===n);t.tabIndex=i===n?0:-1});fn(n);if(f)b[n].focus()}
+    b.forEach(function(t,i){t.tabIndex=i?-1:0;t.onclick=function(){go(i)};t.onkeydown=function(e){var d=e.key==="ArrowRight"?1:e.key==="ArrowLeft"?-1:0;if(d){e.preventDefault();go((i+d+b.length)%b.length,true)}}});}
+  function replay(e){e.classList.remove("anim");void e.offsetWidth;e.classList.add("anim")}
+  tabset($("jrnav"),function(n){$("jn").textContent="0"+(n+1)+" de 07";$("jd").textContent=J[n][0];$("js").textContent=J[n][1];replay($("jp"))});
+  // Segmentos: exemplo de jornada em cada um.
+  var S=[["Revendas de veículos",["Interessado chega pelo anúncio","A IA entende o modelo e a troca","Vendedor recebe os dados","Test drive marcado","Retorno no dia certo"]],
+  ["Imobiliárias",["Contato chega pelo portal","A IA entende o imóvel que ele procura","Corretor recebe quem está pronto","Visita marcada","Acompanhamento até a chave"]],
+  ["Energia solar",["Pedido de orçamento chega","A IA coleta a conta de luz","Proposta enviada","Retomada de quem disse “vou pensar”","Pós-venda e indicação"]],
+  ["Móveis planejados",["Cliente pede orçamento","A IA entende o ambiente e o prazo","Projetista recebe o briefing","Retorno no dia combinado","Acompanhamento até a montagem"]],
+  ["E-commerce",["Dúvida chega no WhatsApp","Resposta na hora, com o produto","Carrinho abandonado retomado","Acompanhamento da entrega","Convite para comprar de novo"]],
+  ["Clínicas e consultórios",["Paciente chama à noite","A IA responde e tira dúvidas","Consulta marcada","Confirmação antes do dia","Lembrete do retorno"]],
+  ["Distribuidoras",["Pedido chega pelo WhatsApp","A IA confirma itens e condições","Vendedor recebe o pedido pronto","Lembrete de reposição","Recompra no tempo certo"]],
+  ["Corretoras de seguros",["Pedido de cotação chega","A IA coleta os dados","Corretor recebe a cotação pronta","Retomada de quem não respondeu","Lembrete da renovação"]],
+  ["Empresas de serviços",["Contato chega","A IA entende a necessidade","Reunião marcada","Proposta acompanhada","Pós-venda e indicação"]],
+  ["Educação",["Interessado pergunta sobre o curso","A IA responde e qualifica","Matrícula acompanhada","Boas-vindas ao aluno","Convite para o próximo curso"]],
+  ["Entre outros",["Contato chega","Resposta na hora","Retorno no dia combinado","Venda acompanhada","Cliente que volta e indica"]]];
+  tabset($("segnav"),function(n){$("segt").textContent=n===10?"Sua empresa vende por conversa? A lógica é a mesma":"Exemplo de jornada · "+S[n][0];var f=$("segf");f.textContent="";S[n][1].forEach(function(x,i){var li=el("li",x);li.style.setProperty("--i",i);f.appendChild(li)});replay($("segp"))});
 
   // Linhas: entram dispersas no alto e chegam alinhadas ao sistema.
   var c=$("flow"),x=c.getContext("2d"),still=matchMedia("(prefers-reduced-motion:reduce)").matches,W,H,ls=[],on=true;
