@@ -388,6 +388,24 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .end .phone{margin:0 auto}
 @media(max-width:1020px){.end-g{grid-template-columns:1fr}.dots{grid-template-columns:1fr}}
 @media(max-width:640px){.dg-m{gap:3px}.c-chat{grid-template-columns:1fr}.c-btn{justify-self:start;margin-top:8px}.c-st li{font-size:12px}}
+
+.s::before,.s::after{content:"";position:absolute;inset:0;pointer-events:none;transition:opacity .55s}
+.s::before{background:var(--img) center/cover no-repeat;opacity:.28;filter:grayscale(.35) contrast(1.05)}
+.s::after{background:linear-gradient(180deg,rgba(9,14,22,.6) 0%,rgba(9,14,22,.1) 30%,rgba(9,14,22,.35) 55%,rgba(9,14,22,.9) 85%)}.s-b .bg{display:none}
+.s.on::before{opacity:1;filter:none}
+.s-h,.s-b{z-index:1}
+.s-d{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.seg-p{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);padding:0;overflow:hidden}.seg-p .flow{grid-template-columns:1fr;gap:8px}
+.seg-tx{padding:30px 32px;align-self:center}
+.seg-ph{position:relative;min-height:100%;background:#0f1724}
+.seg-ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.seg-ph::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,18,32,0) 55%,var(--ink) 100%)}
+.seg-ph.anim img{animation:phin .6s both}
+@keyframes phin{from{opacity:.2;transform:scale(1.04)}to{opacity:1;transform:none}}
+.seg-p .seg-ph{order:2}
+.seg-p .seg-ph::after{background:linear-gradient(90deg,var(--ink) 0%,rgba(11,18,32,0) 45%)}
+@media(max-width:1020px){.seg-p{grid-template-columns:1fr}.seg-p .seg-ph{order:0;min-height:200px}.seg-p .seg-ph::after{background:linear-gradient(180deg,rgba(11,18,32,0) 55%,var(--ink) 100%)}}
+@media(max-width:640px){.seg-tx{padding:24px 20px}.seg-p .seg-ph{min-height:180px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -484,9 +502,10 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
       <button role="tab" aria-selected="false" aria-controls="segp" class="more">Entre outros</button>
     </div>
     <div class="seg-p" id="segp" role="tabpanel" aria-live="polite">
-      <p class="k" id="segt">Exemplo de jornada · Revendas de veículos</p>
+      <div class="seg-ph" aria-hidden="true"><img id="segi" src="https://images.unsplash.com/photo-1794208709613-1750c1a0483e?auto=format&fit=crop&w=900&q=70" alt="" loading="lazy" decoding="async"></div>
+      <div class="seg-tx"><p class="k" id="segt">Exemplo de jornada · Revendas de veículos</p>
       <ol class="flow" id="segf"><li>Interessado chega pelo anúncio</li><li>A IA entende o modelo e a troca</li><li>Vendedor recebe os dados</li><li>Test drive marcado</li><li>Retorno no dia certo</li></ol>
-      <p class="note">Exemplos ilustrativos de como a jornada pode funcionar em cada segmento.</p>
+      <p class="note">Exemplos ilustrativos de como a jornada pode funcionar em cada segmento.</p></div>
     </div>
   </div>
 </div></section>
@@ -500,19 +519,19 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
   </div>
   <p class="sp-tip">Toque em uma etapa para ver o que muda.</p>
   <div class="sp" id="sp">
-    <div class="s on"><button class="s-h" aria-expanded="true" aria-controls="sb0"><span class="n">01</span><span class="t">Captação</span><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg></button>
+    <div style="--img:url(https://images.unsplash.com/photo-1526628953301-3e589a6a8b74?auto=format&fit=crop&w=1000&q=70)" class="s on"><button class="s-h" aria-expanded="true" aria-controls="sb0"><span class="n">01</span><span class="t">Captação</span><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg></button>
       <div class="s-b" id="sb0"><svg class="bg" aria-hidden="true"><use href="#i-cap"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>O contato chega e ninguém sabe de onde ele veio.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Páginas de captação, funis e campanhas ligados ao atendimento, com a origem de cada contato registrada.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb1"><span class="n">02</span><span class="t">Atendimento</span><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></button>
+    <div style="--img:url(https://images.unsplash.com/photo-1595349785606-5982d59ef635?auto=format&fit=crop&w=1000&q=70)" class="s"><button class="s-h" aria-expanded="false" aria-controls="sb1"><span class="n">02</span><span class="t">Atendimento</span><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></button>
       <div class="s-b" id="sb1"><svg class="bg" aria-hidden="true"><use href="#i-chat"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>A resposta demora e o cliente procura outra empresa.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Atendente com IA no WhatsApp (SDR com IA), que responde na hora, 24 horas, com as informações da sua empresa.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb2"><span class="n">03</span><span class="t">Qualificação</span><svg class="ic" aria-hidden="true"><use href="#i-qual"/></svg></button>
+    <div style="--img:url(https://images.unsplash.com/photo-1729371568794-fb9c66ab09cf?auto=format&fit=crop&w=1000&q=70)" class="s"><button class="s-h" aria-expanded="false" aria-controls="sb2"><span class="n">03</span><span class="t">Qualificação</span><svg class="ic" aria-hidden="true"><use href="#i-qual"/></svg></button>
       <div class="s-b" id="sb2"><svg class="bg" aria-hidden="true"><use href="#i-qual"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>O vendedor gasta a conversa com quem não vai comprar.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>O mesmo atendente faz as perguntas certas e passa para a equipe só quem está pronto.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb3"><span class="n">04</span><span class="t">Gestão comercial</span><svg class="ic" aria-hidden="true"><use href="#i-crm"/></svg></button>
+    <div style="--img:url(https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=1000&q=70)" class="s"><button class="s-h" aria-expanded="false" aria-controls="sb3"><span class="n">04</span><span class="t">Gestão comercial</span><svg class="ic" aria-hidden="true"><use href="#i-crm"/></svg></button>
       <div class="s-b" id="sb3"><svg class="bg" aria-hidden="true"><use href="#i-crm"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>Cada vendedor anota de um jeito, ou não anota.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>CRM automatizado, preenchido sozinho, com o histórico de cada cliente.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb4"><span class="n">05</span><span class="t">Fechamento</span><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg></button>
+    <div style="--img:url(https://images.unsplash.com/photo-1638262052640-82e94d64664a?auto=format&fit=crop&w=1000&q=70)" class="s"><button class="s-h" aria-expanded="false" aria-controls="sb4"><span class="n">05</span><span class="t">Fechamento</span><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg></button>
       <div class="s-b" id="sb4"><svg class="bg" aria-hidden="true"><use href="#i-cal"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>O cliente diz “vou pensar” e ninguém volta a falar com ele.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Follow-up automático, agendamento e lembretes no dia combinado.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb5"><span class="n">06</span><span class="t">Pós-venda</span><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg></button>
+    <div style="--img:url(https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?auto=format&fit=crop&w=1000&q=70)" class="s"><button class="s-h" aria-expanded="false" aria-controls="sb5"><span class="n">06</span><span class="t">Pós-venda</span><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg></button>
       <div class="s-b" id="sb5"><svg class="bg" aria-hidden="true"><use href="#i-loop"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>O cliente compra e some.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Boas-vindas, acompanhamento depois da compra e reativação de quem parou de comprar.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb6"><span class="n">07</span><span class="t">Números</span><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></button>
+    <div style="--img:url(https://images.unsplash.com/photo-1551288049-bebda4e38f71?auto=format&fit=crop&w=1000&q=70)" class="s"><button class="s-h" aria-expanded="false" aria-controls="sb6"><span class="n">07</span><span class="t">Números</span><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></button>
       <div class="s-b" id="sb6"><svg class="bg" aria-hidden="true"><use href="#i-chart"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>Você não sabe onde está perdendo clientes.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Painel com tempo de resposta, contatos qualificados, retomadas, conversão e clientes que voltam.</p></div></div></div>
   </div>
   <div class="sim-f"><p>Em que etapa sua empresa perde mais clientes?</p><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20descobrir%20em%20que%20etapa%20minha%20empresa%20perde%20clientes.">Encontrar meus gargalos</a></div>
@@ -751,7 +770,9 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
   ["Empresas de serviços",["Contato chega","A IA entende a necessidade","Reunião marcada","Proposta acompanhada","Pós-venda e indicação"]],
   ["Educação",["Interessado pergunta sobre o curso","A IA responde e qualifica","Matrícula acompanhada","Boas-vindas ao aluno","Convite para o próximo curso"]],
   ["Entre outros",["Contato chega","Resposta na hora","Retorno no dia combinado","Venda acompanhada","Cliente que volta e indica"]]];
-  tabset($("segnav"),function(n){$("segt").textContent=n===10?"Sua empresa vende por conversa? A lógica é a mesma":"Exemplo de jornada · "+S[n][0];var f=$("segf");f.textContent="";S[n][1].forEach(function(x,i){var li=el("li",x);li.style.setProperty("--i",i);f.appendChild(li)});replay($("segp"))});
+  var SI=["1794208709613-1750c1a0483e", "1722487631997-cf1e0f92c2c4", "1655300256335-beef51a914fe", "1588854337236-6889d631faa8", "1580674285054-bed31e145f59", "1629909613654-28e377c37b09", "1586528116311-ad8dd3c8310d", "1686771416282-3888ddaf249b", "1714974528737-3e6c7e4d11af", "1758270705067-0d7edee57af0", "1758518731706-be5d5230e5a5"].map(function(i){return "https://images.unsplash.com/photo-"+i+"?auto=format&fit=crop&w=900&q=70"});
+  addEventListener("load",function(){setTimeout(function(){SI.forEach(function(u){new Image().src=u})},1500)});
+  tabset($("segnav"),function(n){var im=$("segi");if(im&&im.src!==SI[n]){im.src=SI[n];replay(im.parentNode)}$("segt").textContent=n===10?"Sua empresa vende por conversa? A lógica é a mesma":"Exemplo de jornada · "+S[n][0];var f=$("segf");f.textContent="";S[n][1].forEach(function(x,i){var li=el("li",x);li.style.setProperty("--i",i);f.appendChild(li)});replay($("segp"))});
 
   // Texto digitado no cartão da IA.
   var TY=["Resposta na hora","Retorno no dia combinado","Cuidado depois da compra"],ty=$("typed"),still2=matchMedia("(prefers-reduced-motion:reduce)").matches;
