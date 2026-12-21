@@ -363,6 +363,31 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .pl.top .fit{background:#f3f5f8;border-color:var(--lnd);color:var(--mud)}.pl.top .fit b{color:var(--ink)}
 @media(max-width:1020px){.sc-r{grid-template-columns:1fr;gap:6px}.sc-r.lb p{display:none}}
 @media(max-width:640px){.sc-r.lb span{font-size:0}.sc-r.lb b{font-size:12px}}
+
+.dots{margin:8px 0 40px;display:grid;grid-template-columns:minmax(0,620px) auto;justify-content:start;gap:20px 48px;align-items:end}
+.dg-m{display:grid;grid-template-columns:repeat(30,1fr);gap:5px;max-width:620px}
+.dg-m i,.dg-k i{display:block;aspect-ratio:1;border-radius:50%;background:#cfd7e2}
+.dg-m i.b,.dg-k i.b{background:var(--ink)}.dg-m i.g,.dg-k i.g{background:#c49a45;box-shadow:0 0 0 3px rgba(196,154,69,.2)}
+.dg-k{display:grid;gap:10px;font-size:15px;color:var(--mud)}.dg-k span{display:flex;align-items:center;gap:10px}.dg-k i{width:12px}
+.safe.first{align-items:center}.safe.first .lead{margin-top:24px}
+.ctl{background:#fff;border:1px solid var(--lnd);border-radius:12px;box-shadow:0 30px 80px rgba(11,18,32,.14);overflow:hidden;color:var(--ink)}
+.c-top{display:flex;align-items:center;gap:12px;padding:18px 22px;border-bottom:1px solid var(--lnd);font-size:15px}
+.c-top b{font-weight:500;margin-right:auto}.c-top em{font-style:normal;font-size:13px;color:#2f8a5e}
+.sw{width:40px;height:22px;border-radius:11px;background:#58c08c;position:relative}.sw i{position:absolute;right:3px;top:3px;width:16px;height:16px;border-radius:50%;background:#fff}
+.c-sec{padding:16px 22px;border-bottom:1px solid var(--lnd)}.c-sec:last-child{border-bottom:0}
+.c-l{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mud);margin-bottom:10px}
+.c-ch{display:flex;flex-wrap:wrap;gap:8px}
+.c-ch span{font-size:14px;padding:6px 12px 6px 28px;border-radius:5px;border:1px solid var(--lnd);color:var(--mud);position:relative}
+.c-ch span::before{content:"";position:absolute;left:10px;top:50%;width:10px;height:10px;margin-top:-5px;border-radius:2px;border:1.5px solid #9aa8ba}
+.c-ch span.on{color:var(--ink)}.c-ch span.on::before{background:var(--ink);border-color:var(--ink)}
+.c-st{list-style:none;display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.c-st li{font-size:13px;padding-top:10px;border-top:3px solid #dde3eb;color:var(--mud)}.c-st li.ok{border-color:#c49a45;color:var(--ink)}
+.c-chat{display:grid;grid-template-columns:1fr auto;align-items:center;gap:4px 16px}.c-chat .c-l{grid-column:1/-1;margin-bottom:2px}
+.c-m{font-size:15px;color:var(--mud)}.c-btn{font-size:14px;font-weight:500;padding:9px 14px;border-radius:6px;background:var(--ink);color:#fff;white-space:nowrap}
+.end-g{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,.8fr);gap:56px;align-items:center}
+.end .phone{margin:0 auto}
+@media(max-width:1020px){.end-g{grid-template-columns:1fr}.dots{grid-template-columns:1fr}}
+@media(max-width:640px){.dg-m{gap:3px}.c-chat{grid-template-columns:1fr}.c-btn{justify-self:start;margin-top:8px}.c-st li{font-size:12px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -518,6 +543,10 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 <section class="light" id="simulacao"><div class="wrap">
   <div class="head"><h2>Quanto você deixa de vender para quem já chamou no WhatsApp?</h2><p class="lead">Você investe para o cliente chegar até você. Quando ele chama e vai embora sem comprar, essa venda fica na mesa.</p></div>
   <div class="case"><h3>Veja o exemplo de um consultório</h3><ul><li>Recebe <b>10 conversas por dia</b> no WhatsApp, <b>300 por mês</b></li><li>De cada 10 pessoas que chamam, <b>1 fecha</b></li><li>Cada venda vale, em média, <b>R$ 2.000</b></li></ul></div>
+  <div class="dots" aria-hidden="true">
+    <div class="dg-m"><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class="g"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div>
+    <div class="dg-k"><span><i class="b"></i>30 compram</span><span><i></i>270 vão embora</span><span><i class="g"></i>7 que poderiam voltar</span></div>
+  </div>
   <div class="eq">
     <p class="e1"><strong>30 pessoas fecham. É o que o consultório vende hoje.</strong><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
     <p class="e2"><strong>As outras 270 chamaram e foram embora. É a venda que ficou na mesa.</strong><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ <span data-n="540">540</span> mil</b>ficam na mesa</span></p>
@@ -625,8 +654,14 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 
 <section class="light" id="seguranca"><div class="wrap">
   <div class="safe first">
-    <h2>Nada fala com seu cliente sem você aprovar</h2>
-    <div class="lead"><p>Você define o que pode ser dito, testa antes e pode assumir qualquer conversa. A ativação é gradual e a automação pode ser pausada a qualquer momento.</p></div>
+    <div><h2>Nada fala com seu cliente sem você aprovar</h2>
+    <div class="lead"><p>Você define o que pode ser dito, testa antes e pode assumir qualquer conversa. A ativação é gradual e a automação pode ser pausada a qualquer momento.</p></div></div>
+    <div class="ctl" aria-hidden="true">
+      <div class="c-top"><b>Controle do atendimento</b><span class="sw"><i></i></span><em>Automação ativa</em></div>
+      <div class="c-sec"><p class="c-l">O que a IA pode dizer</p><div class="c-ch"><span class="on">Serviços e preços</span><span class="on">Horários</span><span class="on">Formas de pagamento</span><span>Descontos</span></div></div>
+      <div class="c-sec"><p class="c-l">Ativação gradual</p><ol class="c-st"><li class="ok">Testes aprovados</li><li class="ok">Parte dos contatos</li><li>Todos os contatos</li></ol></div>
+      <div class="c-sec c-chat"><p class="c-l">Conversa em andamento</p><p class="c-m">Quer visitar o apartamento no sábado</p><span class="c-btn">Assumir conversa</span></div>
+    </div>
   </div>
   <div class="two after">
     <div class="box"><h3>Faz sentido se</h3><ul><li>Sua empresa já tem equipe e contatos chegando toda semana</li><li>WhatsApp, CRM e outros sistemas não conversam entre si</li><li>Propostas e retornos dependem da memória de alguém</li><li>Clientes compram uma vez e não voltam</li><li>Você sabe que a IA pode ajudar, mas não sabe onde aplicar</li></ul></div>
@@ -653,10 +688,21 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
   </div>
 </div></section>
 
-<section class="end"><div class="wrap">
+<section class="end"><div class="wrap end-g"><div>
   <h2>Em que ponto sua empresa perde clientes?</h2>
   <p class="lead">O diagnóstico mostra onde sua empresa perde clientes, antes e depois da compra, e o que vale a pena corrigir primeiro. A conversa começa com a nossa própria inteligência artificial.</p>
   <a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20come%C3%A7ar%20pelo%20diagn%C3%B3stico%20comercial.">Começar pelo diagnóstico</a>
+</div>
+  <div class="phone" aria-hidden="true"><div class="ph-scr">
+    <div class="ph-top"><b>Lumen</b><span><i></i>Assistente de IA · online</span></div>
+    <div class="ph-msgs">
+      <p class="c">Oi! Quero entender como funciona o diagnóstico</p>
+      <p class="l">Oi! Sou a assistente de IA da Lumen. Posso te explicar e já deixar uma conversa marcada. Qual é o seu segmento?</p>
+      <p class="c">Imobiliária</p>
+      <p class="l">Ótimo. Tenho terça às 10h ou quinta às 15h. Qual fica melhor?</p>
+      <p class="typing"><i></i><i></i><i></i></p>
+    </div>
+  </div><span class="chip-f">Respondido em segundos</span></div>
 </div></section>
 </main>
 <footer><div class="wrap">© 2026 Lumen Strategic Hub Ltda. CNPJ 45.363.509/0001-37. <a href="mailto:contato@paulamunhoz.com">contato@paulamunhoz.com</a></div></footer>
