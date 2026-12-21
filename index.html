@@ -449,6 +449,12 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 .ctas{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}.ctas .btn{margin-top:0}.btn.ol{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.4)}.btn.ol:hover{border-color:#fff;background:rgba(255,255,255,.06)}
 @media(max-width:1020px){.facts li:last-child{grid-column:1/-1}}
 @media(max-width:640px){.ctas{flex-direction:column}.ctas .btn{width:100%}}
+.btn{transition:background .2s,transform .2s,border-color .2s;background:#25d366;color:#06210f;font-weight:600;animation:pulo 3.4s ease-in-out infinite,halo 2.4s ease-out infinite}.btn:hover{background:#3ee07c;transform:translateY(-2px);animation-play-state:paused}
+.btn.ol{background:transparent;color:#fff;border:1.5px solid #25d366;animation:none}.btn.ol:hover{background:rgba(37,211,102,.12);border-color:#3ee07c}
+.light .btn.ol{color:#0d6b34;border-color:#1fa855}.light .btn.ol:hover{background:rgba(37,211,102,.12)}
+.sim-f .ctas,.end .ctas{margin-top:0}@media(max-width:640px){.sim-f .ctas{width:100%}}.dg .ctas{margin-top:34px}
+@keyframes pulo{0%,68%,100%{transform:translateY(0)}74%{transform:translateY(-6px)}80%{transform:translateY(0)}86%{transform:translateY(-2px)}92%{transform:translateY(0)}}
+@keyframes halo{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%,100%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -464,7 +470,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
     <div class="wrap intro"><div class="hero-t">
       <h1>Sua empresa atendendo cada cliente do jeito certo, <em>do primeiro contato até ele se tornar fiel.</em></h1>
       <p class="lead">É no atendimento que o cliente decide se compra, se volta e se indica. Conectamos captação, atendimento, vendas e pós-venda com estratégia e <span class="hl">inteligência artificial</span>: resposta na hora, retorno no dia combinado e cuidado depois da compra.</p>
-      <div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20o%20diagn%C3%B3stico%20do%20meu%20comercial.">Quero meu diagnóstico</a></div>
+      <div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20saber%20mais%20sobre%20a%20solu%C3%A7%C3%A3o%20da%20Lumen.">Quero isso na minha empresa</a></div>
       <small class="live"><i></i>Quem responde é a nossa própria inteligência artificial.</small>
     </div>
       <div class="ai" aria-hidden="true"><svg viewBox="0 0 480 480">
@@ -632,7 +638,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
     <p class="e3"><strong>Nem todas comprariam. Mas e se só 7 delas voltassem e fechassem?</strong><span><b>7</b>a mais</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
   </div>
   <p class="why"><b>Por que elas vão embora?</b> Muitas vezes, porque a resposta demorou ou porque ninguém voltou a falar com elas.</p>
-  <div class="sim-f"><p>E na sua empresa, quanto fica na mesa?</p><a class="btn dk" href="https://wa.me/5511986328969?text=Oi!%20Quero%20simular%20quanto%20dinheiro%20a%20minha%20empresa%20deixa%20na%20mesa.">Simular minha empresa</a></div>
+  <div class="sim-f"><p>E na sua empresa, quanto fica na mesa?</p><div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20simular%20quanto%20dinheiro%20a%20minha%20empresa%20deixa%20na%20mesa.">Simular minha empresa</a><a class="btn ol" href="#planos">Ver planos</a></div></div>
   <p class="src">Simulação com números de exemplo, não uma promessa de resultado.</p>
 </div></section>
 
@@ -650,7 +656,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   <div>
     <h2>Diagnóstico de Eficiência Comercial: <em>o primeiro passo</em></h2>
     <p class="lead">Você descobre onde sua empresa perde clientes, antes e depois da compra, e o que corrigir primeiro. Depois, você decide.</p>
-    <a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20diagn%C3%B3stico%20de%20efici%C3%AAncia%20comercial.">Agendar meu diagnóstico</a>
+    <div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20diagn%C3%B3stico%20de%20efici%C3%AAncia%20comercial.">Agendar meu diagnóstico</a><a class="btn ol" href="#planos">Ver planos</a></div>
   </div>
   <div>
     <div class="leak" aria-hidden="true"><p class="k">Exemplo de mapa da jornada</p><div class="lk-g"><div class="lk"><span style="--h:100%"></span><small>Captação</small></div><div class="lk x"><span style="--h:82%"></span><small>Atendimento</small></div><div class="lk"><span style="--h:70%"></span><small>Qualificação</small></div><div class="lk"><span style="--h:64%"></span><small>Gestão</small></div><div class="lk x"><span style="--h:38%"></span><small>Fechamento</small></div><div class="lk"><span style="--h:30%"></span><small>Pós-venda</small></div><div class="lk x"><span style="--h:14%"></span><small>Recompra</small></div></div><p class="lk-l"><i></i>Onde os clientes se perdem</p></div>
@@ -661,26 +667,6 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
       <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><b>Prioridades em ordem</b><span>O que traz mais ganho com menos risco.</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg><b>Arquitetura recomendada</b><span>Como atendimento, IA, CRM e equipe se conectam.</span></li>
     </ul>
-  </div>
-</div></section>
-
-<section id="faz"><div class="wrap">
-  <div class="head"><h2>O que muda <em>no seu atendimento</em></h2></div>
-  <div class="feat">
-    <div class="f"><h3>Inicia a conversa</h3><p>Envia mensagens pela API oficial do WhatsApp para quem pediu contato e para quem já comprou. No plano Avançado.</p>
-      <div class="v slots" aria-hidden="true"><span>Pediu contato</span><span>Mensagem enviada</span><span class="on">Respondeu</span></div></div>
-    <div class="f w"><h3>Conversa por texto e atende ligação</h3><p>Entende áudio, foto e texto, e atende ligação no WhatsApp.</p>
-      <div class="v wave" aria-hidden="true"><i style="--h:30"></i><i style="--h:62"></i><i style="--h:88"></i><i style="--h:45"></i><i style="--h:70"></i><i style="--h:100"></i><i style="--h:56"></i><i style="--h:34"></i><i style="--h:78"></i><i style="--h:94"></i><i style="--h:60"></i><i style="--h:40"></i><i style="--h:84"></i><i style="--h:66"></i><i style="--h:98"></i><i style="--h:50"></i><i style="--h:28"></i><i style="--h:72"></i><i style="--h:90"></i><i style="--h:48"></i><i style="--h:64"></i><i style="--h:36"></i><i style="--h:80"></i><i style="--h:54"></i></div></div>
-    <div class="f"><h3>Marca o horário</h3><p>Oferece as opções e deixa agendado. A partir do plano Intermediário.</p>
-      <div class="v slots" aria-hidden="true"><span><s>8h</s></span><span class="on">9h20</span><span>10h40</span><span>11h</span></div></div>
-    <div class="f"><h3>Retoma no dia combinado</h3><p>Lembra o retorno e volta a falar com quem sumiu. No plano Avançado.</p>
-      <div class="v slots" aria-hidden="true"><span>Parou de responder</span><span class="on">Retomada</span></div></div>
-    <div class="f"><h3>Chama a sua equipe na hora certa</h3><p>Sua equipe assume com o histórico completo. O cliente não repete nada.</p>
-      <div class="v hand" aria-hidden="true"><span>IA</span><i></i><span>Sua equipe</span></div></div>
-    <div class="f w"><h3>Mantém o funil atualizado sozinho</h3><p>Cada conversa entra no painel com etapa e próximo passo.</p>
-      <div class="v board" aria-hidden="true"><div>Chegou<u></u><u></u><u></u></div><div>Conversando<u></u><u class="y"></u></div><div>Proposta<u class="y"></u><u></u></div><div>Fechou<u class="y"></u></div></div></div>
-    <div class="f"><h3>Cuida depois da compra</h3><p>Boas-vindas, acompanhamento e lembrete de voltar.</p>
-      <div class="v slots" aria-hidden="true"><span>Comprou</span><span>Boas-vindas</span><span class="on">Voltou</span></div></div>
   </div>
 </div></section>
 
@@ -732,6 +718,26 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   </dl>
 </div></section>
 
+<section id="faz"><div class="wrap">
+  <div class="head"><h2>O que muda <em>no seu atendimento</em></h2></div>
+  <div class="feat">
+    <div class="f"><h3>Inicia a conversa</h3><p>Envia mensagens pela API oficial do WhatsApp para quem pediu contato e para quem já comprou. No plano Avançado.</p>
+      <div class="v slots" aria-hidden="true"><span>Pediu contato</span><span>Mensagem enviada</span><span class="on">Respondeu</span></div></div>
+    <div class="f w"><h3>Conversa por texto e atende ligação</h3><p>Entende áudio, foto e texto, e atende ligação no WhatsApp.</p>
+      <div class="v wave" aria-hidden="true"><i style="--h:30"></i><i style="--h:62"></i><i style="--h:88"></i><i style="--h:45"></i><i style="--h:70"></i><i style="--h:100"></i><i style="--h:56"></i><i style="--h:34"></i><i style="--h:78"></i><i style="--h:94"></i><i style="--h:60"></i><i style="--h:40"></i><i style="--h:84"></i><i style="--h:66"></i><i style="--h:98"></i><i style="--h:50"></i><i style="--h:28"></i><i style="--h:72"></i><i style="--h:90"></i><i style="--h:48"></i><i style="--h:64"></i><i style="--h:36"></i><i style="--h:80"></i><i style="--h:54"></i></div></div>
+    <div class="f"><h3>Marca o horário</h3><p>Oferece as opções e deixa agendado. A partir do plano Intermediário.</p>
+      <div class="v slots" aria-hidden="true"><span><s>8h</s></span><span class="on">9h20</span><span>10h40</span><span>11h</span></div></div>
+    <div class="f"><h3>Retoma no dia combinado</h3><p>Lembra o retorno e volta a falar com quem sumiu. No plano Avançado.</p>
+      <div class="v slots" aria-hidden="true"><span>Parou de responder</span><span class="on">Retomada</span></div></div>
+    <div class="f"><h3>Chama a sua equipe na hora certa</h3><p>Sua equipe assume com o histórico completo. O cliente não repete nada.</p>
+      <div class="v hand" aria-hidden="true"><span>IA</span><i></i><span>Sua equipe</span></div></div>
+    <div class="f w"><h3>Mantém o funil atualizado sozinho</h3><p>Cada conversa entra no painel com etapa e próximo passo.</p>
+      <div class="v board" aria-hidden="true"><div>Chegou<u></u><u></u><u></u></div><div>Conversando<u></u><u class="y"></u></div><div>Proposta<u class="y"></u><u></u></div><div>Fechou<u class="y"></u></div></div></div>
+    <div class="f"><h3>Cuida depois da compra</h3><p>Boas-vindas, acompanhamento e lembrete de voltar.</p>
+      <div class="v slots" aria-hidden="true"><span>Comprou</span><span>Boas-vindas</span><span class="on">Voltou</span></div></div>
+  </div>
+</div></section>
+
 <section class="light" id="seguranca"><div class="wrap">
   <div class="safe first">
     <div><h2>Nada fala com seu cliente sem você aprovar</h2>
@@ -771,7 +777,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 <section class="end"><canvas class="fx" aria-hidden="true" data-a=".5" data-b="1" data-n=".7" data-m=".8"></canvas><div class="wrap end-g"><div>
   <h2>Em que ponto sua empresa perde clientes?</h2>
   <p class="lead">O diagnóstico mostra onde sua empresa perde clientes, antes e depois da compra, e o que vale a pena corrigir primeiro. A conversa começa com a nossa própria inteligência artificial.</p>
-  <a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20come%C3%A7ar%20pelo%20diagn%C3%B3stico%20comercial.">Começar pelo diagnóstico</a>
+  <div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20come%C3%A7ar%20pelo%20diagn%C3%B3stico%20comercial.">Começar pelo diagnóstico</a><a class="btn ol" href="#planos">Ver planos</a></div>
 </div>
   <div class="phone" aria-hidden="true"><div class="ph-scr">
     <div class="ph-top"><b>Lumen</b><span><i></i>online</span></div>
