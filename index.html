@@ -190,6 +190,7 @@ nav ul a:hover{color:#fff}
 .box.no h3,.box.no li{color:var(--mud)}.box.no ul{border-top-color:#9aa8ba}
 .safe{margin-top:112px;display:grid;grid-template-columns:1fr 1fr;gap:64px;align-items:start}
 .safe p+p{margin-top:16px}
+.safe.first{margin-top:0}.two.after{margin-top:96px}#para-quem .seg{margin-bottom:0}#para-quem .head{margin-bottom:40px}
 
 .faq{display:grid;grid-template-columns:.75fr 1.25fr;gap:64px}
 details{border-top:1px solid var(--ln)}details:last-of-type{border-bottom:1px solid var(--ln)}
@@ -347,7 +348,7 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .rv.in{opacity:1;transform:none}
 @media(max-width:1020px){.aicard{width:250px;bottom:-2%}.aicard .at{font-size:15px}
 .sp{flex-direction:column;height:auto;gap:8px}.s,.s.on{flex:none}.s-h,.s.on .s-h{position:relative;inset:auto;flex-direction:row;justify-content:flex-start;gap:14px;padding:18px 20px;pointer-events:auto}.s-h .t,.s.on .s-h .t{writing-mode:horizontal-tb;transform:none;font-size:19px}.s.on .s-h .t{font-size:22px}.s-h .ic{order:-1}.s-b{position:relative;left:auto;right:auto;bottom:auto;display:none;padding:0 20px 20px}.s.on .s-b{display:grid}.s-b .bg{display:none}}
-@media(max-width:640px){.s-b{grid-template-columns:1fr}.s-b p:last-child{font-size:16px}.mq{padding:22px 0}.mq-r{gap:20px}}
+@media(max-width:640px){.two.after{margin-top:64px}.s-b{grid-template-columns:1fr}.s-b p:last-child{font-size:16px}.mq{padding:22px 0}.mq-r{gap:20px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -426,6 +427,31 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 <div class="mq" aria-hidden="true"><div class="mq-r"><span>Atendimento com IA</span><b>✦</b><span class="g">CRM automatizado</span><b>✦</b><span>Follow-up</span><b>✦</b><span class="g">Agendamento</span><b>✦</b><span>Pós-venda</span><b>✦</b><span class="g">Reativação</span><b>✦</b><span>Painel de indicadores</span><b>✦</b><span class="g">Qualificação</span><b>✦</b><span>Atendimento com IA</span><b>✦</b><span class="g">CRM automatizado</span><b>✦</b><span>Follow-up</span><b>✦</b><span class="g">Agendamento</span><b>✦</b><span>Pós-venda</span><b>✦</b><span class="g">Reativação</span><b>✦</b><span>Painel de indicadores</span><b>✦</b><span class="g">Qualificação</span><b>✦</b></div><div class="mq-r b"><span>Pós-venda</span><b>✦</b><span class="g">Agendamento</span><b>✦</b><span>Follow-up</span><b>✦</b><span class="g">CRM automatizado</span><b>✦</b><span>Atendimento com IA</span><b>✦</b><span class="g">Qualificação</span><b>✦</b><span>Painel de indicadores</span><b>✦</b><span class="g">Reativação</span><b>✦</b><span>Pós-venda</span><b>✦</b><span class="g">Agendamento</span><b>✦</b><span>Follow-up</span><b>✦</b><span class="g">CRM automatizado</span><b>✦</b><span>Atendimento com IA</span><b>✦</b><span class="g">Qualificação</span><b>✦</b><span>Painel de indicadores</span><b>✦</b><span class="g">Reativação</span><b>✦</b></div></div>
 
 <main>
+<section class="light" id="para-quem"><div class="wrap">
+  <div class="head"><h2>Para empresas estabelecidas que querem conquistar e manter clientes</h2></div>
+  <div class="seg">
+    <p class="k">Feito para empresas como</p>
+    <div class="seg-c" role="tablist" aria-label="Segmentos" id="segnav">
+      <button role="tab" aria-selected="true" aria-controls="segp">Revendas de veículos</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Imobiliárias</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Energia solar</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Móveis planejados</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">E-commerce</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Clínicas e consultórios</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Distribuidoras</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Corretoras de seguros</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Empresas de serviços</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Educação</button>
+      <button role="tab" aria-selected="false" aria-controls="segp" class="more">Entre outros</button>
+    </div>
+    <div class="seg-p" id="segp" role="tabpanel" aria-live="polite">
+      <p class="k" id="segt">Exemplo de jornada · Revendas de veículos</p>
+      <ol class="flow" id="segf"><li>Interessado chega pelo anúncio</li><li>A IA entende o modelo e a troca</li><li>Vendedor recebe os dados</li><li>Test drive marcado</li><li>Retorno no dia certo</li></ol>
+      <p class="note">Exemplos ilustrativos de como a jornada pode funcionar em cada segmento.</p>
+    </div>
+  </div>
+</div></section>
+
 <section id="dor"><div class="wrap">
   <div class="head"><h2>Responder rápido é só o começo. <em>Quem acompanha o cliente até ele voltar?</em></h2></div>
   <div class="lanes">
@@ -561,6 +587,29 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
   <p class="src">Imagem ilustrativa do painel. Os números de cada projeto são medidos na sua empresa.</p>
 </div></div></section>
 
+<section id="sobre"><div class="wrap dg">
+  <div>
+    <h2>Sobre a Lumen</h2>
+    <p class="lead">Nascemos no marketing e na estratégia. Hoje somos especialistas em eficiência comercial: unimos estratégia, inteligência artificial e automações para que empresas estabelecidas atendam melhor, vendam mais e mantenham seus clientes por mais tempo.</p>
+  </div>
+  <div>
+    <h3>O que não somos</h3>
+    <ul class="dg-l">
+      <li><b>Não somos escola de prompts</b><span>Construímos a solução dentro da sua operação.</span></li>
+      <li><b>Não revendemos ferramenta pronta</b><span>Cada sistema é desenhado a partir do jeito que a sua empresa vende.</span></li>
+      <li><b>Não entregamos só recomendações</b><span>Fazemos o diagnóstico, implantamos e acompanhamos.</span></li>
+    </ul>
+  </div>
+</div>
+<div class="wrap hist">
+  <dl class="mk">
+    <div><dt>6 dígitos</dt><dd>em lançamentos feitos com clientes</dd></div>
+    <div><dt>Até 5x</dt><dd>de retorno sobre o investimento para clientes</dd></div>
+    <div><dt>+1 ano</dt><dd>de parceria com clientes que seguem ativos</dd></div>
+  </dl>
+  <p class="src">Resultados do nosso trabalho de marketing, conteúdo e lançamentos.</p>
+</div></section>
+
 <section id="diagnostico"><div class="wrap dg">
   <div>
     <h2>Diagnóstico de Eficiência Comercial: <em>o primeiro passo</em></h2>
@@ -594,60 +643,15 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
   <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20descobrir%20qual%20plano%20serve%20para%20a%20minha%20empresa.">Descobrir meu plano</a></p>
 </div></section>
 
-<section class="light" id="para-quem"><div class="wrap">
-  <div class="head"><h2>Para empresas estabelecidas que querem conquistar e manter clientes</h2></div>
-  <div class="seg">
-    <p class="k">Feito para empresas como</p>
-    <div class="seg-c" role="tablist" aria-label="Segmentos" id="segnav">
-      <button role="tab" aria-selected="true" aria-controls="segp">Revendas de veículos</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Imobiliárias</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Energia solar</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Móveis planejados</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">E-commerce</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Clínicas e consultórios</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Distribuidoras</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Corretoras de seguros</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Empresas de serviços</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Educação</button>
-      <button role="tab" aria-selected="false" aria-controls="segp" class="more">Entre outros</button>
-    </div>
-    <div class="seg-p" id="segp" role="tabpanel" aria-live="polite">
-      <p class="k" id="segt">Exemplo de jornada · Revendas de veículos</p>
-      <ol class="flow" id="segf"><li>Interessado chega pelo anúncio</li><li>A IA entende o modelo e a troca</li><li>Vendedor recebe os dados</li><li>Test drive marcado</li><li>Retorno no dia certo</li></ol>
-      <p class="note">Exemplos ilustrativos de como a jornada pode funcionar em cada segmento.</p>
-    </div>
-  </div>
-  <div class="two">
-    <div class="box"><h3>Faz sentido se</h3><ul><li>Sua empresa já tem equipe e contatos chegando toda semana</li><li>WhatsApp, CRM e outros sistemas não conversam entre si</li><li>Propostas e retornos dependem da memória de alguém</li><li>Clientes compram uma vez e não voltam</li><li>Você sabe que a IA pode ajudar, mas não sabe onde aplicar</li></ul></div>
-    <div class="box no"><h3>Não é o momento se</h3><ul><li>Você ainda está validando o que vende</li><li>Chegam poucos contatos e todos são bem atendidos</li><li>Você procura garantia de faturamento</li><li>Você quer aprender a montar robôs ou prompts</li></ul></div>
-  </div>
-  <div class="safe">
+<section class="light" id="seguranca"><div class="wrap">
+  <div class="safe first">
     <h2>Nada fala com seu cliente sem você aprovar</h2>
     <div class="lead"><p>Você define o que pode ser dito, testa antes e pode assumir qualquer conversa. A ativação é gradual e a automação pode ser pausada a qualquer momento.</p></div>
   </div>
-</div></section>
-
-<section id="sobre"><div class="wrap dg">
-  <div>
-    <h2>Sobre a Lumen</h2>
-    <p class="lead">Nascemos no marketing e na estratégia. Hoje somos especialistas em eficiência comercial: unimos estratégia, inteligência artificial e automações para que empresas estabelecidas atendam melhor, vendam mais e mantenham seus clientes por mais tempo.</p>
+  <div class="two after">
+    <div class="box"><h3>Faz sentido se</h3><ul><li>Sua empresa já tem equipe e contatos chegando toda semana</li><li>WhatsApp, CRM e outros sistemas não conversam entre si</li><li>Propostas e retornos dependem da memória de alguém</li><li>Clientes compram uma vez e não voltam</li><li>Você sabe que a IA pode ajudar, mas não sabe onde aplicar</li></ul></div>
+    <div class="box no"><h3>Não é o momento se</h3><ul><li>Você ainda está validando o que vende</li><li>Chegam poucos contatos e todos são bem atendidos</li><li>Você procura garantia de faturamento</li><li>Você quer aprender a montar robôs ou prompts</li></ul></div>
   </div>
-  <div>
-    <h3>O que não somos</h3>
-    <ul class="dg-l">
-      <li><b>Não somos escola de prompts</b><span>Construímos a solução dentro da sua operação.</span></li>
-      <li><b>Não revendemos ferramenta pronta</b><span>Cada sistema é desenhado a partir do jeito que a sua empresa vende.</span></li>
-      <li><b>Não entregamos só recomendações</b><span>Fazemos o diagnóstico, implantamos e acompanhamos.</span></li>
-    </ul>
-  </div>
-</div>
-<div class="wrap hist">
-  <dl class="mk">
-    <div><dt>6 dígitos</dt><dd>em lançamentos feitos com clientes</dd></div>
-    <div><dt>Até 5x</dt><dd>de retorno sobre o investimento para clientes</dd></div>
-    <div><dt>+1 ano</dt><dd>de parceria com clientes que seguem ativos</dd></div>
-  </dl>
-  <p class="src">Resultados do nosso trabalho de marketing, conteúdo e lançamentos.</p>
 </div></section>
 
 <section><div class="wrap faq">
