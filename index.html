@@ -108,7 +108,7 @@ nav ul a:hover{color:#fff}
 .eq i{font-style:normal;font-size:28px;line-height:1.1;color:#8593a6;padding-bottom:30px;text-align:center}
 .eq .e1{border-top:1px solid var(--lnd)}
 .eq .e2{background:var(--ink);border-radius:10px;padding:44px 36px}
-.eq .e2 span{color:#b3c0d2}.eq .e2 b{color:#fff;font-size:44px}.eq .e2 i{color:#8593a6}
+.eq .e2 span{color:#b3c0d2}.eq .res b span[data-n]{display:inline;font-size:inherit;line-height:inherit;color:inherit;letter-spacing:inherit}.eq .e2 b{color:#fff;font-size:44px}.eq .e2 i{color:#8593a6}
 .eq .e2 .res{font-size:21px}.eq .e2 .res b{font-size:clamp(56px,7.5vw,102px);line-height:.95;letter-spacing:-.06em;margin-bottom:12px}
 .eq .e3{border-bottom:1px solid var(--lnd)}
 .eq .e3 .res b{font-size:50px;color:#8a6620}
@@ -431,15 +431,17 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 .cov-b{display:grid;grid-template-columns:repeat(6,1fr);gap:4px}.cov-b i{height:6px;border-radius:3px;background:rgba(165,185,215,.18)}.cov-b i.on{background:var(--gold)}
 .cov-t{font-size:14px;line-height:1.4;color:var(--tx)}
 .pl.top .cov-b i{background:#dfe3ea}.pl.top .cov-b i.on{background:#b8964f}.pl.top .cov-t{color:var(--ink)}.pl.top .cov-k{color:var(--mud)}
-.own2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-.o-c{border:1px solid var(--ln);border-radius:10px;padding:32px;background:var(--bg2)}
-.o-c h3{font-size:20px;font-weight:500;margin-bottom:18px}
-.o-c ul{list-style:none;display:grid;gap:0}
-.o-c li{display:flex;gap:12px;align-items:flex-start;padding:14px 0;border-top:1px solid var(--ln);font-size:16px;line-height:1.45;color:var(--mu)}
-.o-c li .ic{width:18px;height:18px;flex:none;margin-top:3px;color:#c97a7a}
-.o-c.lu{border-color:rgba(205,174,109,.6);background:linear-gradient(180deg,rgba(205,174,109,.08),rgba(205,174,109,.02))}
-.o-c.lu h3{color:var(--gold)}.o-c.lu li{color:var(--tx)}.o-c.lu li .ic{color:var(--gold)}
-@media(max-width:820px){.own2{grid-template-columns:1fr}.o-c{padding:26px 20px}}
+.dono{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);border:1px solid rgba(205,174,109,.5);border-radius:14px;overflow:hidden;background:var(--bg2)}
+.dono-k{padding:48px 44px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;background:radial-gradient(120% 90% at 0% 0%,rgba(205,174,109,.22),rgba(205,174,109,0) 60%),linear-gradient(180deg,rgba(205,174,109,.08),rgba(205,174,109,.02));border-right:1px solid rgba(205,174,109,.3)}
+.dono-i{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(205,174,109,.6);color:var(--gold)}.dono-i .ic{width:28px;height:28px}
+.dono-k p{font-size:clamp(30px,3.4vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:500;color:#fff}.dono-k p em{font-style:normal;color:var(--gold)}
+.dono-l{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.dono-l li{padding:36px 34px;border-left:1px solid var(--ln);border-top:1px solid var(--ln);display:grid;grid-template-columns:22px 1fr;column-gap:12px;row-gap:6px;align-content:start}
+.dono-l li:nth-child(-n+2){border-top:0}.dono-l li:nth-child(odd){border-left:0}
+.dono-l .ic{width:20px;height:20px;color:var(--gold);margin-top:3px;grid-row:span 2}
+.dono-l b{font-size:19px;font-weight:500;color:var(--tx)}.dono-l span{font-size:15.5px;line-height:1.45;color:var(--mu)}
+@media(max-width:1020px){.dono{grid-template-columns:1fr}.dono-k{border-right:0;border-bottom:1px solid rgba(205,174,109,.3);flex-direction:row;align-items:center;gap:24px;padding:36px 32px}}
+@media(max-width:640px){.dono-l{grid-template-columns:1fr}.dono-l li,.dono-l li:nth-child(-n+2){border-left:0;border-top:1px solid var(--ln);padding:24px 20px}.dono-l li:first-child{border-top:0}.dono-k{padding:28px 20px;gap:18px}.dono-i{width:52px;height:52px;flex:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -587,10 +589,10 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 </div></section>
 
 <section id="proprio"><div class="wrap">
-  <div class="head"><h2>Pagar uma vez <em>ou pagar para sempre?</em></h2><p class="lead">Muitas soluções comerciais cobram mensalidade para você usar o sistema delas. Com a Lumen, o sistema é montado nas contas da sua empresa e fica com você.</p></div>
-  <div class="own2">
-    <div class="o-c"><h3>Sistema alugado</h3><ul><li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Mensalidade enquanto usar</li><li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Parou de pagar, perde o acesso</li><li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Conversas e contatos ficam na plataforma deles</li><li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>O mesmo sistema para todos os clientes</li><li><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>O preço pode mudar na renovação</li></ul></div>
-    <div class="o-c lu"><h3>Sistema da sua empresa, com a Lumen</h3><ul><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Pagamento único, mais cerca de R$ 200 por mês de uso, pago direto aos fornecedores</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Parou com a Lumen, tudo continua funcionando</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Conversas e contatos ficam nas contas da sua empresa</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O sistema segue o jeito que a sua empresa vende</li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>2 anos de garantia do sistema</li></ul></div>
+  <div class="head"><h2>Pagar uma vez <em>ou pagar para sempre?</em></h2><p class="lead">Muitas soluções comerciais cobram mensalidade para você usar o sistema delas. Parou de pagar, perde o acesso. Com a Lumen, você paga uma vez e a solução passa a ser da sua empresa.</p></div>
+  <div class="dono">
+    <div class="dono-k"><span class="dono-i"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg></span><p>A solução é <em>da sua empresa.</em></p></div>
+    <ul class="dono-l"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Fica nas contas da sua empresa</b><span>O sistema é montado no que é seu, não na plataforma de um fornecedor.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Continua se você sair</b><span>Parou com a Lumen, tudo continua funcionando.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Os dados são seus</b><span>Conversas e contatos ficam com a sua empresa.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Você ajusta quando quiser</b><span>Sua equipe muda preços, horários e serviços, sem depender da Lumen.</span></li></ul>
   </div>
 </div></section>
 
