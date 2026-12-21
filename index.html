@@ -434,13 +434,17 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 .dono{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.4fr);border:1px solid rgba(205,174,109,.5);border-radius:14px;overflow:hidden;background:var(--bg2)}
 .dono-k{padding:48px 44px;display:flex;flex-direction:column;justify-content:space-between;gap:40px;background:radial-gradient(120% 90% at 0% 0%,rgba(205,174,109,.22),rgba(205,174,109,0) 60%),linear-gradient(180deg,rgba(205,174,109,.08),rgba(205,174,109,.02));border-right:1px solid rgba(205,174,109,.3)}
 .dono-i{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;border:1px solid rgba(205,174,109,.6);color:var(--gold)}.dono-i .ic{width:28px;height:28px}
-.dono-k p{font-size:clamp(30px,3.4vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:500;color:#fff}.dono-k p em{font-style:normal;color:var(--gold)}
-.dono-l{list-style:none;display:grid;grid-template-columns:1fr 1fr}
+.dono-k>p:first-child{font-size:clamp(30px,3.4vw,44px);line-height:1.08;letter-spacing:-.02em;font-weight:500;color:#fff}.dono-k>p:first-child em{font-style:normal;color:var(--gold)}
+.dono-l{list-style:none;display:grid;grid-template-columns:1fr}
 .dono-l li{padding:36px 34px;border-left:1px solid var(--ln);border-top:1px solid var(--ln);display:grid;grid-template-columns:22px 1fr;column-gap:12px;row-gap:6px;align-content:start}
-.dono-l li:nth-child(-n+2){border-top:0}.dono-l li:nth-child(odd){border-left:0}
+.dono-l li{border-left:0}.dono-l li:first-child{border-top:0}
 .dono-l .ic{width:20px;height:20px;color:var(--gold);margin-top:3px;grid-row:span 2}
 .dono-l b{font-size:19px;font-weight:500;color:var(--tx)}.dono-l span{font-size:15.5px;line-height:1.45;color:var(--mu)}
-@media(max-width:1020px){.dono{grid-template-columns:1fr}.dono-k{border-right:0;border-bottom:1px solid rgba(205,174,109,.3);flex-direction:row;align-items:center;gap:24px;padding:36px 32px}}
+.dono-v{display:grid;gap:8px}.dono-t{font-size:13px;color:#b3c0d2;letter-spacing:.02em}.dono-t.g{color:var(--gold);margin-top:8px}
+.dono-r{display:grid;grid-template-columns:repeat(18,1fr);gap:4px}.dono-r i{aspect-ratio:1;border-radius:3px;background:#5f7290}
+.dono-r.g i{background:transparent;border:1px solid rgba(205,174,109,.35)}.dono-r.g i.on{background:var(--gold);border-color:var(--gold)}
+.dono-n{font-size:14px;line-height:1.45;color:var(--mu)}
+@media(max-width:1020px){.dono{grid-template-columns:1fr}.dono-k{border-right:0;border-bottom:1px solid rgba(205,174,109,.3);gap:28px;padding:36px 32px}}
 @media(max-width:640px){.dono-l{grid-template-columns:1fr}.dono-l li,.dono-l li:nth-child(-n+2){border-left:0;border-top:1px solid var(--ln);padding:24px 20px}.dono-l li:first-child{border-top:0}.dono-k{padding:28px 20px;gap:18px}.dono-i{width:52px;height:52px;flex:none}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
@@ -591,8 +595,13 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 <section id="proprio"><div class="wrap">
   <div class="head"><h2>Pagar uma vez <em>ou pagar para sempre?</em></h2><p class="lead">Muitas soluções comerciais cobram mensalidade para você usar o sistema delas. Parou de pagar, perde o acesso. Com a Lumen, você paga uma vez e a solução passa a ser da sua empresa.</p></div>
   <div class="dono">
-    <div class="dono-k"><span class="dono-i"><svg class="ic" aria-hidden="true"><use href="#i-key"/></svg></span><p>A solução é <em>da sua empresa.</em></p></div>
-    <ul class="dono-l"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Fica nas contas da sua empresa</b><span>O sistema é montado no que é seu, não na plataforma de um fornecedor.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Continua se você sair</b><span>Parou com a Lumen, tudo continua funcionando.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Os dados são seus</b><span>Conversas e contatos ficam com a sua empresa.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Você ajusta quando quiser</b><span>Sua equipe muda preços, horários e serviços, sem depender da Lumen.</span></li></ul>
+    <div class="dono-k"><p>Você paga uma vez. <em>Não todo mês.</em></p>
+      <div class="dono-v" role="img" aria-label="Em 3 anos: 36 pagamentos de mensalidade. Na Lumen, 1 pagamento do sistema.">
+        <span class="dono-t">Mensalidade</span><div class="dono-r"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <span class="dono-t g">Lumen</span><div class="dono-r g"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <p class="dono-n">Em 3 anos: 36 pagamentos de mensalidade. Na Lumen, 1 pagamento do sistema.</p></div>
+    <ul class="dono-l"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>O custo para de crescer</b><span>O valor do sistema não se repete todo mês nem sobe na renovação.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Um funcionário vitalício</b><span>A solução trabalha junto com a sua equipe todos os dias, a qualquer hora, por quanto tempo a sua empresa quiser.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>É da sua empresa, para sempre</b><span>O sistema, as conversas e os contatos ficam com você e continuam funcionando mesmo se um dia você parar de trabalhar com a Lumen.</span></li></ul>
   </div>
 </div></section>
 
