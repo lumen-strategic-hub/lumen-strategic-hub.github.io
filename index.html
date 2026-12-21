@@ -410,6 +410,22 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 .cmp .na{font-size:15px;color:#6f7d91}
 
 @media(max-width:640px){.cmp{min-width:0}.cmp thead,.cmp tbody{display:block}.cmp tr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.cmp thead th:first-child{display:none}.cmp thead th{font-size:15px;padding:16px 12px}.cmp tbody th{grid-column:1/-1;width:auto;font-size:15px;font-weight:500;padding:16px 12px 8px}.cmp td{width:auto;border-top:0;padding:4px 12px 16px}.cmp .ok{font-size:15px;gap:6px}.cmp .ok .ic{width:16px;height:16px}.cmp small,.cmp .na,.cmp .no{font-size:13.5px}.cmp small.pay{font-size:14px}}
+
+.fl-g{display:grid;grid-template-columns:4fr 2fr;gap:12px;margin:4px 0 14px;font-size:12px;letter-spacing:.1em;text-transform:uppercase}
+.fl-g span{padding-bottom:8px;border-bottom:1px solid rgba(165,185,215,.3);color:#b3c0d2}.fl-g span+span{border-color:var(--gold);color:var(--gold)}
+#segf{grid-template-columns:repeat(6,minmax(0,1fr));gap:12px;counter-reset:none}
+#segf li{padding:18px 16px 20px;background:rgba(255,255,255,.03);border-color:rgba(165,185,215,.22);display:flex;flex-direction:column;gap:12px}
+#segf li::before{content:none}
+#segf li::after{content:"";position:absolute;top:31px;right:-13px;width:14px;height:1px;background:rgba(165,185,215,.45)}
+#segf li:last-child::after{content:none}
+#segf .st{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.06em;text-transform:uppercase;color:#b3c0d2}
+#segf .st .ic{width:18px;height:18px;color:#8fa3bf;flex:none}
+#segf p{font-size:15.5px;line-height:1.4}
+#segf li.af{border-color:rgba(205,174,109,.55);background:linear-gradient(180deg,rgba(205,174,109,.12),rgba(205,174,109,.03))}
+#segf li.af .st,#segf li.af .st .ic{color:var(--gold)}
+#segf li:nth-child(4)::after{background:var(--gold)}
+@media(max-width:1020px){#segf{grid-template-columns:repeat(3,minmax(0,1fr))}#segf li::after{content:none}.fl-g{display:flex;flex-wrap:wrap;gap:8px 22px}.fl-g span{border:0;padding:0;display:flex;align-items:center;gap:8px}.fl-g span::before{content:"";width:9px;height:9px;border-radius:50%;background:#8fa3bf}.fl-g span+span::before{background:var(--gold)}}
+@media(max-width:640px){.seg-p{padding:24px 18px}#segf{grid-template-columns:1fr;gap:0;padding-left:16px;border-left:1px solid rgba(165,185,215,.3)}#segf li{border:0;background:none;padding:10px 0 14px;gap:4px}#segf li.af{background:none}#segf li::before{content:"";position:absolute;left:-21px;top:16px;width:9px;height:9px;border-radius:50%;background:#8fa3bf;box-shadow:0 0 0 4px var(--ink)}#segf li.af::before{background:var(--gold)}#segf p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
 </style>
 </head>
@@ -493,21 +509,22 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   <div class="seg">
     <p class="k">Feito para empresas como</p>
     <div class="seg-c" role="tablist" aria-label="Segmentos" id="segnav">
-      <button role="tab" aria-selected="true" aria-controls="segp">Revendas de veículos</button>
+      <button role="tab" aria-selected="true" aria-controls="segp">Clínicas e consultórios</button>
       <button role="tab" aria-selected="false" aria-controls="segp">Imobiliárias</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Revendas de veículos</button>
       <button role="tab" aria-selected="false" aria-controls="segp">Energia solar</button>
       <button role="tab" aria-selected="false" aria-controls="segp">Móveis planejados</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">E-commerce</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Clínicas e consultórios</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Distribuidoras</button>
       <button role="tab" aria-selected="false" aria-controls="segp">Corretoras de seguros</button>
-      <button role="tab" aria-selected="false" aria-controls="segp">Empresas de serviços</button>
       <button role="tab" aria-selected="false" aria-controls="segp">Educação</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Empresas de serviços</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">Distribuidoras</button>
+      <button role="tab" aria-selected="false" aria-controls="segp">E-commerce</button>
       <button role="tab" aria-selected="false" aria-controls="segp" class="more">Entre outros</button>
     </div>
     <div class="seg-p" id="segp" role="tabpanel" aria-live="polite">
-      <p class="k" id="segt">Exemplo de jornada · Revendas de veículos</p>
-      <ol class="flow" id="segf"><li>Interessado chega pelo anúncio</li><li>A IA entende o modelo e a troca</li><li>Vendedor recebe os dados</li><li>Test drive marcado</li><li>Retorno no dia certo</li></ol>
+      <p class="k" id="segt">Exemplo de jornada · Clínicas e consultórios</p>
+      <div class="fl-g" aria-hidden="true"><span>Antes da compra</span><span>Depois da compra</span></div>
+      <ol class="flow" id="segf"><li style="--i:0"><span class="st"><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg>Captação</span><p>Paciente chega pelo anúncio ou Instagram</p></li><li style="--i:1"><span class="st"><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg>Atendimento</span><p>A IA responde na hora, até à noite</p></li><li style="--i:2"><span class="st"><svg class="ic" aria-hidden="true"><use href="#i-qual"/></svg>Qualificação</span><p>Entende o tratamento e o convênio</p></li><li style="--i:3"><span class="st"><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg>Fechamento</span><p>Consulta marcada e confirmada na véspera</p></li><li style="--i:4" class="af"><span class="st"><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg>Pós-venda</span><p>Orientação depois da consulta</p></li><li style="--i:5" class="af"><span class="st"><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg>Volta e indica</span><p>Lembrete do retorno e indicação</p></li></ol>
       <p class="note">Exemplos ilustrativos de como a jornada pode funcionar em cada segmento.</p>
     </div>
   </div>
@@ -766,18 +783,9 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   function open(n){sp.forEach(function(e,i){e.classList.toggle("on",i===n);e.firstElementChild.setAttribute("aria-expanded",i===n)})}
   sp.forEach(function(e,i){var h=e.firstElementChild;h.onclick=function(){open(i)};e.onmouseenter=function(){if(matchMedia("(min-width:1021px)").matches)open(i)}});
   // Segmentos: exemplo de jornada em cada um.
-  var S=[["Revendas de veículos",["Interessado chega pelo anúncio","A IA entende o modelo e a troca","Vendedor recebe os dados","Test drive marcado","Retorno no dia certo"]],
-  ["Imobiliárias",["Contato chega pelo portal","A IA entende o imóvel que ele procura","Corretor recebe quem está pronto","Visita marcada","Acompanhamento até a chave"]],
-  ["Energia solar",["Pedido de orçamento chega","A IA coleta a conta de luz","Proposta enviada","Retomada de quem disse “vou pensar”","Pós-venda e indicação"]],
-  ["Móveis planejados",["Cliente pede orçamento","A IA entende o ambiente e o prazo","Projetista recebe o briefing","Retorno no dia combinado","Acompanhamento até a montagem"]],
-  ["E-commerce",["Dúvida chega no WhatsApp","Resposta na hora, com o produto","Carrinho abandonado retomado","Acompanhamento da entrega","Convite para comprar de novo"]],
-  ["Clínicas e consultórios",["Paciente chama à noite","A IA responde e tira dúvidas","Consulta marcada","Confirmação antes do dia","Lembrete do retorno"]],
-  ["Distribuidoras",["Pedido chega pelo WhatsApp","A IA confirma itens e condições","Vendedor recebe o pedido pronto","Lembrete de reposição","Recompra no tempo certo"]],
-  ["Corretoras de seguros",["Pedido de cotação chega","A IA coleta os dados","Corretor recebe a cotação pronta","Retomada de quem não respondeu","Lembrete da renovação"]],
-  ["Empresas de serviços",["Contato chega","A IA entende a necessidade","Reunião marcada","Proposta acompanhada","Pós-venda e indicação"]],
-  ["Educação",["Interessado pergunta sobre o curso","A IA responde e qualifica","Matrícula acompanhada","Boas-vindas ao aluno","Convite para o próximo curso"]],
-  ["Entre outros",["Contato chega","Resposta na hora","Retorno no dia combinado","Venda acompanhada","Cliente que volta e indica"]]];
-  tabset($("segnav"),function(n){$("segt").textContent=n===10?"Sua empresa vende por conversa? A lógica é a mesma":"Exemplo de jornada · "+S[n][0];var f=$("segf");f.textContent="";S[n][1].forEach(function(x,i){var li=el("li",x);li.style.setProperty("--i",i);f.appendChild(li)});replay($("segp"))});
+  var S=[["Clínicas e consultórios", ["Paciente chega pelo anúncio ou Instagram", "A IA responde na hora, até à noite", "Entende o tratamento e o convênio", "Consulta marcada e confirmada na véspera", "Orientação depois da consulta", "Lembrete do retorno e indicação"]], ["Imobiliárias", ["Contato chega pelo portal ou anúncio", "Resposta na hora, com fotos e valores", "Entende o imóvel, a região e o pagamento", "Visita marcada, corretor com o histórico", "Acompanhamento da documentação até a chave", "Novo contato para venda, locação ou indicação"]], ["Revendas de veículos", ["Interessado chega pelo anúncio", "Resposta na hora, com fotos e condições", "Entende o modelo, a troca e o financiamento", "Test drive marcado e retorno de quem disse “vou pensar”", "Acompanhamento depois da entrega e lembrete de revisão", "Contato na hora de trocar de carro e indicação"]], ["Energia solar", ["Pedido de orçamento chega", "A IA responde e coleta a conta de luz", "Entende o consumo e o tipo de imóvel", "Proposta enviada e retorno no dia combinado", "Acompanhamento da instalação e da homologação", "Ampliação do sistema e indicação"]], ["Móveis planejados", ["Cliente pede orçamento", "A IA entende o ambiente e o prazo", "Projetista recebe o briefing pronto", "Retorno no dia combinado até fechar", "Acompanhamento da produção até a montagem", "Novo ambiente e indicação"]], ["Corretoras de seguros", ["Pedido de cotação chega", "A IA responde e coleta os dados", "Corretor recebe a cotação pronta", "Retorno para quem não respondeu", "Acompanhamento durante a vigência", "Renovação no prazo e novos seguros"]], ["Educação", ["Interessado chega pelo anúncio", "A IA tira dúvidas sobre o curso na hora", "Entende o objetivo do aluno", "Matrícula acompanhada até o pagamento", "Boas-vindas e acompanhamento do aluno", "Próximo curso e indicação"]], ["Empresas de serviços", ["Contato chega", "Resposta na hora", "Entende a necessidade e o porte", "Reunião marcada e proposta acompanhada", "Boas-vindas e acompanhamento da entrega", "Renovação, novos serviços e indicação"]], ["Distribuidoras", ["Pedido chega pelo WhatsApp", "A IA confirma itens e condições", "Vendedor recebe o pedido pronto", "Retorno do orçamento parado", "Acompanhamento da entrega", "Lembrete de reposição e recompra"]], ["E-commerce", ["Visitante chega pelo anúncio", "Dúvida respondida na hora, com o produto", "Entende o que ele procura", "Carrinho abandonado retomado", "Acompanhamento da entrega", "Convite para comprar de novo"]], ["Entre outros", ["Contato chega", "Resposta na hora", "Entende o que ele precisa", "Venda acompanhada até fechar", "Cuidado depois da compra", "Cliente que volta e indica"]]];
+  var ST=[["Captação", "cap"], ["Atendimento", "chat"], ["Qualificação", "qual"], ["Fechamento", "cal"], ["Pós-venda", "loop"], ["Volta e indica", "net"]];
+  tabset($("segnav"),function(n){$("segt").textContent=n===10?"Sua empresa vende por conversa? A lógica é a mesma":"Exemplo de jornada · "+S[n][0];var f=$("segf");f.textContent="";S[n][1].forEach(function(x,i){var li=document.createElement("li");li.style.setProperty("--i",i);if(i>3)li.className="af";li.innerHTML='<span class="st"><svg class="ic" aria-hidden="true"><use href="#i-'+ST[i][1]+'"/></svg>'+ST[i][0]+"</span>";var q=document.createElement("p");q.textContent=x;li.appendChild(q);f.appendChild(li)});replay($("segp"))});
 
   // Texto digitado no cartão da IA.
   var TY=["Resposta na hora","Retorno no dia combinado","Cuidado depois da compra"],ty=$("typed"),still2=matchMedia("(prefers-reduced-motion:reduce)").matches;
