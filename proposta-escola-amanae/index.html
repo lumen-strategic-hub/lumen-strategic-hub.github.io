@@ -1,0 +1,451 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<title>Lançamento da Escola de Ámanae · Lumen</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg: #0C0B0F;
+    --bg-card: #14131A;
+    --bg-card-hi: #191722;
+    --accent: #C9A96E;
+    --accent-soft: rgba(201, 169, 110, 0.12);
+    --text: #E8E4DD;
+    --text-soft: #9B978F;
+    --text-muted: #6B6862;
+    --border: rgba(201, 169, 110, 0.15);
+    --white: #FDFCFA;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body {
+    background: var(--bg); color: var(--text);
+    font-family: 'DM Sans', sans-serif; font-weight: 300;
+    line-height: 1.6; min-height: 100vh; overflow-x: hidden;
+  }
+  .noise {
+    position: fixed; inset: 0;
+    background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    pointer-events: none; z-index: 999;
+  }
+  .glow-orb {
+    position: fixed; width: 600px; height: 600px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,169,110,0.06) 0%, transparent 70%);
+    top: -200px; right: -200px; pointer-events: none; z-index: 0;
+  }
+  .glow-orb-2 {
+    position: fixed; width: 500px; height: 500px; border-radius: 50%;
+    background: radial-gradient(circle, rgba(201,169,110,0.04) 0%, transparent 70%);
+    bottom: -150px; left: -150px; pointer-events: none; z-index: 0;
+  }
+  .container {
+    max-width: 940px; margin: 0 auto;
+    padding: 60px 32px 80px; position: relative; z-index: 1;
+  }
+
+  .header { text-align: center; margin-bottom: 56px; animation: fadeUp .8s ease-out both; }
+  .brand {
+    font-weight: 500; font-size: 11px; letter-spacing: 4px; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 32px; display: inline-block;
+    padding: 8px 20px; border: 1px solid var(--border); border-radius: 100px;
+  }
+  .header h1 {
+    font-family: 'Cormorant Garamond', serif; font-weight: 600;
+    font-size: clamp(36px, 6vw, 52px); color: var(--white); line-height: 1.15; margin-bottom: 16px;
+  }
+  .header h1 em { color: var(--accent); font-style: italic; font-weight: 400; }
+  .header .subtitle {
+    font-size: 15px; color: var(--text-soft); max-width: 520px; margin: 0 auto; line-height: 1.7;
+  }
+
+  .valor { margin-bottom: 56px; animation: fadeUp .8s ease-out .08s both; }
+  .valor .abertura {
+    font-size: 16px; color: var(--text); line-height: 1.8; max-width: 640px;
+    margin: 0 auto 32px; text-align: center;
+  }
+  .valor .abertura strong { color: var(--white); font-weight: 500; }
+  .valor-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+  .valor-card {
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px;
+    padding: 26px 24px; transition: border-color .3s, transform .3s;
+  }
+  .valor-card:hover { border-color: var(--accent); transform: translateY(-2px); }
+  .valor-card h3 {
+    font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600;
+    color: var(--white); line-height: 1.25; margin-bottom: 10px;
+  }
+  .valor-card p { font-size: 13px; color: var(--text-soft); line-height: 1.7; }
+  .escolha {
+    text-align: center; margin-bottom: 30px; animation: fadeUp .8s ease-out .1s both;
+  }
+  .escolha .section-label {
+    font-size: 11px; letter-spacing: 3px; text-transform: uppercase;
+    color: var(--accent); margin-bottom: 10px;
+  }
+  .escolha h2 {
+    font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600;
+    color: var(--white); margin-bottom: 8px;
+  }
+  .escolha p { font-size: 14px; color: var(--text-soft); max-width: 560px; margin: 0 auto; }
+
+  .models { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; align-items: stretch; }
+  .model {
+    background: var(--bg-card); border: 1px solid var(--border); border-radius: 20px;
+    padding: 30px 24px; display: flex; flex-direction: column;
+    transition: border-color .3s, transform .3s;
+    animation: fadeUp .8s ease-out both;
+  }
+  .model:nth-child(1) { animation-delay: .12s; }
+  .model:nth-child(2) { animation-delay: .2s; }
+  .model:nth-child(3) { animation-delay: .28s; }
+  .model:hover { border-color: var(--accent); transform: translateY(-2px); }
+
+  .model .tag {
+    align-self: flex-start; padding: 6px 14px; margin-bottom: 14px;
+    background: var(--accent-soft); border: 1px solid var(--border); border-radius: 100px;
+    font-size: 10px; letter-spacing: 2px; text-transform: uppercase;
+    color: var(--accent); font-weight: 500;
+  }
+  .model .name {
+    font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600;
+    color: var(--white); line-height: 1.2; margin-bottom: 6px;
+  }
+  .model .resumo { font-size: 13px; color: var(--text-soft); line-height: 1.6; margin-bottom: 22px; }
+
+  .model ul { list-style: none; }
+  .model li {
+    display: flex; gap: 10px; align-items: flex-start;
+    font-size: 13px; color: var(--text-soft); line-height: 1.55; margin-bottom: 12px;
+  }
+  .model li .mark { color: var(--accent); flex-shrink: 0; font-size: 12px; margin-top: 2px; }
+  .model li strong { color: var(--text); font-weight: 500; }
+  .model li.destaque { color: var(--accent); }
+  .model li.destaque strong { color: var(--accent); font-weight: 500; }
+  .model li.aparte { color: var(--text-muted); }
+  .model li.aparte .mark { color: var(--text-muted); }
+
+  .model .preco-bloco {
+    margin-top: auto; padding-top: 24px; border-top: 1px solid rgba(201,169,110,0.15); text-align: center;
+  }
+  .model .preco {
+    font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 700;
+    color: var(--white); line-height: 1; margin-bottom: 4px;
+  }
+  .model .preco span {
+    font-size: 0.4em; color: var(--accent); font-weight: 400;
+    vertical-align: super; margin-right: 4px;
+  }
+  .model .preco-note {
+    font-size: 12px; color: var(--text-soft); text-transform: uppercase; letter-spacing: 1.2px;
+  }
+  .model .mais {
+    font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--accent); margin: 12px 0 8px;
+  }
+  .model .pct {
+    font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 700;
+    color: var(--white); line-height: 1; margin-bottom: 4px;
+  }
+  .model .pct-note { font-size: 12px; color: var(--text-soft); line-height: 1.55; }
+  .model .sem-com { font-size: 12px; color: var(--text-muted); margin-top: 12px; }
+
+  .fine { font-size: 12px; color: var(--text-muted); margin-top: 28px; text-align: center; line-height: 1.8; }
+
+  .footer {
+    text-align: center; margin-top: 60px; padding-top: 32px;
+    border-top: 1px solid rgba(201,169,110,0.08);
+  }
+  .footer .logo-text {
+    font-family: 'Cormorant Garamond', serif; font-size: 24px;
+    font-weight: 600; color: var(--accent); margin-bottom: 8px;
+  }
+  .footer p { font-size: 12px; color: var(--text-muted); }
+
+  @keyframes fadeUp {
+    from { opacity: 0; transform: translateY(24px); }
+    to { opacity: 1; transform: translateY(0); }
+  }
+
+  @media (max-width: 880px) {
+    .models { grid-template-columns: 1fr; }
+    .valor-grid { grid-template-columns: 1fr; }
+    .model .preco-bloco { text-align: left; }
+  }
+  @media (max-width: 520px) {
+    .container { padding: 40px 20px 60px; }
+  }
+</style>
+<style>
+  .bloco { margin-bottom: 56px; animation: fadeUp .8s ease-out both; }
+  .bloco-head { text-align: center; margin-bottom: 30px; }
+  .bloco-head .section-label { font-size: 11px; letter-spacing: 3px; text-transform: uppercase; color: var(--accent); margin-bottom: 10px; }
+  .bloco-head h2 { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 600; color: var(--white); margin-bottom: 8px; }
+  .bloco-head p { font-size: 14px; color: var(--text-soft); max-width: 560px; margin: 0 auto; }
+
+  /* caminho */
+  .caminho { list-style: none; display: grid; grid-template-columns: repeat(var(--passos, 5), 1fr); gap: 14px; position: relative; }
+  .caminho::before { content: ""; position: absolute; top: 22px; left: 10%; right: 10%; height: 1px; background: rgba(201,169,110,0.35); }
+  .passo { position: relative; text-align: center; }
+  .passo .num {
+    width: 44px; height: 44px; margin: 0 auto 16px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center; position: relative; z-index: 1;
+    background: var(--bg); border: 1px solid var(--accent); color: var(--accent);
+    font-family: 'Cormorant Garamond', serif; font-size: 22px; font-weight: 600;
+  }
+  .passo .prazo { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .nota-prazo { font-size: 12px; color: var(--text-muted); text-align: center; margin-top: 22px; }
+  .passo h3 { font-family: 'Cormorant Garamond', serif; font-size: 19px; font-weight: 600; color: var(--white); line-height: 1.25; margin-bottom: 8px; }
+  .passo p { font-size: 12.5px; color: var(--text-soft); line-height: 1.6; }
+
+  /* ancoragem */
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-bottom: 14px; }
+  .stat { background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px; padding: 24px 18px; text-align: center; }
+  .stat .lbl { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 6px; }
+  .stat .big { font-family: 'Cormorant Garamond', serif; font-size: 36px; font-weight: 700; color: var(--white); line-height: 1.1; }
+  .clientes { display: grid; grid-template-columns: repeat(4, 1fr); gap: 10px; }
+  .cliente { background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px; padding: 14px 10px; text-align: center; }
+  .cliente .h { font-size: 13px; color: var(--text); font-weight: 500; overflow-wrap: anywhere; }
+  .cliente .n { font-size: 11px; color: var(--text-muted); }
+
+  /* oferta */
+  .oferta { max-width: 620px; margin: 0 auto 64px; }
+  .model.solo { background: var(--bg-card-hi); border-color: rgba(201,169,110,0.35); }
+  .model .parcela { font-family: 'Cormorant Garamond', serif; font-size: 20px; color: var(--accent); margin-bottom: 2px; }
+  .model .avista { font-size: 13px; color: var(--text-soft); margin-top: 10px; }
+  .model .avista strong { color: var(--text); font-weight: 500; }
+  .upgrade {
+    margin-top: 16px; padding: 22px 24px; border: 1px dashed rgba(201,169,110,0.45); border-radius: 16px;
+    display: flex; gap: 18px; align-items: center; justify-content: space-between;
+  }
+  .upgrade .t { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin-bottom: 4px; }
+  .upgrade h3 { font-family: 'Cormorant Garamond', serif; font-size: 21px; font-weight: 600; color: var(--white); line-height: 1.25; margin-bottom: 4px; }
+  .upgrade p { font-size: 13px; color: var(--text-soft); }
+  .upgrade .v { font-family: 'Cormorant Garamond', serif; font-size: 30px; font-weight: 700; color: var(--white); white-space: nowrap; }
+  .upgrade .v span { font-size: .5em; color: var(--accent); font-weight: 400; vertical-align: super; margin-right: 3px; }
+
+  .bonus { margin: 22px auto 0; max-width: 620px; padding: 26px 28px; text-align: center; background: var(--accent-soft); border: 1px solid rgba(201,169,110,0.4); border-radius: 20px; }
+  .bonus .tag { display: inline-block; padding: 6px 14px; margin-bottom: 12px; border: 1px solid var(--border); border-radius: 100px; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); font-weight: 500; background: var(--bg-card); }
+  .bonus h3 { font-family: 'Cormorant Garamond', serif; font-size: 26px; font-weight: 600; color: var(--white); line-height: 1.25; margin-bottom: 8px; }
+  .bonus h3 em { color: var(--accent); font-style: italic; font-weight: 400; }
+  .bonus p { font-size: 14px; color: var(--text-soft); line-height: 1.7; }
+  .bonus p strong { color: var(--text); font-weight: 500; }
+
+  @media (max-width: 880px) {
+    .caminho { grid-template-columns: 1fr; gap: 0; }
+    .caminho::before { top: 22px; bottom: 22px; left: 21px; right: auto; width: 1px; height: auto; }
+    .passo { text-align: left; display: grid; grid-template-columns: 44px 1fr; column-gap: 16px; padding-bottom: 22px; }
+    .passo .num { margin: 0; grid-row: span 3; }
+    .stats { grid-template-columns: 1fr; }
+    .clientes { grid-template-columns: 1fr 1fr; }
+    .upgrade { flex-direction: column; align-items: flex-start; }
+  }
+
+  .time { margin: 18px auto 0; max-width: 620px; padding: 24px 28px; text-align: center; background: var(--accent-soft); border: 1px solid rgba(201,169,110,0.4); border-radius: 20px; }
+  .time h3 { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; color: var(--white); line-height: 1.2; margin-bottom: 6px; }
+  .time p { font-size: 13px; color: var(--text-soft); }
+  .model .cond { font-size: 11px; color: var(--accent); letter-spacing: 1.5px; text-transform: uppercase; margin-top: 12px; }
+  .valor-grid.tres { grid-template-columns: repeat(3, 1fr); }
+  @media (max-width: 880px) { .valor-grid.tres { grid-template-columns: 1fr; } }
+  .caminho.seis::before { left: 8%; right: 8%; }
+  @media (max-width: 880px) { .caminho.seis::before { left: 21px; right: auto; } }
+</style>
+<style>
+  .valor, .bloco, .invest { padding: 64px 0; margin-bottom: 0; }
+  .band { background: #1B1926; box-shadow: 0 0 0 100vmax #1B1926; clip-path: inset(0 -100vmax); }
+  .bloco-head h2, .escolha h2 { font-size: 34px; }
+  .bloco-head .section-label, .escolha .section-label { display: inline-block; padding: 6px 16px; border: 1px solid var(--border); border-radius: 100px; margin-bottom: 14px; }
+  .fine { padding-top: 36px; }
+  .models.duas { grid-template-columns: 1fr 1fr; }
+  .caminho.tres::before { left: 17%; right: 17%; }
+  @media (max-width: 880px) { .caminho.tres::before { left: 21px; right: auto; } }
+  .etapa-head { text-align: center; margin: 44px 0 22px; }
+  .etapa-head:first-of-type { margin-top: 0; }
+  .etapa-head .t { display: inline-block; padding: 6px 14px; margin-bottom: 10px; background: var(--accent-soft); border: 1px solid var(--border); border-radius: 100px; font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); font-weight: 500; }
+  .etapa-head h3 { font-family: 'Cormorant Garamond', serif; font-size: 24px; font-weight: 600; color: var(--white); line-height: 1.2; }
+  .etapa-head p { font-size: 13px; color: var(--text-soft); max-width: 520px; margin: 6px auto 0; }
+  @media (max-width: 880px) { .models.duas { grid-template-columns: 1fr; } }
+  .pend, .model li.pend, .model li.pend span { color: #FF5A5A !important; }
+  .model .grupo { font-size: 10px; letter-spacing: 2px; text-transform: uppercase; color: var(--accent); margin: 8px 0 12px; }
+  @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<div class="noise"></div>
+<div class="glow-orb"></div>
+<div class="glow-orb-2"></div>
+
+<div class="container">
+
+  <div class="header">
+    <div class="brand">Lumen Strategic Hub</div>
+    <h1>Lançamento da <em>Escola de Ámanae</em></h1>
+    <p class="subtitle">Proposta para o Ámanae Brasil. O funil do lançamento da próxima turma: 90 dias de campanha, em duas opções de entrega.</p>
+  </div>
+
+  <div class="valor">
+    <p class="abertura">O Ámanae chega nas pessoas pelo corpo e pela proximidade, e o lançamento da escola precisa seguir o mesmo caminho. <strong>Primeiro quem já está perto, depois quem ainda vai conhecer.</strong></p>
+    <div class="valor-grid">
+      <div class="valor-card"><h3>Começar por quem já conhece o Ámanae</h3><p>A primeira fase é uma pré-venda para o público quente: ex-alunos, terapeutas e quem já recebeu uma sessão. Grupo, encontro ao vivo e oferta especial com prazo.</p></div>
+      <div class="valor-card"><h3>Uma página antes do contato</h3><p>A página apresenta a escola e ancora o valor antes de revelar o preço. Quem chama no WhatsApp já sabe o que é a formação e quanto ela vale.</p></div>
+      <div class="valor-card"><h3>Um comercial à altura do investimento</h3><p>A conversa de venda sai da mensagem de texto e vai para uma sessão estratégica, por ligação ou vídeo, com roteiro. A formação é apresentada como uma pós-graduação terapêutica.</p></div>
+      <div class="valor-card"><h3>Instagram e tráfego pago depois, com filtro</h3><p>A segunda fase leva a escola para o @amanaebrasil com 1 a 2 conteúdos por semana e tráfego pago, sempre passando pela página antes do contato.</p></div>
+    </div>
+  </div>
+
+  <div class="bloco band">
+    <div class="bloco-head">
+      <div class="section-label">Histórico</div>
+      <h2>Resultados que já entregamos</h2>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="lbl">Lançamentos de</div><div class="big">6 dígitos</div></div>
+      <div class="stat"><div class="lbl">Parcerias ativas há</div><div class="big">+1 ano</div></div>
+      <div class="stat"><div class="lbl">De ROI para clientes</div><div class="big">Até 5×</div></div>
+    </div>
+  </div>
+
+  <div class="invest">
+  <div class="escolha">
+    <div class="section-label">Investimento</div>
+    <h2>Dois caminhos para o mesmo lançamento</h2>
+    <p>As duas opções cobrem 90 dias de campanha, com as fases 1 e 2. Muda quais profissionais da Lumen entram no projeto.</p>
+  </div>
+  <div class="models duas">
+    <div class="model">
+      <div class="tag">Opção Essencial</div>
+      <div class="name">A base pronta, com acompanhamento</div>
+      <div class="resumo">A Lumen cria o que vocês não conseguem criar e acompanha a implementação, que fica com vocês.</div>
+      <div class="grupo">O que está incluso</div>
+      <ul>
+        <li><span class="mark">✓</span><span><strong>Estrategista</strong>: plano dos 2 funis, narrativa do lançamento, cronograma da pré-venda dia a dia, lotes com limite de vagas e de data, e oferta especial com prazo</span></li>
+        <li><span class="mark">✓</span><span><strong>Orientação do comercial</strong> pela estrategista do projeto: como apresentar a escola e conduzir a sessão estratégica</span></li>
+        <li><span class="mark">✓</span><span><strong>Webdesigner</strong>: web design e publicação da página de vendas, a partir do texto que vocês escrevem</span></li>
+        <li><span class="mark">✓</span><span><strong>Gestor de tráfego</strong>: campanhas no Meta e no Google, análise e otimização contínuas e relatório de resultados</span></li>
+        <li><span class="mark">✓</span><span><strong>Acompanhamento direto no WhatsApp</strong>: um grupo do projeto com a estrategista durante todo o lançamento, para orientar cada passo enquanto ele acontece</span></li>
+        <li><span class="mark">✓</span><span>Direcionamento da copy da página, dos roteiros, dos disparos do grupo e dos conteúdos da fase 2, que vocês escrevem</span></li>
+        <li><span class="mark">✓</span><span>Ajustes de rota entre a fase 1 e a fase 2</span></li>
+      </ul>
+      <div class="grupo">O que não está incluso</div>
+      <ul>
+        <li class="aparte"><span class="mark">—</span><span>Copywriter: a escrita da página de vendas, das demais copies e dos roteiros fica com vocês</span></li>
+        <li class="aparte"><span class="mark">—</span><span>Designer: as artes ficam com vocês</span></li>
+        <li class="aparte"><span class="mark">—</span><span>Editor de vídeo: a edição dos vídeos fica com vocês</span></li>
+        <li class="aparte"><span class="mark">—</span><span>Gestão de projetos: a organização dos prazos fica com vocês</span></li>
+      </ul>
+      <div class="preco-bloco">
+        <div class="parcela">12x no cartão de</div>
+        <div class="preco"><span>R$</span>2.988,87</div>
+        <div class="avista">ou <strong>R$ 29.890 à vista no Pix</strong>, com desconto</div>
+        <div class="cond">Valor único · 90 dias de campanha</div>
+      </div>
+    </div>
+    <div class="model solo">
+      <div class="tag">Opção Completa</div>
+      <div class="name">A Lumen implementa tudo</div>
+      <div class="resumo">O funil inteiro executado pela Lumen, da pré-venda ao tráfego pago da fase 2.</div>
+      <div class="grupo">Quem entra no projeto</div>
+      <ul>
+        <li><span class="mark">✓</span><span><strong>Estrategista</strong>: tudo da Essencial, incluindo a orientação do comercial, mais a preparação do perfil (bio, destaques e fixados)</span></li>
+        <li><span class="mark">✓</span><span><strong>Copywriter</strong>: página e roteiros, mais as copies de todos os disparos do grupo, dos conteúdos da fase 2 e dos anúncios</span></li>
+        <li><span class="mark">✓</span><span><strong>Webdesigner</strong>: design e publicação da página de vendas</span></li>
+        <li><span class="mark">✓</span><span><strong>Designer</strong>: artes da pré-venda, dos conteúdos da fase 2 e dos criativos de anúncio</span></li>
+        <li><span class="mark">✓</span><span><strong>Editor de vídeo</strong>: edição dos vídeos da fase 2, com 1 a 2 conteúdos por semana no Instagram</span></li>
+        <li><span class="mark">✓</span><span><strong>Gestor de tráfego</strong>: campanhas no Meta e no Google, análise e otimização contínuas e relatório de resultados</span></li>
+        <li><span class="mark">✓</span><span><strong>Gestão de projetos</strong>: briefing e configuração do grupo, prazos e entregas organizados até o fim do lançamento</span></li>
+      </ul>
+      <div class="grupo">Acompanhamento durante o lançamento</div>
+      <ul>
+        <li><span class="mark">✓</span><span><strong>Acompanhamento direto no WhatsApp</strong>: um grupo do projeto com a estrategista durante todo o lançamento, para orientar cada passo enquanto ele acontece</span></li>
+      </ul>
+      <div class="preco-bloco">
+        <div class="parcela">12x no cartão de</div>
+        <div class="preco"><span>R$</span>5.288,79</div>
+        <div class="avista">ou <strong>R$ 52.890 à vista no Pix</strong>, com desconto</div>
+        <div class="cond">Valor único · 90 dias de campanha</div>
+      </div>
+    </div>
+  </div>
+
+  </div>
+
+  <div class="bloco band">
+    <div class="bloco-head">
+      <div class="section-label">O retorno</div>
+      <h2>Quantas inscrições pagam o lançamento</h2>
+      <p>Considerando a inscrição da escola a R$ 27.000, valor da última turma, sem a hospedagem.</p>
+    </div>
+    <div class="stats">
+      <div class="stat"><div class="lbl">Opção Essencial</div><div class="big">1,11 inscrição</div><p style="font-size:12.5px;color:var(--text-soft);margin-top:8px;line-height:1.6">É o que o investimento representa em inscrições. Equivale a cerca de 5% do valor de uma turma completa.</p></div>
+      <div class="stat"><div class="lbl">Opção Completa</div><div class="big">1,96 inscrição</div><p style="font-size:12.5px;color:var(--text-soft);margin-top:8px;line-height:1.6">É o que o investimento representa em inscrições. Equivale a cerca de 8% do valor de uma turma completa.</p></div>
+      <div class="stat"><div class="lbl">A referência</div><div class="big">24 vagas</div><p style="font-size:12.5px;color:var(--text-soft);margin-top:8px;line-height:1.6">Turma completa a R$ 27.000 por inscrição, usada só como base de comparação.</p></div>
+    </div>
+    <p class="nota-prazo">Os números acima são uma comparação de proporção, não uma projeção de vendas.</p>
+  </div>
+
+  <div class="bloco">
+    <div class="bloco-head">
+      <div class="section-label">Como funciona</div>
+      <h2>Cronograma de entrega</h2>
+      <p>90 dias de campanha: preparação, fase 1 e fase 2.</p>
+    </div>
+    <div class="etapa-head">
+      <div class="t">Preparação</div>
+      <h3>Do contrato ao material pronto</h3>
+      <p>12 dias úteis a partir do briefing, mais o tempo da aprovação de vocês.</p>
+    </div>
+    <ol class="caminho" style="--passos:5">
+      <li class="passo"><div class="num">1</div><div class="prazo">Início</div><h3>Assinatura do contrato</h3><p>Aceite da proposta, contrato assinado e pagamento.</p></li>
+      <li class="passo"><div class="num">2</div><div class="prazo">Dia 0</div><h3>Briefing preenchido</h3><p>Vocês devolvem o briefing com o material da escola.</p></li>
+      <li class="passo"><div class="num">3</div><div class="prazo">+ 2 dias úteis</div><h3>Briefing validado</h3><p>Conferimos e alinhamos o que faltar.</p></li>
+      <li class="passo"><div class="num">4</div><div class="prazo">+ 5 dias úteis</div><h3>Plano do lançamento</h3><p>O plano dos funis vai para a aprovação de vocês.</p></li>
+      <li class="passo"><div class="num">5</div><div class="prazo">+ 5 dias úteis</div><h3>Página e materiais</h3><p>A partir da aprovação de vocês: página publicada e materiais da opção contratada entregues.</p></li>
+    </ol>
+
+    <div class="etapa-head">
+      <div class="t">Fase 1</div>
+      <h3>Pré-venda para o público quente</h3>
+      <p>Cerca de 20 dias, com quem já conhece o Ámanae.</p>
+    </div>
+    <ol class="caminho tres" style="--passos:3">
+      <li class="passo"><div class="num">1</div><div class="prazo">12 a 15 dias</div><h3>Captação para o grupo</h3><p>Ex-alunos, terapeutas e listas de interessados passam pela página e entram no grupo de pré-venda.</p></li>
+      <li class="passo"><div class="num">2</div><div class="prazo">5 dias</div><h3>Apresentação da escola</h3><p>Encontro ao vivo e abertura das vagas, em lotes com limite de vagas e de data.</p></li>
+      <li class="passo"><div class="num">3</div><div class="prazo">Até 7 dias</div><h3>Oferta especial</h3><p>Condição com prazo para quem decide na pré-venda, com fechamento por sessão estratégica.</p></li>
+    </ol>
+
+    <div class="etapa-head">
+      <div class="t">Fase 2</div>
+      <h3>Instagram com tráfego pago</h3>
+      <p>Depois da pré-venda, por no mínimo 2 meses, para as vagas que ainda estiverem abertas.</p>
+    </div>
+    <ol class="caminho tres" style="--passos:3">
+      <li class="passo"><div class="num">1</div><div class="prazo">Toda semana</div><h3>Conteúdos no perfil</h3><p>De 1 a 2 conteúdos por semana no @amanaebrasil, falando com quem tem perfil para a formação.</p></li>
+      <li class="passo"><div class="num">2</div><div class="prazo">Contínuo</div><h3>Tráfego pago</h3><p>Os anúncios no Meta e no Google levam para a página, que prepara antes do contato.</p></li>
+      <li class="passo"><div class="num">3</div><div class="prazo">A cada contato</div><h3>Sessão estratégica</h3><p>Quem chega pelo WhatsApp recebe a proposta numa conversa com roteiro, com oferta especial com prazo.</p></li>
+    </ol>
+    <p class="nota-prazo">Os prazos ficam pausados enquanto a etapa estiver com vocês.</p>
+  </div>
+
+  <div class="bloco band">
+    <div class="bloco-head">
+      <div class="section-label">O que combinamos</div>
+      <h2>Os três funis do lançamento</h2>
+    </div>
+    <div class="valor-grid tres">
+      <div class="valor-card"><div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px">Fase 1</div><h3>Pré-venda para quem já conhece o Ámanae</h3><p>Público quente: ex-alunos, terapeutas e quem já recebeu uma sessão. Grupo de WhatsApp, encontro ao vivo e oferta especial com prazo, em lotes com limite de vagas e de data. Cerca de 20 dias.</p></div>
+      <div class="valor-card"><div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px">Fase 2</div><h3>Instagram com tráfego pago</h3><p>Depois da pré-venda, para as vagas que ainda estiverem abertas. De 1 a 2 conteúdos por semana no @amanaebrasil, distribuídos com tráfego pago para quem tem perfil para a formação.</p></div>
+      <div class="valor-card"><div style="font-size:10px;letter-spacing:2px;text-transform:uppercase;color:var(--accent);margin-bottom:8px">Fase 3</div><h3>Lançamento pago</h3><p>Um evento pago que prepara um público novo e abre as vagas da escola no final. Entra se ainda houver vagas depois da fase 2 e não está precificado nesta proposta.</p></div>
+    </div>
+  </div>
+
+  <p class="fine">Nas duas opções, as ligações comerciais, a gravação dos vídeos e as inscrições e pagamentos ficam com vocês. Na Opção Essencial, vocês escrevem as copies e os roteiros, enviam as mensagens, conduzem o grupo e o encontro ao vivo e fazem as publicações. Nas duas opções, a verba dos anúncios é paga por vocês direto às plataformas. A fase 2 entra depois da pré-venda, para as vagas que ainda estiverem abertas. A fase 3, de lançamento pago, não faz parte deste investimento e é orçada à parte se for necessária.</p>
+
+  <div class="footer">
+    <div class="logo-text">Lumen</div>
+    <p>Strategic Hub</p>
+  </div>
+
+</div>
+</body>
+</html>
