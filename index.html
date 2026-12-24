@@ -226,6 +226,7 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .lane span{font-size:17px;line-height:1.4}
 .lane.off li:nth-child(n+3) span{color:var(--mu)}
 .mt{list-style:none;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;counter-reset:s}
+.mt.g3{grid-template-columns:repeat(3,1fr)}.mt.g3 li::after{display:none}
 .mt li{background:#fff;border:1px solid var(--lnd);border-radius:10px;padding:26px 22px 28px;display:flex;flex-direction:column;gap:8px;position:relative}
 .mt li:not(:last-child)::after{content:"";position:absolute;top:44px;right:-15px;width:16px;height:1px;background:#b9c4d2}
 .mt .ic{width:34px;height:34px;color:#8a6620;margin-bottom:10px}
@@ -251,8 +252,8 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .flow li:last-child{border-color:var(--gold)}
 .seg-p.anim .flow li{animation:in .4s both;animation-delay:calc(var(--i)*.08s)}
 .seg-p .note{margin-top:16px;font-size:14px;color:#b3c0d2}
-@media(max-width:1020px){.mt{grid-template-columns:1fr 1fr}.mt li::after{display:none}.flow{grid-template-columns:1fr 1fr}.lanes{grid-template-columns:1fr}}
-@media(max-width:640px){.facts li{gap:10px}.facts .ic{width:20px;height:20px}.mt{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.lane{padding:22px 18px 8px}.lane li{grid-template-columns:1fr;gap:4px}.lane time{font-size:13px;letter-spacing:.06em;text-transform:uppercase}.lane span{font-size:16px}.seg-c button{min-height:42px;padding:0 14px;font-size:15px}.seg-p{padding:24px 20px}.flow{grid-template-columns:1fr}.seg{margin-bottom:56px}}
+@media(max-width:1020px){.mt{grid-template-columns:1fr 1fr}.mt.g3{grid-template-columns:1fr}.mt li::after{display:none}.flow{grid-template-columns:1fr 1fr}.lanes{grid-template-columns:1fr}}
+@media(max-width:640px){.facts li{gap:10px}.facts .ic{width:20px;height:20px}.mt,.mt.g3{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.lane{padding:22px 18px 8px}.lane li{grid-template-columns:1fr;gap:4px}.lane time{font-size:13px;letter-spacing:.06em;text-transform:uppercase}.lane span{font-size:16px}.seg-c button{min-height:42px;padding:0 14px;font-size:15px}.seg-p{padding:24px 20px}.flow{grid-template-columns:1fr}.seg{margin-bottom:56px}}
 
 /* visuais de tecnologia */
 .intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center}
@@ -675,6 +676,15 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   <p class="war">2 anos de garantia do sistema em todos os planos</p>
   <p class="cond">Pagamento único, sem mensalidade, fidelidade ou multa. O uso de IA, hospedagem e WhatsApp é pago direto aos fornecedores, porque o sistema é seu: cerca de R$ 200 por mês, conforme o volume.</p>
   <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20descobrir%20qual%20plano%20serve%20para%20a%20minha%20empresa.">Descobrir meu plano</a></p>
+</div></section>
+
+<section class="light" id="garantias"><div class="wrap">
+  <div class="head"><h2>Seu investimento protegido <em>em cada etapa.</em></h2><p class="lead">Implantar IA e automação na sua empresa é uma decisão importante. Por isso, assumimos três compromissos com a entrega, o funcionamento e a continuidade da sua solução.</p></div>
+  <ol class="mt g3">
+    <li><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><p class="q">01</p><h3>Garantia de entrega</h3><p>Você sabe exatamente o que está contratando. As funções são definidas antes, registradas em contrato e testadas com situações reais da sua empresa antes de ativar.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><p class="q">02</p><h3>90 dias de acompanhamento e ajustes</h3><p>Antes de implantar, definimos juntos os indicadores que mostram se a solução está funcionando. Nos primeiros 90 dias, acompanhamos esses indicadores e fazemos os ajustes necessários dentro do que foi contratado, sem custo adicional.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg><p class="q">03</p><h3>2 anos de garantia da tecnologia</h3><p>Se uma mudança na IA ou no WhatsApp comprometer o funcionamento da sua solução, nós atualizamos sem custo adicional, por 2 anos a partir da ativação. Sem mensalidade de manutenção.</p></li>
+  </ol>
 </div></section>
 
 <section id="sobre"><canvas class="fx" aria-hidden="true" data-a=".5" data-b="1" data-n=".6" data-m=".7"></canvas><div class="wrap dg">
