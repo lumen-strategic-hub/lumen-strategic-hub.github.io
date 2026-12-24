@@ -295,7 +295,7 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .med .src{margin-top:16px}
 .leak{border:1px solid var(--ln);border-radius:10px;padding:24px 24px 20px;background:rgba(13,20,31,.7);margin-bottom:40px}
 .leak .k{font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin-bottom:18px}
-.lk-g{display:grid;grid-template-columns:repeat(7,1fr);gap:8px;align-items:end;height:170px}
+.lk-g{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:8px;align-items:end;height:170px}
 .lk-g div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:8px;position:relative}
 .lk-g span{display:block;height:var(--h);background:linear-gradient(180deg,#3b5274,#1c283a);border-radius:3px 3px 0 0}
 .lk-g .x span{background:linear-gradient(180deg,#d07a7a,#5a2c2c)}
@@ -467,6 +467,11 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 .ba-r .d b{display:block;color:var(--gold);font-weight:500;margin-bottom:6px}
 .ba-l{display:none;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px;color:var(--mu)}
 @media(max-width:640px){.ba-h{display:none}.ba-r{grid-template-columns:1fr;gap:0}.ba-r p{font-size:16px;padding:18px 20px}.ba-r .a{border-radius:10px 10px 0 0;border-bottom:0}.ba-r .d{border-radius:0 0 10px 10px}.ba-l{display:block}.ba{gap:14px}}
+.car-d{display:none}
+.dg>*{min-width:0}
+@media(max-width:640px){.car{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin-left:-20px;margin-right:-20px;padding:0 20px 4px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
+.car::-webkit-scrollbar{display:none}.car>*{flex:0 0 84%;scroll-snap-align:start;opacity:1!important;transform:none!important}.car>.ba-h{display:none}
+.car-d{display:flex;gap:7px;justify-content:center;margin-top:18px}.car-d i{width:7px;height:7px;border-radius:50%;background:#8a97aa;opacity:.4;transition:opacity .2s,background .2s}.car-d i.on{opacity:1;background:var(--gold)}.light .car-d i.on{background:#8a6620}}
 </style>
 </head>
 <body>
@@ -567,7 +572,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 
 <section class="light" id="metodo"><div class="wrap">
   <div class="head"><h2>Método LUMEN: começamos pela operação, <em>não pela ferramenta</em></h2><p class="lead">Não começamos instalando uma IA. Começamos pela sua operação: como sua empresa atrai, atende, vende e mantém clientes. A IA e a automação entram onde fazem diferença, e nada precisa mudar de uma vez.</p></div>
-  <ol class="mt">
+  <ol class="mt car">
     <li><svg class="ic" aria-hidden="true"><use href="#i-scan"/></svg><p class="q">01</p><h3>Raio-X</h3><p>No Diagnóstico de IA para Vendas, mapeamos como sua empresa atrai, atende, vende e mantém clientes.</p></li>
     <li><svg class="ic" aria-hidden="true"><use href="#i-bulb"/></svg><p class="q">02</p><h3>Oportunidades</h3><p>Mostramos onde IA, automação ou processo trazem mais ganho.</p></li>
     <li><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg><p class="q">03</p><h3>Arquitetura</h3><p>Desenhamos como canais, IA, CRM e equipe se conectam.</p></li>
@@ -585,7 +590,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   <div>
     <div class="leak" aria-hidden="true"><p class="k">Exemplo de mapa da jornada</p><div class="lk-g"><div class="lk"><span style="--h:100%"></span><small>Captação</small></div><div class="lk x"><span style="--h:82%"></span><small>Atendimento</small></div><div class="lk"><span style="--h:70%"></span><small>Qualificação</small></div><div class="lk"><span style="--h:64%"></span><small>Gestão</small></div><div class="lk x"><span style="--h:38%"></span><small>Fechamento</small></div><div class="lk"><span style="--h:30%"></span><small>Pós-venda</small></div><div class="lk x"><span style="--h:14%"></span><small>Recompra</small></div></div><p class="lk-l"><i></i>Onde os clientes se perdem</p></div>
     <h3>O que você recebe</h3>
-    <ul class="tiles">
+    <ul class="tiles car">
       <li><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg><b>Mapa da sua jornada</b><span>Como os clientes chegam, compram e voltam.</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg><b>Onde você perde clientes</b><span>Onde os contatos esfriam e onde deixam de voltar.</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><b>Prioridades em ordem</b><span>O que traz mais ganho com menos risco.</span></li>
@@ -680,7 +685,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 
 <section class="light" id="garantias"><div class="wrap">
   <div class="head"><h2>Seu investimento protegido <em>em cada etapa.</em></h2><p class="lead">Implantar IA e automação na sua empresa é uma decisão importante. Por isso, assumimos três compromissos com a entrega, o funcionamento e a continuidade da sua solução.</p></div>
-  <ol class="mt g3">
+  <ol class="mt g3 car">
     <li><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><p class="q">01</p><h3>Garantia de entrega</h3><p>Você sabe exatamente o que está contratando. As funções são definidas antes, registradas em contrato e testadas com situações reais da sua empresa antes de ativar.</p></li>
     <li><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><p class="q">02</p><h3>90 dias de acompanhamento e ajustes</h3><p>Antes de implantar, definimos juntos os indicadores que mostram se a solução está funcionando. Nos primeiros 90 dias, acompanhamos esses indicadores e fazemos os ajustes necessários dentro do que foi contratado, sem custo adicional.</p></li>
     <li><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg><p class="q">03</p><h3>2 anos de garantia da tecnologia</h3><p>Se uma mudança na IA ou no WhatsApp comprometer o funcionamento da sua solução, nós atualizamos sem custo adicional, por 2 anos a partir da ativação. Sem mensalidade de manutenção.</p></li>
@@ -712,7 +717,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 
 <section id="faz"><div class="wrap">
   <div class="head"><h2>Para quem toca a empresa, <em>o que muda.</em></h2></div>
-  <div class="ba">
+  <div class="ba car">
     <div class="ba-h" aria-hidden="true"><p><svg class="ic"><use href="#i-x"/></svg>Antes</p><p class="on"><svg class="ic"><use href="#i-check"/></svg>Depois, com a solução de IA e automação da Lumen</p></div>
     <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Você cobra a equipe o tempo todo para nenhum cliente ser esquecido.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Feita por especialistas em vendas.</b> O acompanhamento de cada cliente já vem desenhado, e acontece sem você cobrar.</p></div>
     <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Vendedor novo leva meses para atender do jeito da casa.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Sob medida.</b> A solução nasce do jeito que a sua empresa vende. O padrão da casa não depende de quem entrou ontem.</p></div>
@@ -851,5 +856,6 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   [].forEach.call(document.querySelectorAll("canvas.fx"),function(c,i){var d=c.dataset;lines(c,{seed:17+i*31,n:+d.n||.6,a:+d.a,b:+d.b,m:+d.m||.6,fade:0})});
 })();
 </script>
+<script>(function(){document.querySelectorAll('.car').forEach(function(c){var it=[].filter.call(c.children,function(e){return !e.classList.contains('ba-h')});if(it.length<2)return;var d=document.createElement('div');d.className='car-d';d.setAttribute('aria-hidden','true');it.forEach(function(){d.appendChild(document.createElement('i'))});c.parentNode.insertBefore(d,c.nextSibling);function u(){var x=c.scrollLeft,b=0,m=1e9;it.forEach(function(e,i){var v=Math.abs(e.offsetLeft-it[0].offsetLeft-x);if(v<m){m=v;b=i}});if(c.scrollLeft+c.clientWidth>=c.scrollWidth-4)b=it.length-1;[].forEach.call(d.children,function(e,i){e.classList.toggle('on',i===b)})}c.addEventListener('scroll',u,{passive:true});u()})})();</script>
 </body>
 </html>
