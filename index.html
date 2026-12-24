@@ -490,6 +490,16 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 @media(max-width:640px){.car{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin-left:-20px;margin-right:-20px;padding:0 20px 4px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
 .car::-webkit-scrollbar{display:none}.car>*{flex:0 0 84%;scroll-snap-align:start;opacity:1!important;transform:none!important}.car>.ba-h{display:none}
 .car-d{display:flex;gap:7px;justify-content:center;margin-top:18px}.car-d i{width:7px;height:7px;border-radius:50%;background:#8a97aa;opacity:.4;transition:opacity .2s,background .2s}.car-d i.on{opacity:1;background:var(--gold)}.light .car-d i.on{background:#8a6620}}
+nav{position:fixed;top:0;left:0;right:0;z-index:60;background:rgba(6,10,17,.86);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px)}
+.top{padding-top:var(--nh,77px)}section[id]{scroll-margin-top:calc(var(--nh,77px) - 1px)}
+nav ul{gap:28px}nav .wrap{gap:28px}nav ul{margin-left:auto}
+.nav-cta{display:inline-flex;align-items:center;justify-content:center;min-height:42px;padding:0 18px;border-radius:6px;background:#25d366;color:#06210f;font-weight:600;font-size:15px;text-decoration:none;white-space:nowrap;transition:background .2s}.nav-cta:hover{background:#3ee07c}
+.btn{text-align:center;line-height:1.25;padding-top:12px;padding-bottom:12px}
+.btn.in{background:transparent;color:#fff;border:1px solid rgba(255,255,255,.35);animation:none;font-weight:500}.btn.in::after{content:"↓";margin-left:10px;opacity:.7}.btn.in:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.light .btn.in{color:var(--ink);border-color:#9aa7b8}
+.fab{position:fixed;right:18px;bottom:18px;z-index:55;width:52px;height:52px;border-radius:50%;background:#25d366;color:#06210f;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.35);opacity:.92;transition:opacity .2s,transform .2s}.fab:hover{opacity:1;transform:scale(1.05)}.fab svg{width:28px;height:28px}
+@media(max-width:1020px){nav .wrap{flex-wrap:wrap;row-gap:0;padding-top:8px;padding-bottom:2px;min-height:0}nav ul{order:3;width:100%;margin-left:0;gap:20px;overflow-x:auto;white-space:nowrap;justify-content:flex-start;scrollbar-width:none}nav ul::-webkit-scrollbar{display:none}nav ul a{font-size:14px;min-height:40px}.nav-cta{min-height:38px;padding:0 14px;font-size:14px}}
+@media(max-width:640px){.fab{width:48px;height:48px;right:14px;bottom:14px}.center .btn{width:100%}nav ul{gap:4px;justify-content:space-between;overflow:visible}nav ul a{font-size:min(12px,3.1vw);letter-spacing:-.01em}}
 </style>
 </head>
 <body>
@@ -499,7 +509,8 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
     <canvas id="flow" aria-hidden="true"></canvas>
     <nav aria-label="Principal"><div class="wrap">
       <a class="brand" href="/">Lumen <span>Strategic Hub</span></a>
-      <ul><li><a href="#jornada">Jornada</a></li><li><a href="#metodo">Como funciona</a></li><li><a href="#diagnostico">Diagnóstico</a></li><li><a href="#planos">Planos</a></li></ul>
+      <ul><li><a href="#jornada">Soluções</a></li><li><a href="#metodo">Método Lumen</a></li><li><a href="#comparativo">Diferenciais</a></li><li><a href="#sob-medida">Investimento</a></li><li><a href="#garantias">Garantias</a></li></ul>
+      <a class="nav-cta" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20Diagn%C3%B3stico%20de%20IA%20para%20Vendas.%20Vim%20pelo%20menu%20do%20site.">Agendar diagnóstico</a>
     </div></nav>
     <div class="wrap intro"><div class="hero-t">
       <p class="kick">Especialistas em vendas com IA · Soluções personalizadas · Pagamento único</p>
@@ -599,6 +610,67 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   </ol>
 </div></section>
 
+<section id="comparativo"><canvas class="fx" aria-hidden="true" data-a=".55" data-b="1" data-n=".5" data-m=".5"></canvas><div class="wrap">
+  <div class="head"><h2>Comparando soluções de IA para vendas? <em>Veja o que muda.</em></h2><p class="lead">Muitas soluções de IA entregam um modelo pronto, que só resolve o que é igual em toda empresa. As vendas continuam se perdendo nos pontos que ele não cobre. Por isso, a solução de IA e automação da Lumen é desenhada sob medida para o jeito que a sua empresa vende.</p></div>
+  <div class="cmp-w"><table class="cmp">
+    <thead><tr><th scope="col"><span class="sr">Item</span></th><th scope="col" class="lu">Solução da Lumen</th><th scope="col">Outras soluções de IA</th></tr></thead>
+    <tbody><tr><th scope="row">Desenhada sob medida a partir do seu processo de vendas</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Em geral, modelo pronto</span></td></tr><tr><th scope="row">O sistema se adapta ao seu processo, e não o contrário</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Você se adapta à plataforma</span></td></tr><tr><th scope="row">A solução é sua, sem mensalidade para a Lumen</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Em geral, mensalidade para sempre</span></td></tr><tr><th scope="row">Pode crescer com novas etapas, regras e canais</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Limitada ao que a plataforma permite</span></td></tr><tr><th scope="row">Diagnóstico de IA para Vendas, feito por especialistas em vendas</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="no"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Não</span></td></tr><tr><th scope="row">Entregue pronta e testada, com a equipe treinada</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Você mesmo configura</span></td></tr><tr><th scope="row">Atrai contatos e inicia conversas pela API oficial do WhatsApp</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Em alguns casos</span></td></tr><tr><th scope="row">Atende 24 horas, qualifica e passa para a equipe</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td></tr><tr><th scope="row">Agenda, lembra e retoma quem sumiu</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Em alguns casos</span></td></tr><tr><th scope="row">CRM com funil, painel e a origem de cada contato</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="no"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Não</span></td></tr><tr><th scope="row">Pós-venda e cliente que volta a comprar</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="no"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Não</span></td></tr></tbody>
+  </table></div>
+</div></section>
+
+<section id="sob-medida"><div class="wrap">
+  <div class="head"><h2>Outras soluções de IA entregam um modelo pronto. <em>A da Lumen é feita para a sua empresa.</em></h2><p class="lead">O problema quase nunca é a IA. É a solução genérica, criada para servir a todo mundo, que não acompanha o jeito que a sua empresa vende. Na Lumen, a solução de IA e automação é desenhada sob medida, e passa a ser sua.</p></div>
+  <div class="dono">
+    <div class="dono-k"><p>Sob medida e sua. <em>Não alugada.</em></p>
+      <div class="dono-v" role="img" aria-label="Em 3 anos, um sistema alugado soma 36 mensalidades. Na Lumen, você paga uma vez por uma solução que é da sua empresa e que se paga com o tempo.">
+        <span class="dono-t">Sistema alugado</span><div class="dono-r"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
+        <span class="dono-t g">Lumen</span><div class="dono-r g"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+      </div>
+      <p class="dono-n">Em 3 anos, um sistema alugado soma 36 mensalidades. Na Lumen, você paga uma vez por uma solução que é da sua empresa e que se paga com o tempo.</p></div>
+    <ul class="dono-l"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Não é engessada nem genérica.</b><span>Nem tudo que funciona para uma empresa funciona para a sua. A solução se adapta ao jeito que você vende, e não o contrário.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Não é limitada.</b><span>Quer fazer algo diferente? A solução pode ganhar novas etapas, regras e canais, sem esbarrar no que uma plataforma pronta permite.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Não é alugada.</b><span>É da sua empresa. Você investe uma vez, em vez de pagar mensalidade para sempre.</span></li></ul>
+  </div>
+  <p class="center"><a class="btn in" href="#planos">Ver planos e valores</a></p>
+</div></section>
+
+<section id="planos"><div class="wrap">
+  <div class="head"><h2>Comece pela parte do funil que mais pesa. <em>Ou pelo funil inteiro.</em></h2><p class="lead">Cada plano é uma solução de IA e automação para uma parte da jornada do cliente. O Avançado vai da captação ao pós-venda. Páginas, campanhas e gestão de anúncios são orçadas a partir do diagnóstico.</p></div>
+  <div class="plans">
+    <div class="pl"><div><h3>Básico</h3><p class="tag">Atende</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div><p class="cov-t">Atendimento e Qualificação</p></div><p class="fit"><b>Para quem</b> quer começar pelo meio do funil: todo contato respondido na hora e passado qualificado para a equipe.</p><p class="pr"><small>12x de</small>R$ 989,97</p><p class="av">ou <b>R$ 9.900 à vista</b>, com 17% de desconto</p><p class="av">ou <b>por etapas</b>, conforme o projeto avança</p>
+      <ul><li>Responde no WhatsApp 24 horas, em segundos</li><li>Entende áudio e foto e atende ligação por voz</li><li>Passa a conversa para a equipe na hora certa</li><li>Funil, painel e assistente para a equipe</li></ul></div>
+    <div class="pl"><div><h3>Intermediário</h3><p class="tag">Atende e agenda</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><p class="cov-t">Atendimento, Qualificação e Fechamento</p></div><p class="fit"><b>Para quem</b> quer levar o contato do primeiro “oi” até o horário marcado na agenda.</p><p class="pr"><small>12x de</small>R$ 1.479,89</p><p class="av">ou <b>R$ 14.800 à vista</b>, com 17% de desconto</p><p class="av">ou <b>por etapas</b>, conforme o projeto avança</p>
+      <ul><li>Tudo do Básico</li><li>Marca, remarca e cancela horários</li><li>No Google Agenda ou no sistema que você já usa, sujeito a análise</li></ul></div>
+    <div class="pl top"><div><h3>Avançado</h3><p class="tag">Do primeiro contato à recompra</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><p class="cov-t">Da Captação ao Volta e indica: o funil de ponta a ponta</p></div><p class="fit"><b>Para quem</b> quer o funil de ponta a ponta: a solução inicia a conversa, atende, agenda, retoma quem sumiu e traz de volta quem já comprou.</p><p class="pr"><small>12x de</small>R$ 2.069,89</p><p class="av">ou <b>R$ 20.700 à vista</b>, com 17% de desconto</p><p class="av">ou <b>por etapas</b>, conforme o projeto avança</p>
+      <ul><li>Tudo do Intermediário</li><li>Confirma o horário antes do dia</li><li>Lembra do retorno e chama quem sumiu</li><li>Volta a falar com quem perguntou e não marcou</li><li>Disparos pela API oficial do WhatsApp para iniciar conversas</li><li>Automação de recompra para quem já comprou</li></ul></div>
+  </div>
+  <p class="war">2 anos de garantia do sistema em todos os planos</p>
+  <p class="cond">Pagamento único, sem mensalidade, fidelidade ou multa. No pagamento por etapas, parte do valor fica ligada à entrega e à validação das funções contratadas, e as condições são definidas na proposta. O uso de IA, hospedagem e WhatsApp é pago direto aos fornecedores, porque o sistema é seu: cerca de R$ 200 por mês, conforme o volume.</p>
+  <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Vi%20os%20planos%20no%20site%20e%20quero%20descobrir%20o%20melhor%20plano%20para%20a%20minha%20empresa.">Quero descobrir o melhor plano para minha empresa</a></p>
+</div></section>
+
+<section class="light" id="simulacao"><div class="wrap">
+  <div class="head"><h2>Quanto você deixa de vender para quem já chamou no WhatsApp?</h2><p class="lead">Você investe para o cliente chegar até você. Quando ele chama e vai embora sem comprar, essa venda fica na mesa.</p></div>
+  <div class="case"><h3>Veja o exemplo de um consultório</h3><ul><li>Recebe <b>10 conversas por dia</b> no WhatsApp, <b>300 por mês</b></li><li>De cada 10 pessoas que chamam, <b>1 fecha</b></li><li>Cada venda vale, em média, <b>R$ 2.000</b></li></ul></div>
+  <div class="eq">
+    <p class="e1"><strong>30 pessoas fecham. É o que o consultório vende hoje.</strong><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
+    <p class="e2"><strong>As outras 270 chamaram e foram embora. É a venda que ficou na mesa.</strong><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ <span data-n="540">540</span> mil</b>ficam na mesa</span></p>
+    <p class="e3"><strong>Nem todas comprariam. Mas e se só 7 delas voltassem e fechassem?</strong><span><b>7</b>a mais</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
+  </div>
+  <p class="why"><b>Por que elas vão embora?</b> Muitas vezes, porque a resposta demorou ou porque ninguém voltou a falar com elas.</p>
+  <div class="sim-f"><p>E na sua empresa, quanto fica na mesa?</p><div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Vi%20a%20simula%C3%A7%C3%A3o%20no%20site%20e%20quero%20avaliar%20o%20potencial%20da%20minha%20empresa.">Quero avaliar o potencial da minha empresa</a></div></div>
+  <p class="src">Simulação com números de exemplo, não uma promessa de resultado.</p>
+</div></section>
+
+<section class="light" id="garantias"><div class="wrap">
+  <div class="head"><h2>Seu investimento protegido <em>em cada etapa.</em></h2><p class="lead">Implantar IA e automação na sua empresa é uma decisão importante. Por isso, assumimos quatro compromissos com a entrega, o funcionamento e a continuidade da sua solução.</p></div>
+  <ol class="mt g4 car">
+    <li><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><p class="q">01</p><h3>Garantia de entrega</h3><p>Você sabe exatamente o que está contratando. As funções são definidas antes, registradas em contrato e testadas com situações reais da sua empresa. Você acompanha e aprova a solução antes de ativar.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><p class="q">02</p><h3>30 dias de ajustes</h3><p>Nos primeiros 30 dias depois da ativação, fazemos os ajustes necessários para adaptar a solução à rotina da sua empresa, dentro do que foi contratado e sem custo adicional.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><p class="q">03</p><h3>90 dias de acompanhamento dos indicadores</h3><p>Antes de implantar, definimos com você os indicadores que mostram se a solução está funcionando. Nos primeiros 90 dias depois da ativação, acompanhamos esses indicadores para você ver, na prática, a evolução do seu comercial.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg><p class="q">04</p><h3>2 anos de garantia da tecnologia</h3><p>Se uma mudança na IA ou no WhatsApp comprometer o funcionamento da sua solução, fazemos as atualizações necessárias sem custo adicional, por 2 anos a partir da ativação. Sua empresa mantém as funções contratadas sem pagar mensalidade de manutenção à Lumen.</p></li>
+  </ol>
+  <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Vi%20as%20garantias%20no%20site%20e%20quero%20conversar%20com%20a%20Lumen.">Quero conversar com a Lumen</a></p>
+</div></section>
+
 <section id="diagnostico"><div class="wrap dg">
   <div>
     <h2>Diagnóstico de IA para Vendas: <em>o primeiro passo</em></h2>
@@ -613,19 +685,21 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
       <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><b>Prioridades em ordem</b><span>O que traz mais ganho com menos risco.</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg><b>Arquitetura recomendada</b><span>Como atendimento, IA, CRM e equipe se conectam.</span></li>
     </ul>
-    <div class="ctas dg-c"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20Diagn%C3%B3stico%20de%20IA%20para%20Vendas.">Agendar meu diagnóstico</a><a class="btn ol" href="#planos">Ver planos</a></div>
+    <div class="ctas dg-c"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20Diagn%C3%B3stico%20de%20IA%20para%20Vendas.">Agendar meu diagnóstico</a></div>
   </div>
 </div></section>
 
-<section id="comparativo"><canvas class="fx" aria-hidden="true" data-a=".55" data-b="1" data-n=".5" data-m=".5"></canvas><div class="wrap">
-  <div class="head"><h2>Comparando soluções de IA para vendas? <em>Veja o que muda.</em></h2><p class="lead">Muitas soluções de IA entregam um modelo pronto, que só resolve o que é igual em toda empresa. As vendas continuam se perdendo nos pontos que ele não cobre. Por isso, a solução de IA e automação da Lumen é desenhada sob medida para o jeito que a sua empresa vende.</p></div>
-  <div class="cmp-w"><table class="cmp">
-    <thead><tr><th scope="col"><span class="sr">Item</span></th><th scope="col" class="lu">Solução da Lumen</th><th scope="col">Outras soluções de IA</th></tr></thead>
-    <tbody><tr><th scope="row">Desenhada sob medida a partir do seu processo de vendas</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Em geral, modelo pronto</span></td></tr><tr><th scope="row">O sistema se adapta ao seu processo, e não o contrário</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Você se adapta à plataforma</span></td></tr><tr><th scope="row">A solução é sua, sem mensalidade para a Lumen</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Em geral, mensalidade para sempre</span></td></tr><tr><th scope="row">Pode crescer com novas etapas, regras e canais</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Limitada ao que a plataforma permite</span></td></tr><tr><th scope="row">Diagnóstico de IA para Vendas, feito por especialistas em vendas</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="no"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Não</span></td></tr><tr><th scope="row">Entregue pronta e testada, com a equipe treinada</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Você mesmo configura</span></td></tr><tr><th scope="row">Atrai contatos e inicia conversas pela API oficial do WhatsApp</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Em alguns casos</span></td></tr><tr><th scope="row">Atende 24 horas, qualifica e passa para a equipe</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td></tr><tr><th scope="row">Agenda, lembra e retoma quem sumiu</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="na">Em alguns casos</span></td></tr><tr><th scope="row">CRM com funil, painel e a origem de cada contato</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="no"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Não</span></td></tr><tr><th scope="row">Pós-venda e cliente que volta a comprar</th><td class="lu"><span class="ok"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Sim</span></td><td><span class="no"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Não</span></td></tr></tbody>
-  </table></div>
-  <p class="center"><a class="btn ol" href="#planos">Ver planos</a></p>
+<section id="faz"><div class="wrap">
+  <div class="head"><h2>Para quem toca a empresa, <em>o que muda.</em></h2></div>
+  <div class="ba car">
+    <div class="ba-h" aria-hidden="true"><p><svg class="ic"><use href="#i-x"/></svg>Antes</p><p class="on"><svg class="ic"><use href="#i-check"/></svg>Depois, com a solução de IA e automação da Lumen</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Você cobra a equipe o tempo todo para nenhum cliente ser esquecido.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Feita por especialistas em vendas.</b> O acompanhamento de cada cliente já vem desenhado, e acontece sem você cobrar.</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Vendedor novo leva meses para atender do jeito da casa.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Sob medida.</b> A solução nasce do jeito que a sua empresa vende. O padrão da casa não depende de quem entrou ontem.</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>A empresa muda, lança um produto ou abre um canal, e tudo precisa ser refeito.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Não é limitada.</b> A solução muda junto com a sua empresa.</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Quando um vendedor sai, os clientes e o histórico vão embora com ele.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>É da sua empresa.</b> O histórico e os contatos ficam com ela, e não com uma pessoa ou um fornecedor.</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Você só descobre que perdeu vendas quando o mês fecha ruim.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Feita para não perder vendas.</b> Você vê onde cada venda está e age antes de perder.</p></div>
+  </div>
 </div></section>
-
 
 <section class="light" id="para-quem"><div class="wrap">
   <div class="head"><h2>Para empresas estabelecidas que querem conquistar e manter clientes com IA e automação</h2></div>
@@ -651,6 +725,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
       <p class="note">Exemplos ilustrativos de como a jornada pode funcionar em cada segmento.</p>
     </div>
   </div>
+  <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20uma%20solu%C3%A7%C3%A3o%20de%20IA%20e%20automa%C3%A7%C3%A3o%20para%20o%20meu%20segmento.">Quero uma solução para o meu segmento</a></p>
 </div></section>
 
 <section id="mercado"><div class="wrap">
@@ -661,54 +736,6 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
     <div><dt>R$ <span data-n="100">100</span> mi</dt><dd>em vendas pelo WhatsApp com IA, em menos de um ano, nessa mesma rede</dd></div>
   </dl>
   <p class="src">Fontes: <a href="https://neofeed.com.br/zdr-by-neofeed/ia-da-decolar-ja-vende-mais-do-que-400-lojas-fisicas-do-grupo-juntas/" rel="noopener">NeoFeed</a>, 2026. <a href="https://mercadoeconsumo.com.br/29/09/2026/noticias-varejo/whatsapp-do-magalu-atrai-novos-consumidores-e-conversao-e-tres-vezes-maior-do-que-no-aplicativo/" rel="noopener">Mercado&amp;Consumo</a>, setembro de 2026. Resultados dessas empresas, não uma promessa para a sua.</p>
-</div></section>
-
-<section id="planos"><div class="wrap">
-  <div class="head"><h2>Outras soluções de IA entregam um modelo pronto. <em>A da Lumen é feita para a sua empresa.</em></h2><p class="lead">O problema quase nunca é a IA. É a solução genérica, criada para servir a todo mundo, que não acompanha o jeito que a sua empresa vende. Na Lumen, a solução de IA e automação é desenhada sob medida, e passa a ser sua.</p></div>
-  <div class="dono">
-    <div class="dono-k"><p>Sob medida e sua. <em>Não alugada.</em></p>
-      <div class="dono-v" role="img" aria-label="Em 3 anos, um sistema alugado soma 36 mensalidades. Na Lumen, você paga uma vez por uma solução que é da sua empresa e que se paga com o tempo.">
-        <span class="dono-t">Sistema alugado</span><div class="dono-r"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div>
-        <span class="dono-t g">Lumen</span><div class="dono-r g"><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      </div>
-      <p class="dono-n">Em 3 anos, um sistema alugado soma 36 mensalidades. Na Lumen, você paga uma vez por uma solução que é da sua empresa e que se paga com o tempo.</p></div>
-    <ul class="dono-l"><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Não é engessada nem genérica.</b><span>Nem tudo que funciona para uma empresa funciona para a sua. A solução se adapta ao jeito que você vende, e não o contrário.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Não é limitada.</b><span>Quer fazer algo diferente? A solução pode ganhar novas etapas, regras e canais, sem esbarrar no que uma plataforma pronta permite.</span></li><li><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg><b>Não é alugada.</b><span>É da sua empresa. Você investe uma vez, em vez de pagar mensalidade para sempre.</span></li></ul>
-  </div>
-  <div class="head pl-hd"><h2>Comece pela parte do funil que mais pesa. <em>Ou pelo funil inteiro.</em></h2><p class="lead">Cada plano é uma solução de IA e automação para uma parte da jornada do cliente. O Avançado vai da captação ao pós-venda. Páginas, campanhas e gestão de anúncios são orçadas a partir do diagnóstico.</p></div>
-  <div class="plans">
-    <div class="pl"><div><h3>Básico</h3><p class="tag">Atende</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div><p class="cov-t">Atendimento e Qualificação</p></div><p class="fit"><b>Para quem</b> quer começar pelo meio do funil: todo contato respondido na hora e passado qualificado para a equipe.</p><p class="pr"><small>12x de</small>R$ 989,97</p><p class="av">ou <b>R$ 9.900 à vista</b>, com 17% de desconto</p><p class="av">ou <b>por etapas</b>, conforme o projeto avança</p>
-      <ul><li>Responde no WhatsApp 24 horas, em segundos</li><li>Entende áudio e foto e atende ligação por voz</li><li>Passa a conversa para a equipe na hora certa</li><li>Funil, painel e assistente para a equipe</li></ul></div>
-    <div class="pl"><div><h3>Intermediário</h3><p class="tag">Atende e agenda</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><p class="cov-t">Atendimento, Qualificação e Fechamento</p></div><p class="fit"><b>Para quem</b> quer levar o contato do primeiro “oi” até o horário marcado na agenda.</p><p class="pr"><small>12x de</small>R$ 1.479,89</p><p class="av">ou <b>R$ 14.800 à vista</b>, com 17% de desconto</p><p class="av">ou <b>por etapas</b>, conforme o projeto avança</p>
-      <ul><li>Tudo do Básico</li><li>Marca, remarca e cancela horários</li><li>No Google Agenda ou no sistema que você já usa, sujeito a análise</li></ul></div>
-    <div class="pl top"><div><h3>Avançado</h3><p class="tag">Do primeiro contato à recompra</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><p class="cov-t">Da Captação ao Volta e indica: o funil de ponta a ponta</p></div><p class="fit"><b>Para quem</b> quer o funil de ponta a ponta: a solução inicia a conversa, atende, agenda, retoma quem sumiu e traz de volta quem já comprou.</p><p class="pr"><small>12x de</small>R$ 2.069,89</p><p class="av">ou <b>R$ 20.700 à vista</b>, com 17% de desconto</p><p class="av">ou <b>por etapas</b>, conforme o projeto avança</p>
-      <ul><li>Tudo do Intermediário</li><li>Confirma o horário antes do dia</li><li>Lembra do retorno e chama quem sumiu</li><li>Volta a falar com quem perguntou e não marcou</li><li>Disparos pela API oficial do WhatsApp para iniciar conversas</li><li>Automação de recompra para quem já comprou</li></ul></div>
-  </div>
-  <p class="war">2 anos de garantia do sistema em todos os planos</p>
-  <p class="cond">Pagamento único, sem mensalidade, fidelidade ou multa. No pagamento por etapas, parte do valor fica ligada à entrega e à validação das funções contratadas, e as condições são definidas na proposta. O uso de IA, hospedagem e WhatsApp é pago direto aos fornecedores, porque o sistema é seu: cerca de R$ 200 por mês, conforme o volume.</p>
-  <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20descobrir%20qual%20plano%20serve%20para%20a%20minha%20empresa.">Descobrir meu plano</a></p>
-</div></section>
-
-<section class="light" id="simulacao"><div class="wrap">
-  <div class="head"><h2>Quanto você deixa de vender para quem já chamou no WhatsApp?</h2><p class="lead">Você investe para o cliente chegar até você. Quando ele chama e vai embora sem comprar, essa venda fica na mesa.</p></div>
-  <div class="case"><h3>Veja o exemplo de um consultório</h3><ul><li>Recebe <b>10 conversas por dia</b> no WhatsApp, <b>300 por mês</b></li><li>De cada 10 pessoas que chamam, <b>1 fecha</b></li><li>Cada venda vale, em média, <b>R$ 2.000</b></li></ul></div>
-  <div class="eq">
-    <p class="e1"><strong>30 pessoas fecham. É o que o consultório vende hoje.</strong><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
-    <p class="e2"><strong>As outras 270 chamaram e foram embora. É a venda que ficou na mesa.</strong><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ <span data-n="540">540</span> mil</b>ficam na mesa</span></p>
-    <p class="e3"><strong>Nem todas comprariam. Mas e se só 7 delas voltassem e fechassem?</strong><span><b>7</b>a mais</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
-  </div>
-  <p class="why"><b>Por que elas vão embora?</b> Muitas vezes, porque a resposta demorou ou porque ninguém voltou a falar com elas.</p>
-  <div class="sim-f"><p>E na sua empresa, quanto fica na mesa?</p><div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20simular%20quanto%20dinheiro%20a%20minha%20empresa%20deixa%20na%20mesa.">Simular minha empresa</a><a class="btn ol" href="#planos">Ver planos</a></div></div>
-  <p class="src">Simulação com números de exemplo, não uma promessa de resultado.</p>
-</div></section>
-
-<section class="light" id="garantias"><div class="wrap">
-  <div class="head"><h2>Seu investimento protegido <em>em cada etapa.</em></h2><p class="lead">Implantar IA e automação na sua empresa é uma decisão importante. Por isso, assumimos quatro compromissos com a entrega, o funcionamento e a continuidade da sua solução.</p></div>
-  <ol class="mt g4 car">
-    <li><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><p class="q">01</p><h3>Garantia de entrega</h3><p>Você sabe exatamente o que está contratando. As funções são definidas antes, registradas em contrato e testadas com situações reais da sua empresa. Você acompanha e aprova a solução antes de ativar.</p></li>
-    <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><p class="q">02</p><h3>30 dias de ajustes</h3><p>Nos primeiros 30 dias depois da ativação, fazemos os ajustes necessários para adaptar a solução à rotina da sua empresa, dentro do que foi contratado e sem custo adicional.</p></li>
-    <li><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><p class="q">03</p><h3>90 dias de acompanhamento dos indicadores</h3><p>Antes de implantar, definimos com você os indicadores que mostram se a solução está funcionando. Nos primeiros 90 dias depois da ativação, acompanhamos esses indicadores para você ver, na prática, a evolução do seu comercial.</p></li>
-    <li><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg><p class="q">04</p><h3>2 anos de garantia da tecnologia</h3><p>Se uma mudança na IA ou no WhatsApp comprometer o funcionamento da sua solução, fazemos as atualizações necessárias sem custo adicional, por 2 anos a partir da ativação. Sua empresa mantém as funções contratadas sem pagar mensalidade de manutenção à Lumen.</p></li>
-  </ol>
 </div></section>
 
 <section id="sobre"><canvas class="fx" aria-hidden="true" data-a=".5" data-b="1" data-n=".6" data-m=".7"></canvas><div class="wrap dg">
@@ -732,18 +759,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
     <div><dt>Até 5x</dt><dd>de retorno sobre o investimento para clientes</dd></div>
     <div><dt>+1 ano</dt><dd>de parceria com clientes que seguem ativos</dd></div>
   </dl>
-</div></section>
-
-<section id="faz"><div class="wrap">
-  <div class="head"><h2>Para quem toca a empresa, <em>o que muda.</em></h2></div>
-  <div class="ba car">
-    <div class="ba-h" aria-hidden="true"><p><svg class="ic"><use href="#i-x"/></svg>Antes</p><p class="on"><svg class="ic"><use href="#i-check"/></svg>Depois, com a solução de IA e automação da Lumen</p></div>
-    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Você cobra a equipe o tempo todo para nenhum cliente ser esquecido.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Feita por especialistas em vendas.</b> O acompanhamento de cada cliente já vem desenhado, e acontece sem você cobrar.</p></div>
-    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Vendedor novo leva meses para atender do jeito da casa.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Sob medida.</b> A solução nasce do jeito que a sua empresa vende. O padrão da casa não depende de quem entrou ontem.</p></div>
-    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>A empresa muda, lança um produto ou abre um canal, e tudo precisa ser refeito.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Não é limitada.</b> A solução muda junto com a sua empresa.</p></div>
-    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Quando um vendedor sai, os clientes e o histórico vão embora com ele.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>É da sua empresa.</b> O histórico e os contatos ficam com ela, e não com uma pessoa ou um fornecedor.</p></div>
-    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Você só descobre que perdeu vendas quando o mês fecha ruim.</p><p class="d"><span class="ba-l">Depois, com IA e automação da Lumen</span><b>Feita para não perder vendas.</b> Você vê onde cada venda está e age antes de perder.</p></div>
-  </div>
+  <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Conheci%20a%20Lumen%20pelo%20site%20e%20quero%20falar%20com%20a%20equipe.">Quero falar com a equipe</a></p>
 </div></section>
 
 <section class="light" id="seguranca"><div class="wrap">
@@ -772,14 +788,14 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
     <details><summary>E se ela não souber responder?</summary><p>Ela chama alguém da sua equipe. Os limites são definidos com você antes de ativar.</p></details>
     <details><summary>Funciona com o sistema que eu já uso?</summary><p>Analisamos o seu caso antes de você contratar. Quando a ligação com o sistema não é possível, usamos o Google Agenda.</p></details>
     <details><summary>Preciso entender de tecnologia?</summary><p>Não. Nós montamos, testamos e treinamos a sua equipe para usar o painel.</p></details>
-    <p class="cond">Ficou com alguma dúvida? <a href="https://wa.me/5511986328969?text=Oi!%20Tenho%20uma%20d%C3%BAvida%20sobre%20as%20solu%C3%A7%C3%B5es%20da%20Lumen.">Chama a gente no WhatsApp.</a></p>
+    <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Li%20as%20perguntas%20frequentes%20no%20site%20e%20ainda%20tenho%20d%C3%BAvidas.">Ainda tenho dúvidas</a></p>
   </div>
 </div></section>
 
 <section class="end"><canvas class="fx" aria-hidden="true" data-a=".5" data-b="1" data-n=".7" data-m=".8"></canvas><div class="wrap end-g"><div>
   <h2>Qual solução de IA e automação faz sentido para o seu atendimento?</h2>
   <p class="lead">Agende o Diagnóstico de IA para Vendas e descubra qual solução de IA e automação faz sentido para a sua empresa. A conversa começa com a nossa própria inteligência artificial.</p>
-  <div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20come%C3%A7ar%20pelo%20Diagn%C3%B3stico%20de%20IA%20para%20Vendas.">Começar pelo diagnóstico</a><a class="btn ol" href="#planos">Ver planos</a></div>
+  <div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Cheguei%20ao%20fim%20do%20site%20e%20quero%20o%20meu%20Diagn%C3%B3stico%20de%20IA%20para%20Vendas.">Quero meu diagnóstico</a></div>
 </div>
   <div class="phone" aria-hidden="true"><div class="ph-scr">
     <div class="ph-top"><b>Lumen</b><span><i></i>online</span></div>
@@ -878,6 +894,8 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   [].forEach.call(document.querySelectorAll("canvas.fx"),function(c,i){var d=c.dataset;lines(c,{seed:17+i*31,n:+d.n||.6,a:+d.a,b:+d.b,m:+d.m||.6,fade:0})});
 })();
 </script>
+<a class="fab" href="https://wa.me/5511986328969?text=Oi!%20Estou%20no%20site%20da%20Lumen%20e%20quero%20conversar." aria-label="Falar com a Lumen no WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/><path d="M9.3 7.9c-.5.9-.1 2.7 1.6 4.4 1.700 1.700 3.500 2.100 4.400 1.600l.6-1.300-1.800-1.100-.8.700c-.7-.3-1.500-1.100-1.800-1.800l.7-.8-1.100-1.800z" fill="currentColor"/></svg></a>
+<script>(function(){var n=document.querySelector("nav");function f(){document.documentElement.style.setProperty("--nh",n.offsetHeight+"px")}f();addEventListener("resize",f);addEventListener("load",f)})();</script>
 <script>(function(){document.querySelectorAll('.car').forEach(function(c){var it=[].filter.call(c.children,function(e){return !e.classList.contains('ba-h')});if(it.length<2)return;var d=document.createElement('div');d.className='car-d';d.setAttribute('aria-hidden','true');it.forEach(function(){d.appendChild(document.createElement('i'))});c.parentNode.insertBefore(d,c.nextSibling);function u(){var x=c.scrollLeft,b=0,m=1e9;it.forEach(function(e,i){var v=Math.abs(e.offsetLeft-it[0].offsetLeft-x);if(v<m){m=v;b=i}});if(c.scrollLeft+c.clientWidth>=c.scrollWidth-4)b=it.length-1;[].forEach.call(d.children,function(e,i){e.classList.toggle('on',i===b)})}c.addEventListener('scroll',u,{passive:true});u()})})();</script>
 </body>
 </html>
