@@ -299,11 +299,11 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .lk-g div{display:flex;flex-direction:column;justify-content:flex-end;height:100%;gap:8px;position:relative}
 .lk-g span{display:block;height:var(--h);background:linear-gradient(180deg,#3b5274,#1c283a);border-radius:3px 3px 0 0}
 .lk-g .x span{background:linear-gradient(180deg,#d07a7a,#5a2c2c)}
-.lk-g small{font-size:11px;color:var(--mu);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.lk-g small{font-size:10px;letter-spacing:-.01em;color:var(--mu);text-align:center;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .lk-l{margin-top:14px;font-size:13px;color:var(--mu);display:flex;align-items:center;gap:8px}.lk-l i{width:14px;height:8px;border-radius:2px;background:#d07a7a}
 #jornada,#faz{background-image:radial-gradient(rgba(165,185,215,.07) 1px,transparent 1px);background-size:26px 26px}
 @media(max-width:1020px){.intro{grid-template-columns:1fr}.ai{justify-self:center;max-width:360px;margin-top:8px}.ai .tag{font-size:12px;padding:6px 10px}.d-g{grid-template-columns:1fr 1fr}.chart{grid-column:span 2}}
-@media(max-width:640px){.phone{margin:40px auto 0}.chip-f{left:50%;right:auto;top:auto;bottom:-20px;transform:translateX(-50%)}.d-g{grid-template-columns:1fr 1fr}.d-g>div{padding:14px}.chart,.funil{grid-column:span 2}.lk-g{height:140px;gap:5px}.lk-g small{font-size:9px}}
+@media(max-width:640px){.phone{margin:40px auto 0}.chip-f{left:50%;right:auto;top:auto;bottom:-20px;transform:translateX(-50%)}.d-g{grid-template-columns:1fr 1fr}.d-g>div{padding:14px}.chart,.funil{grid-column:span 2}.lk-g{height:176px;gap:5px}.lk-g small{font-size:10px;height:44px;overflow:visible;text-overflow:clip;text-align:right;transform:rotate(-50deg);transform-origin:100% 0;width:60px;margin-left:calc(50% - 60px)}}
 
 /* destaque, movimento e interação */
 .hl{background:linear-gradient(100deg,#cdae6d 0%,#f3e2b6 45%,#cdae6d 60%,#b8954f 100%);background-size:220% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;font-weight:500;animation:shine 5s ease-in-out infinite}
@@ -467,6 +467,24 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 .ba-r .d b{display:block;color:var(--gold);font-weight:500;margin-bottom:6px}
 .ba-l{display:none;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px;color:var(--mu)}
 @media(max-width:640px){.ba-h{display:none}.ba-r{grid-template-columns:1fr;gap:0}.ba-r p{font-size:16px;padding:18px 20px}.ba-r .a{border-radius:10px 10px 0 0;border-bottom:0}.ba-r .d{border-radius:0 0 10px 10px}.ba-l{display:block}.ba{gap:14px}}
+.mt.g4{grid-template-columns:repeat(4,1fr)}.mt.g4 li::after{display:none}
+.stg{display:flex;align-items:center;justify-content:space-between;gap:32px;border:1px solid rgba(205,174,109,.5);border-radius:12px;padding:30px 34px;margin-top:28px;background:linear-gradient(135deg,rgba(205,174,109,.12),rgba(15,23,36,.2) 55%)}
+.stg-k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--gold);margin-bottom:8px}.stg h3{font-size:26px;letter-spacing:-.02em;margin-bottom:10px}.stg p:last-child{color:var(--mu);max-width:44em;line-height:1.5}.stg .btn{flex:none;text-align:center;justify-content:center}
+.dg-c{margin-top:28px}
+.calc{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:20px;align-items:start}
+.calc-f,.calc-r{background:#fff;border:1px solid var(--lnd);border-radius:12px;padding:28px}
+.calc-f{display:grid;gap:16px}.calc-k{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mud)}
+.cf{display:grid;gap:6px}.cf-l{font-size:15px;font-weight:500;color:var(--ink)}.cf small{font-size:13px;color:var(--mud);line-height:1.4}
+.cf-i{display:flex;align-items:center;border:1px solid #c5cedb;border-radius:8px;background:#fff;overflow:hidden}.cf-i:focus-within{border-color:#0d6b34;box-shadow:0 0 0 3px rgba(37,211,102,.25)}
+.cf-i i{font-style:normal;color:var(--mud);padding:0 12px;font-size:15px}.cf-i input,.cf-i select{flex:1;min-width:0;border:0;background:none;font:inherit;font-size:17px;color:var(--ink);padding:12px 12px;outline:0;font-variant-numeric:tabular-nums}.cf-i i+input{padding-left:0}
+.cf-2{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
+.cx{width:100%;border-collapse:collapse;font-size:16px;color:var(--ink)}.cx th,.cx td{padding:11px 0;border-bottom:1px solid var(--lnd);text-align:right;font-variant-numeric:tabular-nums}.cx th:first-child{text-align:left;font-weight:400;color:var(--mud)}.cx thead th{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mud);font-weight:500}.cx td:last-child{font-weight:600}.cx td,.cx thead th{padding-left:12px}
+.cr3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:22px}.cr3 p{background:#f2f5f9;border-radius:10px;padding:16px 14px;font-size:13px;color:var(--mud);line-height:1.35}.cr3 b{display:block;font-size:24px;letter-spacing:-.02em;color:#0d6b34;font-weight:600;margin-bottom:4px;white-space:nowrap}
+.cr-n{font-size:14px;color:var(--mud);margin-top:12px}
+.cpay{margin-top:22px;border-radius:10px;background:#0f1724;color:#eef2f7;padding:22px}.cpay .calc-k{color:#9fb0c6}.cpay ul{list-style:none;margin-top:8px}.cpay li{display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:12px 0;border-bottom:1px solid rgba(255,255,255,.1);font-size:15px;color:#b8c4d4}.cpay li:last-child{border:0}.cpay li b{color:#fff;font-size:18px;white-space:nowrap;font-variant-numeric:tabular-nums}.cpay li.big b{font-size:26px;color:var(--gold);letter-spacing:-.02em}
+.cpay-w{margin-top:10px;font-size:14px;line-height:1.45;color:#f0c9a0}
+@media(max-width:1020px){.mt.g4{grid-template-columns:1fr 1fr}.calc{grid-template-columns:1fr}.stg{flex-direction:column;align-items:flex-start}}
+@media(max-width:640px){.calc-f,.calc-r{padding:20px 18px}.cr3{grid-template-columns:1fr}.cr3 p{display:flex;align-items:baseline;gap:10px}.cr3 b{margin:0}.cx{font-size:14px}.cx td,.cx thead th{padding-left:8px}.stg{padding:24px 20px}.stg h3{font-size:22px}.stg .btn{width:100%}.cpay li{flex-direction:column;gap:4px}}
 .car-d{display:none}
 .dg>*{min-width:0}
 @media(max-width:640px){.car{display:flex!important;overflow-x:auto;scroll-snap-type:x mandatory;gap:12px!important;margin-left:-20px;margin-right:-20px;padding:0 20px 4px;scroll-padding:0 20px;scrollbar-width:none;-webkit-overflow-scrolling:touch}
@@ -585,7 +603,6 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   <div>
     <h2>Diagnóstico de IA para Vendas: <em>o primeiro passo</em></h2>
     <p class="lead">Descubra qual solução de inteligência artificial e automação é mais adequada para o atendimento e o processo de vendas da sua empresa. Depois, você decide.</p>
-    <div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20Diagn%C3%B3stico%20de%20IA%20para%20Vendas.">Agendar meu diagnóstico</a><a class="btn ol" href="#planos">Ver planos</a></div>
   </div>
   <div>
     <div class="leak" aria-hidden="true"><p class="k">Exemplo de mapa da jornada</p><div class="lk-g"><div class="lk"><span style="--h:100%"></span><small>Captação</small></div><div class="lk x"><span style="--h:82%"></span><small>Atendimento</small></div><div class="lk"><span style="--h:70%"></span><small>Qualificação</small></div><div class="lk"><span style="--h:64%"></span><small>Gestão</small></div><div class="lk x"><span style="--h:38%"></span><small>Fechamento</small></div><div class="lk"><span style="--h:30%"></span><small>Pós-venda</small></div><div class="lk x"><span style="--h:14%"></span><small>Recompra</small></div></div><p class="lk-l"><i></i>Onde os clientes se perdem</p></div>
@@ -596,6 +613,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
       <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><b>Prioridades em ordem</b><span>O que traz mais ganho com menos risco.</span></li>
       <li><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg><b>Arquitetura recomendada</b><span>Como atendimento, IA, CRM e equipe se conectam.</span></li>
     </ul>
+    <div class="ctas dg-c"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20Diagn%C3%B3stico%20de%20IA%20para%20Vendas.">Agendar meu diagnóstico</a><a class="btn ol" href="#planos">Ver planos</a></div>
   </div>
 </div></section>
 
@@ -635,19 +653,6 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   </div>
 </div></section>
 
-<section class="light" id="simulacao"><div class="wrap">
-  <div class="head"><h2>Quanto você deixa de vender para quem já chamou no WhatsApp?</h2><p class="lead">Você investe para o cliente chegar até você. Quando ele chama e vai embora sem comprar, essa venda fica na mesa.</p></div>
-  <div class="case"><h3>Veja o exemplo de um consultório</h3><ul><li>Recebe <b>10 conversas por dia</b> no WhatsApp, <b>300 por mês</b></li><li>De cada 10 pessoas que chamam, <b>1 fecha</b></li><li>Cada venda vale, em média, <b>R$ 2.000</b></li></ul></div>
-  <div class="eq">
-    <p class="e1"><strong>30 pessoas fecham. É o que o consultório vende hoje.</strong><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
-    <p class="e2"><strong>As outras 270 chamaram e foram embora. É a venda que ficou na mesa.</strong><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ <span data-n="540">540</span> mil</b>ficam na mesa</span></p>
-    <p class="e3"><strong>Nem todas comprariam. Mas e se só 7 delas voltassem e fechassem?</strong><span><b>7</b>a mais</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
-  </div>
-  <p class="why"><b>Por que elas vão embora?</b> Muitas vezes, porque a resposta demorou ou porque ninguém voltou a falar com elas.</p>
-  <div class="sim-f"><p>E na sua empresa, quanto fica na mesa?</p><div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20simular%20quanto%20dinheiro%20a%20minha%20empresa%20deixa%20na%20mesa.">Simular minha empresa</a><a class="btn ol" href="#planos">Ver planos</a></div></div>
-  <p class="src">Simulação com números de exemplo, não uma promessa de resultado.</p>
-</div></section>
-
 <section id="mercado"><div class="wrap">
   <div class="head"><h2>A IA já está vendendo. <em>Se não for por você, pode ser pelo seu concorrente.</em></h2></div>
   <dl class="mk">
@@ -671,24 +676,38 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   </div>
   <div class="head pl-hd"><h2>Comece pela parte do funil que mais pesa. <em>Ou pelo funil inteiro.</em></h2><p class="lead">Cada plano é uma solução de IA e automação para uma parte da jornada do cliente. O Avançado vai da captação ao pós-venda. Páginas, campanhas e gestão de anúncios são orçadas a partir do diagnóstico.</p></div>
   <div class="plans">
-    <div class="pl"><div><h3>Básico</h3><p class="tag">Atende</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div><p class="cov-t">Atendimento e Qualificação</p></div><p class="fit"><b>Para quem</b> quer começar pelo meio do funil: todo contato respondido na hora e passado qualificado para a equipe.</p><p class="pr"><small>12x de</small>R$ 989,97</p><p class="av">ou <b>R$ 9.900 à vista</b>, com 17% de desconto</p>
+    <div class="pl"><div><h3>Básico</h3><p class="tag">Atende</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></div><p class="cov-t">Atendimento e Qualificação</p></div><p class="fit"><b>Para quem</b> quer começar pelo meio do funil: todo contato respondido na hora e passado qualificado para a equipe.</p><p class="pr"><small>12x de</small>R$ 989,97</p><p class="av">ou <b>R$ 9.900 à vista</b>, com 17% de desconto</p><p class="av">ou <b>por etapas</b>, conforme o projeto avança</p>
       <ul><li>Responde no WhatsApp 24 horas, em segundos</li><li>Entende áudio e foto e atende ligação por voz</li><li>Passa a conversa para a equipe na hora certa</li><li>Funil, painel e assistente para a equipe</li></ul></div>
-    <div class="pl"><div><h3>Intermediário</h3><p class="tag">Atende e agenda</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><p class="cov-t">Atendimento, Qualificação e Fechamento</p></div><p class="fit"><b>Para quem</b> quer levar o contato do primeiro “oi” até o horário marcado na agenda.</p><p class="pr"><small>12x de</small>R$ 1.479,89</p><p class="av">ou <b>R$ 14.800 à vista</b>, com 17% de desconto</p>
+    <div class="pl"><div><h3>Intermediário</h3><p class="tag">Atende e agenda</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i></div><p class="cov-t">Atendimento, Qualificação e Fechamento</p></div><p class="fit"><b>Para quem</b> quer levar o contato do primeiro “oi” até o horário marcado na agenda.</p><p class="pr"><small>12x de</small>R$ 1.479,89</p><p class="av">ou <b>R$ 14.800 à vista</b>, com 17% de desconto</p><p class="av">ou <b>por etapas</b>, conforme o projeto avança</p>
       <ul><li>Tudo do Básico</li><li>Marca, remarca e cancela horários</li><li>No Google Agenda ou no sistema que você já usa, sujeito a análise</li></ul></div>
-    <div class="pl top"><div><h3>Avançado</h3><p class="tag">Do primeiro contato à recompra</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><p class="cov-t">Da Captação ao Volta e indica: o funil de ponta a ponta</p></div><p class="fit"><b>Para quem</b> quer o funil de ponta a ponta: a solução inicia a conversa, atende, agenda, retoma quem sumiu e traz de volta quem já comprou.</p><p class="pr"><small>12x de</small>R$ 2.069,89</p><p class="av">ou <b>R$ 20.700 à vista</b>, com 17% de desconto</p>
+    <div class="pl top"><div><h3>Avançado</h3><p class="tag">Do primeiro contato à recompra</p></div><div class="cov"><p class="cov-k">Etapas da jornada</p><div class="cov-b" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></div><p class="cov-t">Da Captação ao Volta e indica: o funil de ponta a ponta</p></div><p class="fit"><b>Para quem</b> quer o funil de ponta a ponta: a solução inicia a conversa, atende, agenda, retoma quem sumiu e traz de volta quem já comprou.</p><p class="pr"><small>12x de</small>R$ 2.069,89</p><p class="av">ou <b>R$ 20.700 à vista</b>, com 17% de desconto</p><p class="av">ou <b>por etapas</b>, conforme o projeto avança</p>
       <ul><li>Tudo do Intermediário</li><li>Confirma o horário antes do dia</li><li>Lembra do retorno e chama quem sumiu</li><li>Volta a falar com quem perguntou e não marcou</li><li>Disparos pela API oficial do WhatsApp para iniciar conversas</li><li>Automação de recompra para quem já comprou</li></ul></div>
   </div>
   <p class="war">2 anos de garantia do sistema em todos os planos</p>
-  <p class="cond">Pagamento único, sem mensalidade, fidelidade ou multa. O uso de IA, hospedagem e WhatsApp é pago direto aos fornecedores, porque o sistema é seu: cerca de R$ 200 por mês, conforme o volume.</p>
+  <p class="cond">Pagamento único, sem mensalidade, fidelidade ou multa. No pagamento por etapas, parte do valor fica ligada à entrega e à validação das funções contratadas, e as condições são definidas na proposta. O uso de IA, hospedagem e WhatsApp é pago direto aos fornecedores, porque o sistema é seu: cerca de R$ 200 por mês, conforme o volume.</p>
   <p class="center"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20descobrir%20qual%20plano%20serve%20para%20a%20minha%20empresa.">Descobrir meu plano</a></p>
 </div></section>
 
+<section class="light" id="simulacao"><div class="wrap">
+  <div class="head"><h2>Quanto você deixa de vender para quem já chamou no WhatsApp?</h2><p class="lead">Você investe para o cliente chegar até você. Quando ele chama e vai embora sem comprar, essa venda fica na mesa.</p></div>
+  <div class="case"><h3>Veja o exemplo de um consultório</h3><ul><li>Recebe <b>10 conversas por dia</b> no WhatsApp, <b>300 por mês</b></li><li>De cada 10 pessoas que chamam, <b>1 fecha</b></li><li>Cada venda vale, em média, <b>R$ 2.000</b></li></ul></div>
+  <div class="eq">
+    <p class="e1"><strong>30 pessoas fecham. É o que o consultório vende hoje.</strong><span><b>30</b>compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ 60 mil</b>entram no mês</span></p>
+    <p class="e2"><strong>As outras 270 chamaram e foram embora. É a venda que ficou na mesa.</strong><span><b>270</b>não compram</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>R$ <span data-n="540">540</span> mil</b>ficam na mesa</span></p>
+    <p class="e3"><strong>Nem todas comprariam. Mas e se só 7 delas voltassem e fechassem?</strong><span><b>7</b>a mais</span><i>×</i><span><b>R$ 2.000</b>por venda</span><i>=</i><span class="res"><b>+ R$ 14 mil</b>todo mês</span></p>
+  </div>
+  <p class="why"><b>Por que elas vão embora?</b> Muitas vezes, porque a resposta demorou ou porque ninguém voltou a falar com elas.</p>
+  <div class="sim-f"><p>E na sua empresa, quanto fica na mesa?</p><div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20simular%20quanto%20dinheiro%20a%20minha%20empresa%20deixa%20na%20mesa.">Simular minha empresa</a><a class="btn ol" href="#planos">Ver planos</a></div></div>
+  <p class="src">Simulação com números de exemplo, não uma promessa de resultado.</p>
+</div></section>
+
 <section class="light" id="garantias"><div class="wrap">
-  <div class="head"><h2>Seu investimento protegido <em>em cada etapa.</em></h2><p class="lead">Implantar IA e automação na sua empresa é uma decisão importante. Por isso, assumimos três compromissos com a entrega, o funcionamento e a continuidade da sua solução.</p></div>
-  <ol class="mt g3 car">
-    <li><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><p class="q">01</p><h3>Garantia de entrega</h3><p>Você sabe exatamente o que está contratando. As funções são definidas antes, registradas em contrato e testadas com situações reais da sua empresa antes de ativar.</p></li>
-    <li><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><p class="q">02</p><h3>90 dias de acompanhamento e ajustes</h3><p>Antes de implantar, definimos juntos os indicadores que mostram se a solução está funcionando. Nos primeiros 90 dias, acompanhamos esses indicadores e fazemos os ajustes necessários dentro do que foi contratado, sem custo adicional.</p></li>
-    <li><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg><p class="q">03</p><h3>2 anos de garantia da tecnologia</h3><p>Se uma mudança na IA ou no WhatsApp comprometer o funcionamento da sua solução, nós atualizamos sem custo adicional, por 2 anos a partir da ativação. Sem mensalidade de manutenção.</p></li>
+  <div class="head"><h2>Seu investimento protegido <em>em cada etapa.</em></h2><p class="lead">Implantar IA e automação na sua empresa é uma decisão importante. Por isso, assumimos quatro compromissos com a entrega, o funcionamento e a continuidade da sua solução.</p></div>
+  <ol class="mt g4 car">
+    <li><svg class="ic" aria-hidden="true"><use href="#i-doc"/></svg><p class="q">01</p><h3>Garantia de entrega</h3><p>Você sabe exatamente o que está contratando. As funções são definidas antes, registradas em contrato e testadas com situações reais da sua empresa. Você acompanha e aprova a solução antes de ativar.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><p class="q">02</p><h3>30 dias de ajustes</h3><p>Nos primeiros 30 dias depois da ativação, fazemos os ajustes necessários para adaptar a solução à rotina da sua empresa, dentro do que foi contratado e sem custo adicional.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-trend"/></svg><p class="q">03</p><h3>90 dias de acompanhamento dos indicadores</h3><p>Antes de implantar, definimos com você os indicadores que mostram se a solução está funcionando. Nos primeiros 90 dias depois da ativação, acompanhamos esses indicadores para você ver, na prática, a evolução do seu comercial.</p></li>
+    <li><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg><p class="q">04</p><h3>2 anos de garantia da tecnologia</h3><p>Se uma mudança na IA ou no WhatsApp comprometer o funcionamento da sua solução, fazemos as atualizações necessárias sem custo adicional, por 2 anos a partir da ativação. Sua empresa mantém as funções contratadas sem pagar mensalidade de manutenção à Lumen.</p></li>
   </ol>
 </div></section>
 
@@ -742,6 +761,9 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
     <details><summary>E se daqui a um ano a minha IA ficar tão desatualizada que não dê mais para usar?</summary><p>Você tem 2 anos de garantia do sistema, como a de uma geladeira. Se ele parar de funcionar ou ficar desatualizado por uma mudança na IA ou no WhatsApp, você chama a Lumen e nós atualizamos sem cobrar nada por isso. A garantia conta a partir da ativação e mantém funcionando o que você contratou. Funções novas são contratadas à parte.</p></details>
     <details><summary>E quando eu mudar um preço, um horário ou um serviço?</summary><p>Sua equipe mesma atualiza. Nós damos o treinamento, e a tecnologia é sua, então você não depende da Lumen para isso. Se preferir que a gente faça, é só contratar um ajuste pontual, sem mensalidade.</p></details>
     <details><summary>Vai parecer um robô falando?</summary><p>O jeito de falar é construído a partir da sua empresa, e você ajusta até aprovar. Você também decide como ela se apresenta e quando passar a conversa para uma pessoa.</p></details>
+    <details><summary>Preciso pagar todo o investimento antes de receber a solução?</summary><p>Não. Além do pagamento à vista e do parcelado no cartão, você pode pagar por etapas, conforme o avanço e a validação das entregas do projeto. As condições são definidas na proposta comercial.</p></details>
+    <details><summary>Qual é a diferença entre os 30 dias de ajustes, os 90 dias de acompanhamento e os 2 anos de garantia?</summary><p>Nos primeiros 30 dias, fazemos ajustes na solução, dentro do que foi contratado. Durante 90 dias, acompanhamos os indicadores combinados com você. Por 2 anos, a garantia da tecnologia mantém as funções contratadas funcionando se houver mudanças na IA ou no WhatsApp. Os três períodos contam a partir da ativação.</p></details>
+    <details><summary>A Lumen garante aumento nas vendas?</summary><p>Não. A Lumen se responsabiliza pela implantação e pelo funcionamento da solução contratada, e acompanha os indicadores combinados com você. O resultado em vendas também depende da oferta, do preço, da demanda, da qualidade das oportunidades e do desempenho da equipe comercial.</p></details>
     <details><summary>A solução entende áudio e atende ligação?</summary><p>Sim. Ela entende áudio, foto e texto, e também atende ligação no WhatsApp. Muita solução de IA só responde texto.</p></details>
     <details><summary>A IA vai substituir a minha equipe?</summary><p>Não. Ela garante que nenhum cliente fique sem resposta ou sem retorno. Quando a conversa pede uma pessoa, sua equipe assume com o histórico completo.</p></details>
     <details><summary>Como funciona o diagnóstico?</summary><p>Analisamos como sua empresa atende e vende: canais, volume de contatos, equipe, ferramentas e onde os clientes se perdem, antes e depois da compra. Você recebe o mapa da jornada, os gargalos, as prioridades e a arquitetura recomendada, e decide se quer implantar.</p></details>
