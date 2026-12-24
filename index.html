@@ -456,6 +456,16 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 @keyframes pulo{0%,68%,100%{transform:translateY(0)}74%{transform:translateY(-6px)}80%{transform:translateY(0)}86%{transform:translateY(-2px)}92%{transform:translateY(0)}}
 @keyframes halo{0%{box-shadow:0 0 0 0 rgba(37,211,102,.5)}70%,100%{box-shadow:0 0 0 14px rgba(37,211,102,0)}}
 @media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+.ba{display:grid;gap:10px}
+.ba-h,.ba-r{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.ba-h p{display:flex;align-items:center;gap:10px;font-size:15px;color:var(--mu);padding:0 26px 6px}
+.ba-h p .ic{width:18px;height:18px;color:#d07a7a}.ba-h p.on{color:var(--tx)}.ba-h p.on .ic{color:var(--gold)}
+.ba-r p{border-radius:10px;padding:24px 26px;font-size:18px;line-height:1.45}
+.ba-r .a{border:1px solid var(--ln);background:rgba(7,11,18,.6);color:var(--mu)}
+.ba-r .d{border:1px solid rgba(205,174,109,.45);background:linear-gradient(180deg,#152033,#0f1724);color:var(--tx)}
+.ba-r .d b{display:block;color:var(--gold);font-weight:500;margin-bottom:6px}
+.ba-l{display:none;font-size:12px;letter-spacing:.08em;text-transform:uppercase;margin-bottom:8px;color:var(--mu)}
+@media(max-width:640px){.ba-h{display:none}.ba-r{grid-template-columns:1fr;gap:0}.ba-r p{font-size:16px;padding:18px 20px}.ba-r .a{border-radius:10px 10px 0 0;border-bottom:0}.ba-r .d{border-radius:0 0 10px 10px}.ba-l{display:block}.ba{gap:14px}}
 </style>
 </head>
 <body>
@@ -565,6 +575,24 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   </ol>
 </div></section>
 
+<section id="diagnostico"><div class="wrap dg">
+  <div>
+    <h2>Diagnóstico de IA para Vendas: <em>o primeiro passo</em></h2>
+    <p class="lead">Descubra qual solução de inteligência artificial é mais adequada para o atendimento e o processo de vendas da sua empresa. Depois, você decide.</p>
+    <div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20Diagn%C3%B3stico%20de%20IA%20para%20Vendas.">Agendar meu diagnóstico</a><a class="btn ol" href="#planos">Ver planos</a></div>
+  </div>
+  <div>
+    <div class="leak" aria-hidden="true"><p class="k">Exemplo de mapa da jornada</p><div class="lk-g"><div class="lk"><span style="--h:100%"></span><small>Captação</small></div><div class="lk x"><span style="--h:82%"></span><small>Atendimento</small></div><div class="lk"><span style="--h:70%"></span><small>Qualificação</small></div><div class="lk"><span style="--h:64%"></span><small>Gestão</small></div><div class="lk x"><span style="--h:38%"></span><small>Fechamento</small></div><div class="lk"><span style="--h:30%"></span><small>Pós-venda</small></div><div class="lk x"><span style="--h:14%"></span><small>Recompra</small></div></div><p class="lk-l"><i></i>Onde os clientes se perdem</p></div>
+    <h3>O que você recebe</h3>
+    <ul class="tiles">
+      <li><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg><b>Mapa da sua jornada</b><span>Como os clientes chegam, compram e voltam.</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg><b>Onde você perde clientes</b><span>Onde os contatos esfriam e onde deixam de voltar.</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><b>Prioridades em ordem</b><span>O que traz mais ganho com menos risco.</span></li>
+      <li><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg><b>Arquitetura recomendada</b><span>Como atendimento, IA, CRM e equipe se conectam.</span></li>
+    </ul>
+  </div>
+</div></section>
+
 <section id="comparativo"><canvas class="fx" aria-hidden="true" data-a=".55" data-b="1" data-n=".5" data-m=".5"></canvas><div class="wrap">
   <div class="head"><h2>Comparando soluções de IA para vendas? <em>Veja o que muda.</em></h2><p class="lead">Muitas soluções de IA entregam um modelo pronto, que só resolve o que é igual em toda empresa. As vendas continuam se perdendo nos pontos que ele não cobre. Por isso, a solução da Lumen é desenhada sob medida para o jeito que a sua empresa vende.</p></div>
   <div class="cmp-w"><table class="cmp">
@@ -624,24 +652,6 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
   <p class="src">Fontes: <a href="https://neofeed.com.br/zdr-by-neofeed/ia-da-decolar-ja-vende-mais-do-que-400-lojas-fisicas-do-grupo-juntas/" rel="noopener">NeoFeed</a>, 2026. <a href="https://mercadoeconsumo.com.br/29/09/2026/noticias-varejo/whatsapp-do-magalu-atrai-novos-consumidores-e-conversao-e-tres-vezes-maior-do-que-no-aplicativo/" rel="noopener">Mercado&amp;Consumo</a>, setembro de 2026. Resultados dessas empresas, não uma promessa para a sua.</p>
 </div></section>
 
-<section id="diagnostico"><div class="wrap dg">
-  <div>
-    <h2>Diagnóstico de IA para Vendas: <em>o primeiro passo</em></h2>
-    <p class="lead">Descubra qual solução de inteligência artificial é mais adequada para o atendimento e o processo de vendas da sua empresa. Depois, você decide.</p>
-    <div class="ctas"><a class="btn" href="https://wa.me/5511986328969?text=Oi!%20Quero%20agendar%20o%20Diagn%C3%B3stico%20de%20IA%20para%20Vendas.">Agendar meu diagnóstico</a><a class="btn ol" href="#planos">Ver planos</a></div>
-  </div>
-  <div>
-    <div class="leak" aria-hidden="true"><p class="k">Exemplo de mapa da jornada</p><div class="lk-g"><div class="lk"><span style="--h:100%"></span><small>Captação</small></div><div class="lk x"><span style="--h:82%"></span><small>Atendimento</small></div><div class="lk"><span style="--h:70%"></span><small>Qualificação</small></div><div class="lk"><span style="--h:64%"></span><small>Gestão</small></div><div class="lk x"><span style="--h:38%"></span><small>Fechamento</small></div><div class="lk"><span style="--h:30%"></span><small>Pós-venda</small></div><div class="lk x"><span style="--h:14%"></span><small>Recompra</small></div></div><p class="lk-l"><i></i>Onde os clientes se perdem</p></div>
-    <h3>O que você recebe</h3>
-    <ul class="tiles">
-      <li><svg class="ic" aria-hidden="true"><use href="#i-map"/></svg><b>Mapa da sua jornada</b><span>Como os clientes chegam, compram e voltam.</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-alert"/></svg><b>Onde você perde clientes</b><span>Onde os contatos esfriam e onde deixam de voltar.</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-list"/></svg><b>Prioridades em ordem</b><span>O que traz mais ganho com menos risco.</span></li>
-      <li><svg class="ic" aria-hidden="true"><use href="#i-net"/></svg><b>Arquitetura recomendada</b><span>Como atendimento, IA, CRM e equipe se conectam.</span></li>
-    </ul>
-  </div>
-</div></section>
-
 <section id="planos"><div class="wrap">
   <div class="head"><h2>Outras soluções entregam um modelo pronto. <em>A da Lumen é feita para a sua empresa.</em></h2><p class="lead">O problema quase nunca é a IA. É a solução genérica, criada para servir a todo mundo, que não acompanha o jeito que a sua empresa vende. Na Lumen, a solução é desenhada sob medida, e passa a ser sua.</p></div>
   <div class="dono">
@@ -691,22 +701,14 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 </div></section>
 
 <section id="faz"><div class="wrap">
-  <div class="head"><h2>O que muda <em>no seu atendimento</em></h2></div>
-  <div class="feat">
-    <div class="f"><h3>Inicia a conversa</h3><p>Envia mensagens pela API oficial do WhatsApp para quem pediu contato e para quem já comprou. No plano Avançado.</p>
-      <div class="v slots" aria-hidden="true"><span>Pediu contato</span><span>Mensagem enviada</span><span class="on">Respondeu</span></div></div>
-    <div class="f w"><h3>Conversa por texto e atende ligação</h3><p>Entende áudio, foto e texto, e atende ligação no WhatsApp.</p>
-      <div class="v wave" aria-hidden="true"><i style="--h:30"></i><i style="--h:62"></i><i style="--h:88"></i><i style="--h:45"></i><i style="--h:70"></i><i style="--h:100"></i><i style="--h:56"></i><i style="--h:34"></i><i style="--h:78"></i><i style="--h:94"></i><i style="--h:60"></i><i style="--h:40"></i><i style="--h:84"></i><i style="--h:66"></i><i style="--h:98"></i><i style="--h:50"></i><i style="--h:28"></i><i style="--h:72"></i><i style="--h:90"></i><i style="--h:48"></i><i style="--h:64"></i><i style="--h:36"></i><i style="--h:80"></i><i style="--h:54"></i></div></div>
-    <div class="f"><h3>Marca o horário</h3><p>Oferece as opções e deixa agendado. A partir do plano Intermediário.</p>
-      <div class="v slots" aria-hidden="true"><span><s>8h</s></span><span class="on">9h20</span><span>10h40</span><span>11h</span></div></div>
-    <div class="f"><h3>Retoma no dia combinado</h3><p>Lembra o retorno e volta a falar com quem sumiu. No plano Avançado.</p>
-      <div class="v slots" aria-hidden="true"><span>Parou de responder</span><span class="on">Retomada</span></div></div>
-    <div class="f"><h3>Chama a sua equipe na hora certa</h3><p>Sua equipe assume com o histórico completo. O cliente não repete nada.</p>
-      <div class="v hand" aria-hidden="true"><span>IA</span><i></i><span>Sua equipe</span></div></div>
-    <div class="f w"><h3>Mantém o funil atualizado sozinho</h3><p>Cada conversa entra no painel com etapa e próximo passo.</p>
-      <div class="v board" aria-hidden="true"><div>Chegou<u></u><u></u><u></u></div><div>Conversando<u></u><u class="y"></u></div><div>Proposta<u class="y"></u><u></u></div><div>Fechou<u class="y"></u></div></div></div>
-    <div class="f"><h3>Cuida depois da compra</h3><p>Boas-vindas, acompanhamento e lembrete de voltar.</p>
-      <div class="v slots" aria-hidden="true"><span>Comprou</span><span>Boas-vindas</span><span class="on">Voltou</span></div></div>
+  <div class="head"><h2>Para quem toca a empresa, <em>o que muda.</em></h2></div>
+  <div class="ba">
+    <div class="ba-h" aria-hidden="true"><p><svg class="ic"><use href="#i-x"/></svg>Antes</p><p class="on"><svg class="ic"><use href="#i-check"/></svg>Depois, com a solução da Lumen</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Você cobra a equipe o tempo todo para nenhum cliente ser esquecido.</p><p class="d"><span class="ba-l">Depois, com a solução da Lumen</span><b>Feita por especialistas em vendas.</b> O acompanhamento de cada cliente já vem desenhado, e acontece sem você cobrar.</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Vendedor novo leva meses para atender do jeito da casa.</p><p class="d"><span class="ba-l">Depois, com a solução da Lumen</span><b>Sob medida.</b> A solução nasce do jeito que a sua empresa vende. O padrão da casa não depende de quem entrou ontem.</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>A empresa muda, lança um produto ou abre um canal, e tudo precisa ser refeito.</p><p class="d"><span class="ba-l">Depois, com a solução da Lumen</span><b>Não é limitada.</b> A solução muda junto com a sua empresa.</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Quando um vendedor sai, os clientes e o histórico vão embora com ele.</p><p class="d"><span class="ba-l">Depois, com a solução da Lumen</span><b>É da sua empresa.</b> O histórico e os contatos ficam com ela, e não com uma pessoa ou um fornecedor.</p></div>
+    <div class="ba-r"><p class="a"><span class="ba-l">Antes</span>Você só descobre que perdeu vendas quando o mês fecha ruim.</p><p class="d"><span class="ba-l">Depois, com a solução da Lumen</span><b>Feita para não perder vendas.</b> Você vê onde cada venda está e age antes de perder.</p></div>
   </div>
 </div></section>
 
