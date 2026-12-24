@@ -218,7 +218,7 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .lt{display:flex;align-items:center;gap:10px;font-weight:500;font-size:18px;margin-bottom:18px}
 .lane.off .ic{color:#c46a6a}
 .lane ol{list-style:none;position:relative}
-.lane li{display:grid;grid-template-columns:86px 1fr;gap:14px;align-items:baseline;padding:14px 0 14px 22px;position:relative;border-top:1px solid var(--ln)}
+.lane li{display:grid;grid-template-columns:100px 1fr;gap:14px;align-items:baseline;padding:14px 0 14px 22px;position:relative;border-top:1px solid var(--ln)}
 .lane li::before{content:"";position:absolute;left:0;top:22px;width:9px;height:9px;border-radius:50%;background:#2a3a52}
 .lane.on li::before{background:var(--gold)}
 .lane.off li:nth-child(n+3)::before{background:#c46a6a}
@@ -252,7 +252,7 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .seg-p.anim .flow li{animation:in .4s both;animation-delay:calc(var(--i)*.08s)}
 .seg-p .note{margin-top:16px;font-size:14px;color:#b3c0d2}
 @media(max-width:1020px){.mt{grid-template-columns:1fr 1fr}.mt li::after{display:none}.flow{grid-template-columns:1fr 1fr}.lanes{grid-template-columns:1fr}}
-@media(max-width:640px){.facts li{gap:10px}.facts .ic{width:20px;height:20px}.mt{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.lane{padding:22px 18px 8px}.lane li{grid-template-columns:66px 1fr;gap:10px}.lane span{font-size:16px}.seg-c button{min-height:42px;padding:0 14px;font-size:15px}.seg-p{padding:24px 20px}.flow{grid-template-columns:1fr}.seg{margin-bottom:56px}}
+@media(max-width:640px){.facts li{gap:10px}.facts .ic{width:20px;height:20px}.mt{grid-template-columns:1fr}.tiles{grid-template-columns:1fr}.lane{padding:22px 18px 8px}.lane li{grid-template-columns:1fr;gap:4px}.lane time{font-size:13px;letter-spacing:.06em;text-transform:uppercase}.lane span{font-size:16px}.seg-c button{min-height:42px;padding:0 14px;font-size:15px}.seg-p{padding:24px 20px}.flow{grid-template-columns:1fr}.seg{margin-bottom:56px}}
 
 /* visuais de tecnologia */
 .intro{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:40px;align-items:center}
@@ -505,49 +505,49 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 
 <main>
 <section id="dor"><div class="wrap">
-  <div class="head"><h2>O cliente pediu um orçamento. <em>Quem retomou a conversa?</em></h2><p class="lead">Se tudo depende de o vendedor se lembrar, a venda se perde mesmo quando o primeiro atendimento foi ótimo. Com a solução que a Lumen implanta, o sistema da sua empresa registra o retorno combinado e avisa a sua equipe na data certa, com o histórico da conversa.</p></div>
+  <div class="head"><h2>O cliente chega interessado. <em>E mesmo assim a venda não acontece.</em></h2><p class="lead">Ele esperou demais por uma resposta. Recebeu uma resposta genérica. Pediu orçamento e ninguém voltou a falar com ele. No fim, fechou com outra empresa, e você só percebe quando a venda já foi.</p></div>
   <div class="lanes">
-    <div class="lane off"><p class="lt"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Sem acompanhamento</p><ol>
-      <li><time>10:12</time><span>Pede orçamento pelo WhatsApp</span></li>
-      <li><time>15:40</time><span>Recebe a proposta: “vou pensar”</span></li>
-      <li><time>+7 dias</time><span>Ninguém volta a falar com ele</span></li>
-      <li><time>+10 dias</time><span>Fecha com outra empresa</span></li>
-      <li><time>+30 dias</time><span>Não volta e não indica</span></li>
+    <div class="lane off"><p class="lt"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Sem uma solução</p><ol>
+      <li><time>Chegada</time><span>O cliente chama à noite e só recebe resposta no dia seguinte</span></li>
+      <li><time>Atendimento</time><span>Recebe uma resposta genérica, que não tira a dúvida</span></li>
+      <li><time>Qualificação</time><span>O vendedor perde tempo com quem não ia comprar, e quem ia comprar espera</span></li>
+      <li><time>Orçamento</time><span>Diz “vou pensar” e ninguém volta a falar com ele</span></li>
+      <li><time>Pós-venda</time><span>Depois da compra, não recebe mais contato e não volta</span></li>
     </ol></div>
     <div class="lane on"><p class="lt"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>Com a solução da Lumen</p><ol>
-      <li><time>10:12</time><span>O sistema da sua empresa responde na hora, com o orçamento</span></li>
-      <li><time>15:40</time><span>O retorno combinado fica registrado no sistema</span></li>
-      <li><time>+7 dias</time><span>O sistema lembra e retoma a conversa no dia certo</span></li>
-      <li><time>+10 dias</time><span>Fecha com a sua empresa</span></li>
-      <li><time>+30 dias</time><span>O sistema cuida do pós-venda, e o cliente volta e indica</span></li>
+      <li><time>Chegada</time><span>Recebe resposta na hora, a qualquer horário</span></li>
+      <li><time>Atendimento</time><span>A resposta segue as informações e o jeito de vender da sua empresa</span></li>
+      <li><time>Qualificação</time><span>O vendedor recebe quem está pronto para comprar, com o histórico da conversa</span></li>
+      <li><time>Orçamento</time><span>O retorno combinado acontece no dia certo</span></li>
+      <li><time>Pós-venda</time><span>O cliente recebe contato depois da compra e volta a comprar</span></li>
     </ol></div>
   </div>
   <p class="turn">O jeito que trouxe sua empresa até aqui não é, necessariamente, o que vai levá-la ao próximo nível.</p>
 </div></section>
 
 <section id="jornada"><canvas class="fx" aria-hidden="true" data-a=".55" data-b="1" data-n=".55" data-m=".55"></canvas><div class="wrap">
-  <div class="head"><h2>Uma solução para cada etapa <em>da jornada do seu cliente</em></h2><p class="lead">Não é só uma IA respondendo no WhatsApp. A solução da Lumen conecta cada etapa, da chegada do cliente à próxima compra, e você começa pelas que trazem mais resultado.</p></div>
+  <div class="head"><h2>Para cada ponto onde a venda se perde, <em>existe uma solução.</em></h2><p class="lead">Da chegada do cliente ao pós-venda, cada etapa tem uma solução própria, desenhada sob medida para o jeito que a sua empresa vende. Você começa pela etapa onde mais perde vendas hoje e inclui as outras quando fizer sentido.</p></div>
   <div class="scope" aria-hidden="true">
-    <div class="sc-r"><p>Só uma IA no WhatsApp</p><div class="sc-c"><i class=""></i><i class="y"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div>
-    <div class="sc-r on"><p>Com a solução da Lumen</p><div class="sc-c"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></div></div>
+    <div class="sc-r"><p>Ferramenta pronta: resolve uma parte</p><div class="sc-c"><i class=""></i><i class="y"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div>
+    <div class="sc-r on"><p>Soluções da Lumen: uma para cada etapa</p><div class="sc-c"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></div></div>
     <div class="sc-r lb"><p></p><div class="sc-c"><span><b>01</b>Captação</span><span><b>02</b>Atendimento</span><span><b>03</b>Qualificação</span><span><b>04</b>Gestão comercial</span><span><b>05</b>Fechamento</span><span><b>06</b>Pós-venda</span><span><b>07</b>Números</span></div></div>
   </div>
-  <p class="sp-tip">Toque em uma etapa para ver o que muda.</p>
+  <p class="sp-tip">Onde a sua empresa perde vendas? Toque na etapa para ver a solução.</p>
   <div class="sp" id="sp">
     <div class="s on"><button class="s-h" aria-expanded="true" aria-controls="sb0"><span class="n">01</span><span class="t">Captação</span><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg></button>
-      <div class="s-b" id="sb0"><svg class="bg" aria-hidden="true"><use href="#i-cap"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>O contato chega e ninguém sabe de onde ele veio.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Páginas de captação, funis e campanhas ligados ao atendimento, com a origem de cada contato registrada, e disparos pela API oficial do WhatsApp para iniciar a conversa.</p></div></div></div>
+      <div class="s-b" id="sb0"><svg class="bg" aria-hidden="true"><use href="#i-cap"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O contato chega e ninguém sabe de onde ele veio.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Páginas de captação, funis e campanhas ligados ao atendimento, com a origem de cada contato registrada, e disparos pela API oficial do WhatsApp para iniciar a conversa.</p></div></div></div>
     <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb1"><span class="n">02</span><span class="t">Atendimento</span><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></button>
-      <div class="s-b" id="sb1"><svg class="bg" aria-hidden="true"><use href="#i-chat"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>A resposta demora e o cliente procura outra empresa.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Atendente com IA no WhatsApp (SDR com IA), que responde na hora, 24 horas, com as informações da sua empresa.</p></div></div></div>
+      <div class="s-b" id="sb1"><svg class="bg" aria-hidden="true"><use href="#i-chat"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>A resposta demora e o cliente procura outra empresa.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Atendente com IA no WhatsApp, que responde na hora, 24 horas, com as informações da sua empresa.</p></div></div></div>
     <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb2"><span class="n">03</span><span class="t">Qualificação</span><svg class="ic" aria-hidden="true"><use href="#i-qual"/></svg></button>
-      <div class="s-b" id="sb2"><svg class="bg" aria-hidden="true"><use href="#i-qual"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>O vendedor gasta a conversa com quem não vai comprar.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>O mesmo atendente faz as perguntas certas e passa para a equipe só quem está pronto.</p></div></div></div>
+      <div class="s-b" id="sb2"><svg class="bg" aria-hidden="true"><use href="#i-qual"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O vendedor gasta a conversa com quem não vai comprar.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>O mesmo atendente faz as perguntas certas e passa para a equipe só quem está pronto.</p></div></div></div>
     <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb3"><span class="n">04</span><span class="t">Gestão comercial</span><svg class="ic" aria-hidden="true"><use href="#i-crm"/></svg></button>
-      <div class="s-b" id="sb3"><svg class="bg" aria-hidden="true"><use href="#i-crm"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>Cada vendedor anota de um jeito, ou não anota.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>CRM automatizado, preenchido sozinho, com o histórico de cada cliente.</p></div></div></div>
+      <div class="s-b" id="sb3"><svg class="bg" aria-hidden="true"><use href="#i-crm"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>Cada vendedor anota de um jeito, ou não anota.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>CRM automatizado, preenchido sozinho, com o histórico de cada cliente.</p></div></div></div>
     <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb4"><span class="n">05</span><span class="t">Fechamento</span><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg></button>
-      <div class="s-b" id="sb4"><svg class="bg" aria-hidden="true"><use href="#i-cal"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>O cliente diz “vou pensar” e ninguém volta a falar com ele.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Follow-up automático, agendamento e lembretes no dia combinado.</p></div></div></div>
+      <div class="s-b" id="sb4"><svg class="bg" aria-hidden="true"><use href="#i-cal"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O cliente diz “vou pensar” e ninguém volta a falar com ele.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Follow-up automático, agendamento e lembretes no dia combinado.</p></div></div></div>
     <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb5"><span class="n">06</span><span class="t">Pós-venda</span><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg></button>
-      <div class="s-b" id="sb5"><svg class="bg" aria-hidden="true"><use href="#i-loop"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>O cliente compra e some.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Boas-vindas, acompanhamento depois da compra e reativação de quem parou de comprar.</p></div></div></div>
+      <div class="s-b" id="sb5"><svg class="bg" aria-hidden="true"><use href="#i-loop"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O cliente compra e some.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Boas-vindas, acompanhamento depois da compra e reativação de quem parou de comprar.</p></div></div></div>
     <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb6"><span class="n">07</span><span class="t">Números</span><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></button>
-      <div class="s-b" id="sb6"><svg class="bg" aria-hidden="true"><use href="#i-chart"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Onde o cliente se perde</p><p>Você não sabe onde está perdendo clientes.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>O que a Lumen instala</p><p>Painel com tempo de resposta, contatos qualificados, retomadas, conversão e clientes que voltam.</p></div></div></div>
+      <div class="s-b" id="sb6"><svg class="bg" aria-hidden="true"><use href="#i-chart"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>Você não sabe onde está perdendo clientes.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Painel com tempo de resposta, contatos qualificados, retomadas, conversão e clientes que voltam.</p></div></div></div>
   </div>
   <p class="src">Captação pode ser criada ou integrada; gestão contínua de anúncios e produção de conteúdo dependem do que for contratado.</p>
 </div></section>
