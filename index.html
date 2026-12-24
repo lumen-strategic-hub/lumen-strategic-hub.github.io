@@ -326,9 +326,9 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .mq-r .g{color:var(--gold)}.mq-r.b .g{color:#9a8458}
 .mq-r b{font-size:.45em;color:var(--gold);font-weight:400}
 @keyframes mq{to{transform:translateX(-50%)}}
-.sp{display:flex;gap:10px;height:460px}
+.sp{display:flex;gap:8px;height:460px}
 .s{position:relative;flex:1;min-width:0;border-radius:10px;overflow:hidden;border:1px solid var(--ln);background:linear-gradient(180deg,#131c2a,#0b111b);transition:flex .55s cubic-bezier(.2,.7,.2,1),border-color .3s}
-.s.on{flex:5.4;border-color:rgba(205,174,109,.5);background:radial-gradient(90% 70% at 85% 10%,#1d2e47 0%,#0f1724 60%)}
+.s.on{flex:8;border-color:rgba(205,174,109,.5);background:radial-gradient(90% 70% at 85% 10%,#1d2e47 0%,#0f1724 60%)}
 .s-h{position:absolute;inset:0;width:100%;border:0;background:none;color:var(--tx);cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:22px 0;font:inherit;text-align:left}
 .s-h .n{font-size:14px;color:var(--gold);font-variant-numeric:tabular-nums}
 .s-h .t{writing-mode:vertical-rl;transform:rotate(180deg);font-size:19px;font-weight:500;letter-spacing:-.01em;white-space:nowrap}
@@ -339,11 +339,11 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .s-b{position:absolute;left:32px;right:32px;bottom:30px;display:grid;grid-template-columns:1fr 1fr;gap:14px;opacity:0;transform:translateY(12px);transition:opacity .35s,transform .35s;pointer-events:none}
 .s.on .s-b{opacity:1;transform:none;transition-delay:.25s;pointer-events:auto}
 .s-b .bg{position:absolute;right:-10px;top:-250px;width:220px;height:220px;color:rgba(205,174,109,.1);stroke-width:1}
-.s-d,.s-o{border-radius:8px;padding:20px 22px;position:relative}
+.s-d,.s-o{border-radius:8px;padding:18px 20px;position:relative}
 .s-d{border:1px solid var(--ln);background:rgba(7,11,18,.6)}.s-o{background:#e6ebf2;color:var(--ink)}
 .s-b .k{display:flex;align-items:center;gap:8px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mu);margin-bottom:10px}
 .s-b .k .ic{width:16px;height:16px}.s-d .k .ic{color:#d07a7a}.s-o .k{color:var(--mud)}.s-o .k .ic{color:#8a6620}
-.s-b p:last-child{font-size:18px;line-height:1.4}.s-d p:last-child{color:var(--mu)}
+.s-b p:last-child{font-size:16px;line-height:1.45}.s-d p:last-child{color:var(--mu)}
 .rv{opacity:0;transform:translateY(26px);transition:opacity .7s ease,transform .7s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(max-width:1020px){.aicard{width:250px;bottom:-2%}.aicard .at{font-size:15px}
@@ -353,7 +353,7 @@ footer{border-top:1px solid var(--ln);padding:34px 0 44px;font-size:14px;color:v
 .scope{display:grid;gap:10px;margin-bottom:40px}
 .sc-r{display:grid;grid-template-columns:200px 1fr;gap:20px;align-items:center}
 .sc-r p{font-size:15px;color:var(--mu)}.sc-r.on p{color:var(--gold);font-weight:500}
-.sc-c{display:grid;grid-template-columns:repeat(7,1fr);gap:6px}
+.sc-c{display:grid;grid-template-columns:repeat(8,1fr);gap:6px}
 .sc-c i{height:14px;border-radius:3px;background:#1a2535}.sc-c i.y{background:#7f93b0}
 .sc-r.on .sc-c i.y{background:linear-gradient(90deg,#b8954f,#e8d3a2);background-size:200% 100%;animation:shine 4s ease-in-out infinite}
 .sc-r.lb span{font-size:13px;color:var(--mu);line-height:1.3}.sc-r.lb b{display:block;font-weight:400;color:var(--gold);font-size:12px}
@@ -505,7 +505,7 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 
 <main>
 <section id="dor"><div class="wrap">
-  <div class="head"><h2>O cliente chega interessado. <em>E mesmo assim a venda não acontece.</em></h2><p class="lead">Ele esperou demais por uma resposta. Recebeu uma resposta genérica. Pediu orçamento e ninguém voltou a falar com ele. No fim, fechou com outra empresa, e você só percebe quando a venda já foi.</p></div>
+  <div class="head"><h2>O cliente chega interessado. <em>E mesmo assim a venda não acontece.</em></h2><p class="lead">Ele esperou demais por uma resposta. Recebeu uma resposta genérica. Pediu orçamento e ninguém voltou a falar com ele. No fim, fechou com outra empresa, e você só percebe quando já perdeu a venda.</p></div>
   <div class="lanes">
     <div class="lane off"><p class="lt"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>Sem uma solução</p><ol>
       <li><time>Chegada</time><span>O cliente chama à noite e só recebe resposta no dia seguinte</span></li>
@@ -528,26 +528,28 @@ canvas.fx{position:absolute;inset:0;width:100%;height:100%;display:block;pointer
 <section id="jornada"><canvas class="fx" aria-hidden="true" data-a=".55" data-b="1" data-n=".55" data-m=".55"></canvas><div class="wrap">
   <div class="head"><h2>Para cada ponto onde a venda se perde, <em>existe uma solução.</em></h2><p class="lead">Da chegada do cliente ao pós-venda, cada etapa tem uma solução própria, desenhada sob medida para o jeito que a sua empresa vende. Você começa pela etapa onde mais perde vendas hoje e inclui as outras quando fizer sentido.</p></div>
   <div class="scope" aria-hidden="true">
-    <div class="sc-r"><p>Ferramenta pronta: resolve uma parte</p><div class="sc-c"><i class=""></i><i class="y"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div>
-    <div class="sc-r on"><p>Soluções da Lumen: uma para cada etapa</p><div class="sc-c"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></div></div>
-    <div class="sc-r lb"><p></p><div class="sc-c"><span><b>01</b>Captação</span><span><b>02</b>Atendimento</span><span><b>03</b>Qualificação</span><span><b>04</b>Gestão comercial</span><span><b>05</b>Fechamento</span><span><b>06</b>Pós-venda</span><span><b>07</b>Números</span></div></div>
+    <div class="sc-r"><p>Ferramenta pronta: resolve uma parte</p><div class="sc-c"><i class=""></i><i class="y"></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i><i class=""></i></div></div>
+    <div class="sc-r on"><p>Soluções da Lumen: uma para cada etapa</p><div class="sc-c"><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i><i class="y"></i></div></div>
+    <div class="sc-r lb"><p></p><div class="sc-c"><span><b>01</b>Captação</span><span><b>02</b>Atendimento</span><span><b>03</b>Qualificação</span><span><b>04</b>Agendamento</span><span><b>05</b>Gestão comercial</span><span><b>06</b>Fechamento</span><span><b>07</b>Pós-venda</span><span><b>08</b>Números</span></div></div>
   </div>
   <p class="sp-tip">Onde a sua empresa perde vendas? Toque na etapa para ver a solução.</p>
   <div class="sp" id="sp">
     <div class="s on"><button class="s-h" aria-expanded="true" aria-controls="sb0"><span class="n">01</span><span class="t">Captação</span><svg class="ic" aria-hidden="true"><use href="#i-cap"/></svg></button>
-      <div class="s-b" id="sb0"><svg class="bg" aria-hidden="true"><use href="#i-cap"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O contato chega e ninguém sabe de onde ele veio.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Páginas de captação, funis e campanhas ligados ao atendimento, com a origem de cada contato registrada, e disparos pela API oficial do WhatsApp para iniciar a conversa.</p></div></div></div>
+      <div class="s-b" id="sb0"><svg class="bg" aria-hidden="true"><use href="#i-cap"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>Você também perde vendas quando não capta clientes.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>A sua empresa passa a gerar as próprias oportunidades, com disparos pela API oficial do WhatsApp, páginas, funis e campanhas ligados ao atendimento. Serve para atrair novos contatos e para vender de novo a quem já é cliente.</p></div></div></div>
     <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb1"><span class="n">02</span><span class="t">Atendimento</span><svg class="ic" aria-hidden="true"><use href="#i-chat"/></svg></button>
       <div class="s-b" id="sb1"><svg class="bg" aria-hidden="true"><use href="#i-chat"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>A resposta demora e o cliente procura outra empresa.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Atendente com IA no WhatsApp, que responde na hora, 24 horas, com as informações da sua empresa.</p></div></div></div>
     <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb2"><span class="n">03</span><span class="t">Qualificação</span><svg class="ic" aria-hidden="true"><use href="#i-qual"/></svg></button>
       <div class="s-b" id="sb2"><svg class="bg" aria-hidden="true"><use href="#i-qual"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O vendedor gasta a conversa com quem não vai comprar.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>O mesmo atendente faz as perguntas certas e passa para a equipe só quem está pronto.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb3"><span class="n">04</span><span class="t">Gestão comercial</span><svg class="ic" aria-hidden="true"><use href="#i-crm"/></svg></button>
-      <div class="s-b" id="sb3"><svg class="bg" aria-hidden="true"><use href="#i-crm"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>Cada vendedor anota de um jeito, ou não anota.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>CRM automatizado, preenchido sozinho, com o histórico de cada cliente.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb4"><span class="n">05</span><span class="t">Fechamento</span><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg></button>
-      <div class="s-b" id="sb4"><svg class="bg" aria-hidden="true"><use href="#i-cal"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O cliente diz “vou pensar” e ninguém volta a falar com ele.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Follow-up automático, agendamento e lembretes no dia combinado.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb5"><span class="n">06</span><span class="t">Pós-venda</span><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg></button>
-      <div class="s-b" id="sb5"><svg class="bg" aria-hidden="true"><use href="#i-loop"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O cliente compra e some.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Boas-vindas, acompanhamento depois da compra e reativação de quem parou de comprar.</p></div></div></div>
-    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb6"><span class="n">07</span><span class="t">Números</span><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></button>
-      <div class="s-b" id="sb6"><svg class="bg" aria-hidden="true"><use href="#i-chart"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>Você não sabe onde está perdendo clientes.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Painel com tempo de resposta, contatos qualificados, retomadas, conversão e clientes que voltam.</p></div></div></div>
+    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb3"><span class="n">04</span><span class="t">Agendamento</span><svg class="ic" aria-hidden="true"><use href="#i-cal"/></svg></button>
+      <div class="s-b" id="sb3"><svg class="bg" aria-hidden="true"><use href="#i-cal"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O cliente quer marcar, mas espera alguém conferir a agenda. Depois esquece o horário e falta.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Agendamento direto na conversa, ligado ao sistema de agendamento que a sua empresa já usa ou ao Google Agenda, com confirmação e lembretes.</p></div></div></div>
+    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb4"><span class="n">05</span><span class="t">Gestão comercial</span><svg class="ic" aria-hidden="true"><use href="#i-crm"/></svg></button>
+      <div class="s-b" id="sb4"><svg class="bg" aria-hidden="true"><use href="#i-crm"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>Cada vendedor anota de um jeito, ou não anota.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>CRM automatizado, preenchido sozinho, com o histórico de cada cliente.</p></div></div></div>
+    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb5"><span class="n">06</span><span class="t">Fechamento</span><svg class="ic" aria-hidden="true"><use href="#i-bell"/></svg></button>
+      <div class="s-b" id="sb5"><svg class="bg" aria-hidden="true"><use href="#i-bell"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O cliente diz “vou pensar” e ninguém volta a falar com ele.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Follow-up automático: o retorno acontece no dia combinado, com o histórico da conversa.</p></div></div></div>
+    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb6"><span class="n">07</span><span class="t">Pós-venda</span><svg class="ic" aria-hidden="true"><use href="#i-loop"/></svg></button>
+      <div class="s-b" id="sb6"><svg class="bg" aria-hidden="true"><use href="#i-loop"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>O cliente compra e some.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Boas-vindas, acompanhamento depois da compra e reativação de quem parou de comprar.</p></div></div></div>
+    <div class="s"><button class="s-h" aria-expanded="false" aria-controls="sb7"><span class="n">08</span><span class="t">Números</span><svg class="ic" aria-hidden="true"><use href="#i-chart"/></svg></button>
+      <div class="s-b" id="sb7"><svg class="bg" aria-hidden="true"><use href="#i-chart"/></svg><div class="s-d"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-x"/></svg>A dor</p><p>Você não sabe onde está perdendo clientes.</p></div><div class="s-o"><p class="k"><svg class="ic" aria-hidden="true"><use href="#i-check"/></svg>A solução</p><p>Painel com tempo de resposta, contatos qualificados, retomadas, conversão e clientes que voltam.</p></div></div></div>
   </div>
   <p class="src">Captação pode ser criada ou integrada; gestão contínua de anúncios e produção de conteúdo dependem do que for contratado.</p>
 </div></section>
